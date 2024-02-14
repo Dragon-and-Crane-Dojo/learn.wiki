@@ -43,3 +43,13 @@ Welcome to the kara-schole wiki!
 # Math
 
 * Summation
+
+# Korean-Japanese
+
+* [dojo terms]
+* [counting]
+* eqivalences
+  * [time]
+  * [family]
+  * [school]
+  * [work]
