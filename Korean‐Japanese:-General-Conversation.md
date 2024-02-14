@@ -29,7 +29,6 @@
 * Nth year student
 * major
 
-# Work
 
 # Basic Interactions
 
@@ -47,3 +46,26 @@
 * japan
 * USA
 * china
+
+# Majors
+
+* major
+* biology
+* literature
+* politics
+* international relations
+* engineering
+* history
+* economics
+* Asia studies | ajian kyou
+
+
+# Occupations
+
+* job/occupation
+* housewife
+* nurse
+* grad student
+* doctor
+* lawyer
+* office worker
