@@ -49,23 +49,25 @@
 
 # Majors
 
-* major
+* major | senmon
 * biology
 * literature
 * politics
-* international relations
+* international relations | kokusai kankei
 * engineering
-* history
+* history | rekushi
 * economics
+* anthropology | jinruigaku
 * Asia studies | ajian kyou
 
 
 # Occupations
 
-* job/occupation
+* job/occupation | shigoto
 * housewife
 * nurse
-* grad student
-* doctor
+* grad student | daigaku insei
+* doctor | isha
 * lawyer
 * office worker
+* teacher (self) | kyoshi
