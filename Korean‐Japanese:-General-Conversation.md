@@ -10,9 +10,9 @@
 
 # Family and Friends
 
-* me
-* friend
-* 
+* me | nah | watashi
+* friend | chin goo | tomodachi
+* family | ga jok | kazoku
 * 
 * 
 * 
