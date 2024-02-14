@@ -46,7 +46,7 @@ Welcome to the kara-schole wiki!
 
 # Korean-Japanese
 
-* [dojo terms]
+* [[Korean‐Japanese-:-Dojo-Terms]]
 * [counting]
 * eqivalences
   * [time]
