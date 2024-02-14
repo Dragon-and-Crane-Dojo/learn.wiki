@@ -50,13 +50,14 @@
 # Majors
 
 * major | senmon
-* biology
-* literature
-* politics
+* biology | 
+* literature | bungaku
+* science | kagaku
+* politics | seiji
 * international relations | kokusai kankei
-* engineering
+* engineering | 
 * history | rekushi
-* economics
+* economics | keizai
 * anthropology | jinruigaku
 * Asia studies | ajian kyou
 
@@ -64,7 +65,7 @@
 # Occupations
 
 * job/occupation | shigoto
-* housewife
+* housewife | shufu
 * nurse
 * grad student | daigaku insei
 * doctor | isha
