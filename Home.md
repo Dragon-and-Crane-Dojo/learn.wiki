@@ -40,16 +40,17 @@ Welcome to the kara-schole wiki!
 * Korean Hangul (한글) Alphabet
 * Korean Games
 
-# Math
+# General Education
+
+* reading cursive
+* math: summation
 
 * Summation
 
 # Korean-Japanese
 
 * [[Korean‐Japanese-:-Dojo-Terms]]
-* [counting]
-* eqivalences
-  * [time]
-  * [family]
-  * [school]
-  * [work]
+* [[Korean-Japanese-:-Counting-and-Time]
+* [family]
+* [school]
+* [work]
