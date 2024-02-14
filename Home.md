@@ -49,8 +49,5 @@ Welcome to the kara-schole wiki!
 
 # Korean-Japanese
 
-* [[Korean‐Japanese-:-Dojo-Terms]]
-* [[Korean‐Japanese-:-Counting-and-Time]]
-* [family]
-* [school]
-* [work]
+* [[Korean‐Japanese:-Dojo-Terms]]
+* [[Korean‐Japanese:-General Conversation]]
