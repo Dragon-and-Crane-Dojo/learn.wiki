@@ -50,7 +50,7 @@ Welcome to the kara-schole wiki!
 # Korean-Japanese
 
 * [[Korean‐Japanese-:-Dojo-Terms]]
-* [[Korean-Japanese-:-Counting-and-Time]
+* [[Korean-Japanese-:-Counting-and-Time]]
 * [family]
 * [school]
 * [work]
