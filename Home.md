@@ -1,20 +1,21 @@
 Welcome to the kara-schole wiki!
 
-# Pre-Class
+# Note to Parents
 
 * Welcome
-* Belt
-* Mental Preparation
+* Testing
 
 # Basics - White Belt
 
+* Belt
+* Mental Preparation
 * Punching
 * Blocking
 * Kicking
 * Falling
 * Judo Sweep
 
-# Aikido
+## Aikido
 
 * Supine Wrist Lock
 * Superior Shoulder Lock
@@ -22,7 +23,7 @@ Welcome to the kara-schole wiki!
 * Medial Wrist Lock
 * Inferior Shoulder Lock
 
-# Conditioning
+## Conditioning
 
 * Stretching
 * Cat and Crane
@@ -30,24 +31,33 @@ Welcome to the kara-schole wiki!
 * Quadrupedal Motion
 * Agility Ladder
 
-# Boxing
+## Boxing
 
+# Cross Discipline Training
 
+* Capoeira
+* Wrestling
+* Basketball
 
-# Culture
+## Theatrics
 
 * Lion Dance
-* Korean Hangul (한글) Alphabet
-* Korean Games
+* Headstand
+* Improv Games
 
 # General Education
 
 * reading cursive
 * math: summation
 
+# Culture
+* Korean Hangul (한글) Alphabet
+* Korean Games
+
+# Math
 * Summation
 
-# Korean-Japanese
+## Language
 
 * [[Korean‐Japanese:-Dojo-Terms]]
 * [[Korean‐Japanese:-General Conversation]]
