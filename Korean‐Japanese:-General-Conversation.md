@@ -1,21 +1,21 @@
 
 # Time
-| English | 한글 | KR-Romanization |　JP-Romaji | ぎらがな | Similar? |
+| English | 한글 | ぎらがな | KR-Romanization |　JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| am | 오전 | oh juhn | gozen | ごぜん | :heavy_check_mark: |
-| pm | 오후 | oh hu | gogo | ごご　| :heavy_check_mark: |
-| o'clock | 시 | shi | ji | じ　| :heavy_check_mark: |
-| minute | 분 | bun | fun | ふん　| :heavy_check_mark: |
-| half | 반 | ban | han | はん　| :heavy_check_mark: |
-| now | 인재 | injeh | ima | いま　| :heavy_check_mark: |
+| am | 오전 | ごぜん | oh juhn | gozen | :heavy_check_mark: |
+| pm | 오후 | ごご　| oh hu | gogo | :heavy_check_mark: |
+| o'clock | 시 | じ　| shi | ji |  :heavy_check_mark: |
+| minute | 분 |ふん　| bun |  fun |  :heavy_check_mark: |
+| half | 반 | はん　| ban | han | :heavy_check_mark: |
+| now | 인재 | いま　| injeh | ima | :heavy_check_mark: |
 
 # Family and Friends
 
-| English | 한글 | KR-Romanization |　JP-Romaji | ぎらがな | Similar? |
+| English | 한글 | ぎらがな | KR-Romanization |　JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| me | nah | | watashi | わたし | |
-| friend | chin goo | | tomodachi | ともだち　| |
-| family | ga jok | | kazoku | かぞく　| :heavy_check_mark: |
+| me | | わたし | nah | watashi | |
+| friend | | ともだち| chin goo | tomodachi | |
+| family | | かぞく| ga jok | kazoku | :heavy_check_mark: |
 | | | | | | |
 | | | | | | |
 | | | | | | |
@@ -24,7 +24,7 @@
 
 # School
 
-| English | 한글 | KR-Romanization |　JP-Romaji | ぎらがな | Similar? |
+| English | 한글 | ぎらがな | KR-Romanization |　JP-Romaji | Similar? |
 |-|-|-|-|-|-|
 | international student | | | | | |
 | teacher | | | | | |
@@ -37,33 +37,33 @@
 
 # Greetings
 
-| English | 한글 | KR-Romanization |　JP-Romaji | ぎらがな | Similar? |
+| English | 한글 | ぎらがな | KR-Romanization |　JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| that's right | 마자요 | majayo |　sou desu | そうです | |
-| is that so? | 진짜 | jin jja? | sou desu ka? | そうですか　| |
-| telephone | 전화 | juhnhwa | denwa | でんわ　| :heavy_check_mark: |
-| number | 번호 | buhn ho | bango | ばんご　| :heavy_check_mark: |
-| year | 년 | nyun | nen | ねん　| :heavy_check_mark: |
-| age | 살 | sal | sei | せい　| :heavy_check_mark: |
+| that's right | 마자요 | そうです | majayo | sou desu | |
+| is that so? | 진짜 | そうですか　| jin jja? | sou desu ka? | |
+| telephone | 전화 | でんわ | juhnhwa | denwa　| :heavy_check_mark: |
+| number | 번호 | ばんご　| buhn ho | bango | :heavy_check_mark: |
+| year | 년 | ねん　| nyun | nen | :heavy_check_mark: |
+| age | 살 | せい　| sal | sei | :heavy_check_mark: |
 
 # Nationalities
 
-| English | 한글 | KR-Romanization |　JP-Romaji | ぎらがな | Similar? |
+| English | 한글 | ぎらがな | KR-Romanization |　JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| language | 어 | uh | go | ご　| |
-| writing system | 글 | gul | kana | かな　| :heavy_check_mark: |
-| country | 국 | guk |　goku | ごく | :heavy_check_mark: |
-| person | 인 | in | jin | じん　| :heavy_check_mark: |
-| Korea | 한국 | hanguk | kankoku | かんこく　| :heavy_check_mark: |
-| Japan | 일분 | ilbon | nihon | にほん　| :heavy_check_mark: |
-| USA | 미국 | miguk | amerika | あめりか　| |
-| China | 중국 | jung guk | chuugoku | ちゅうごく　| :heavy_check_mark: |
-| England | 영국 | yung guk | igirisu | いぎりす　| |
-| English | 영어 | yung uh | eigo | えいご | :heavy_check_mark: |
+| language | 어 | ご　| uh | go | |
+| writing system | 글 | かな　| gul | kana | :heavy_check_mark: |
+| country | 국 | ごく | guk | goku | :heavy_check_mark: |
+| person | 인 | じん　| in | jin | :heavy_check_mark: |
+| Korea | 한국 | かんこく　| hanguk | kankoku | :heavy_check_mark: |
+| Japan | 일분 | にほん　| ilbon | nihon | :heavy_check_mark: |
+| USA | 미국 | あめりか　| miguk | amerika | |
+| China | 중국 | ちゅうごく　| jung guk | chuugoku | :heavy_check_mark: |
+| England | 영국 | いぎりす　| yung guk | igirisu | |
+| English | 영어 | えいご | yung uh | eigo | :heavy_check_mark: |
 
 # Majors
 
-| English | 한글 | KR-Romanization |　JP-Romaji | ぎらがな | Similar? |
+| English | 한글 | ぎらがな | KR-Romanization |　JP-Romaji | Similar? |
 |-|-|-|-|-|-|
 | major | senmon | |
 | biology |  | |
@@ -80,13 +80,13 @@
 
 # Occupations
 
-| English | 한글 | KR-Romanization |　JP-Romaji | ぎらがな | Similar? |
+| English | 한글 | ぎらがな | KR-Romanization |　JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| job/occupation | | しごと　| shigoto |
-| housewife | | しゅふ　| shufu |
-| nurse | | |
-| grad student | | daigaku insei | だいがく |　いんせい | :heavy_check_mark: |
-| doctor | 의사 | uisah | いしゃ　| isha | :heavy_check_mark: |
-| lawyer | 병운사 | byung won sah | べんごし　| bengoshi | :heavy_check_mark: |
-| office worker | 회사인 | heh sah in |　けいしゃいん | keishain | :heavy_check_mark: |
-| teacher (self) | 선셍님 | sun seng nim | せんせい | :heavy_check_mark: |
+| job/occupation | | しごと　| | shigoto | |
+| housewife | | しゅふ　| | shufu | |
+| nurse | | | | | |
+| grad student | | だいがく　いんせい | | daigaku insei | :heavy_check_mark: |
+| doctor | 의사 | いしゃ　| uisah | isha | :heavy_check_mark: |
+| lawyer | 병운사 | べんごし　| byung won sah |  bengoshi | :heavy_check_mark: |
+| office worker | 회사인 | けいしゃいん | heh sah in | keishain | :heavy_check_mark: |
+| teacher (self) | 선셍님 | せんせい | sun seng nim | sensei | :heavy_check_mark: |
