@@ -1,65 +1,69 @@
 
 # Time
-| English | Korean | Japanese |
-|-|-|-|
-| am | 오전 _ohjuhn_ | ごぜん _gozen_ |
-| pm | 오후 _ohhu_ | ごご　_gogo_ |
-| o'clock | 시 _shi_ | じ　_ji_ |
-| minute | 번 _bun_ | ぶ　_bu_ |
-| half | 반 _ban_ | はん　_han_ |
-| now | 인재 _injeh_ | いま　_ima_ |
+| English | Korean | Japanese | Similar? |
+|-|-|-|-|
+| am | 오전 oh juhn | ごぜん gozen | :heavy_check_mark: |
+| pm | 오후 oh hu | ごご　gogo | :heavy_check_mark: |
+| o'clock | 시 shi | じ　ji | :heavy_check_mark: |
+| minute | 분 bun | ふん　fun | :heavy_check_mark: |
+| half | 반 ban | はん　han | :heavy_check_mark: |
+| now | 인재 injeh | いま　ima | :heavy_check_mark: |
 
 # Family and Friends
 
-| English | Korean | Japanese |
-|-|-|-|
-| me | nah | わたし　watashi |
-| friend | chin goo | tomodachi |
-| family | _ga jok_ | かぞく　_kazoku_ |
-|  | | |
-|  | | |
-|  | | |
-|  | | |
+| English | Korean | Japanese | Similar? |
+|-|-|-|-|
+| me | nah | わたし　watashi | |
+| friend | chin goo | ともだち　tomodachi | |
+| family | ga jok | かぞく　kazoku | :heavy_check_mark: |
+| | | |
+| | | |
+| | | |
+| | | |
 
 
 # School
 
-| English | Korean | Japanese |
-|-|-|-|
-| international student | | |
-| teacher | | |
-| college/university | | |
-| student | | |
-| high school | | |
-| Nth year student | | |
-| major | | |
+| English | Korean | Japanese |　Similar? |
+|-|-|-|-|
+| international student | | | |
+| teacher | | | |
+| college/university | | | |
+| student | | | |
+| high school | | | |
+| Nth year student | | | |
+| major | | | |
 
 
 # Greetings
 
-| English | Korean | Japanese |
-|-|-|-|
-| that's right | majayo | sou desu |
-| is that so? | jin jja? | sou desu ka? |
-| telephone | _juhnhwa_ | でんわ　_denwa_ |
-| number | _buhn ho_ | ばんご　_bango_ |
-| language | mal | go |
-| country | _guk_ |　ごく _goku_ |
-| year | _nyun_ | ねん　_nen_ |
-| age | _sal_ | せい　_sei_ |
-
-# countries
-
-| English | Korean | Japanese | Chinese |
+| English | Korean | Japanese | Similar? |
 |-|-|-|-|
-| Korea | _hanguk_ | _kankoku_ | _han guo_ |
-| Japan | _ilbon_ | _nihon_ | _ri ben_ |
-| USA | _miguk_ | _amerika_ | _mei guo_ |
-| China | _jung guk_ | _chuugoku_ | _zhong guo_ |
+| that's right | 마자요 majayo |　そうです sou desu | |
+| is that so? | 진짜 jin jja? | そうですか　sou desu ka? | |
+| telephone | 전화 juhnhwa | でんわ　denwa | :heavy_check_mark: |
+| number | 번호 buhn ho | ばんご　bango | :heavy_check_mark: |
+| year | 년 nyun | ねん　nen | :heavy_check_mark: |
+| age | 살 sal | せい　sei | :heavy_check_mark: |
+
+# Nationalities
+
+| English | Korean | Japanese | Similar? |
+|-|-|-|-|-|
+| language | 어 uh | ご　go | |
+| writing system | 글 gul | かな　kana | :heavy_check_mark: |
+| country | 국 guk |　ごく goku | :heavy_check_mark: |
+| person | 인 in | じん　jin | :heavy_check_mark: |
+| Korea | 한국 hanguk | かんこく　kankoku | :heavy_check_mark: |
+| Japan | 일분 ilbon | にほん　nihon | :heavy_check_mark: |
+| USA | 미국 miguk | あめりか　_amerika_ | |
+| China | 중국 jung guk | ちゅうごく　chuugoku | :heavy_check_mark: |
+| England | 영국 yung guk | いぎりす　igirisu | |
+| English | 영어 yung uh  | えいご　eigo | |
 
 # Majors
 
-| English | Korean | Japanese |
+| English | Korean | Japanese | Similar? |
 |-|-|-|
 | major | senmon | |
 | biology |  | |
@@ -78,11 +82,11 @@
 
 | English | Korean | Japanese |
 |-|-|-|
-| job/occupation | | shigoto |
-| housewife | | shufu |
+| job/occupation | | しごと　shigoto |
+| housewife | | しゅふ　shufu |
 | nurse | | |
-| grad student | | daigaku insei |
-| doctor | _uisah_ | _isha_ |
-| lawyer | _byung won sah_ | _bengoshi_ |
-| office worker | _hwe sa in_ | _keishain_ |
-| teacher (self) | | kyoshi |
+| grad student | | だいがく　いんせい　daigaku insei |
+| doctor | 의사 _uisah_ | いしゃ　_isha_ |
+| lawyer | 병운사 _byung won sah_ | べんごし　_bengoshi_ |
+| office worker | 회사인 _hwe sa in_ |　けいしゃいん _keishain_ |
+| teacher (self) | 선셍님 | せんせい |
