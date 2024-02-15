@@ -2,20 +2,20 @@
 # Time
 | English | Korean | Japanese |
 |-|-|-|
-| am | oh juhn | gozen |
-| pm | oh hu | gogo |
-| o'clock | shi | ji |
-| minute | bun | bu |
-| half | ban | han |
-| now | injeh | ima |
+| am | 오전 **ohjuhn** | ごぜん **gozen** |
+| pm | 오후 **ohhu** | ごご　**gogo** |
+| o'clock | 시 **shi** | じ　**ji** |
+| minute | 번 **bun** | ぶ　**bu** |
+| half | 반 **ban** | はん　**han** |
+| now | 인재 injeh | いま　ima |
 
 # Family and Friends
 
 | English | Korean | Japanese |
 |-|-|-|
-| me | nah | watashi |
+| me | nah | わたし　watashi |
 | friend | chin goo | tomodachi |
-| family | ga jok | kazoku |
+| family | ga jok | かぞく　kazoku |
 |  | | |
 |  | | |
 |  | | |
@@ -41,11 +41,12 @@
 |-|-|-|
 | that's right | majayo | sou desu |
 | is that so? | jin jja? | sou desu ka? |
-| telephone | juhn hwa | denwa |
-| number | buhn ho | bango |
+| telephone | **juhnhwa** | でんわ　**denwa** |
+| number | **buhn ho** | ばんご　**bango** |
 | language | mal | go |
-| country | | |
-| ___ years old | ___ sal | ___ sei |
+| country | **guk** |　ごく **goku** |
+| year | **nyun** | ねん　**nen** |
+| ___ years old | ___ **sal** | ___ せい　**sei** |
 
 # countries
 
@@ -65,23 +66,23 @@
 | literature | bungaku | |
 | science | kagaku | |
 | politics | seiji | |
-| international relations | kokusai kankei | |
-| engineering |  | |
-| history | rekushi | |
-| economics | keizai | |
-| anthropology | jinruigaku | |
-| Asia studies | ajian kyou | |
+| international relations | | kokusai kankei |
+| engineering | | |
+| history | | rekushi |
+| economics | | keizai | |
+| anthropology | | jinruigaku |
+| Asia studies | | ajian kyou |
 
 
 # Occupations
 
 | English | Korean | Japanese |
 |-|-|-|
-| job/occupation | shigoto | |
-| housewife | shufu | |
+| job/occupation | | shigoto |
+| housewife | | shufu |
 | nurse | | |
-| grad student | daigaku insei | |
-| doctor | isha | |
-| lawyer | | |
-| office worker | | |
-| teacher (self) | kyoshi | |
+| grad student | | daigaku insei |
+| doctor | **uisah** | **isha** |
+| lawyer | **byung won sah** | **bengoshi** |
+| office worker | **hwe sa in** | **keishain** |
+| teacher (self) | | kyoshi |
