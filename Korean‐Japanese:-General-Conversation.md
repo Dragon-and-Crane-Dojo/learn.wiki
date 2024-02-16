@@ -14,8 +14,8 @@
 | English | 한글 | ぎらがな | KR-Romanization |　JP-Romaji | Similar? |
 |-|-|-|-|-|-|
 | me | | わたし | nah | watashi | |
-| friend | | ともだち| chin goo | tomodachi | |
-| family | | かぞく| ga jok | kazoku | :heavy_check_mark: |
+| friend | | ともだち| chin-goo | tomodachi | |
+| family | | かぞく| ga-jok | kazoku | :heavy_check_mark: |
 | | | | | | |
 | | | | | | |
 | | | | | | |
@@ -39,10 +39,10 @@
 
 | English | 한글 | ぎらがな | KR-Romanization |　JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| that's right | 마자요 | そうです | majayo | sou desu | |
-| is that so? | 진짜 | そうですか　| jin jja? | sou desu ka? | |
-| telephone | 전화 | でんわ | juhnhwa | denwa　| :heavy_check_mark: |
-| number | 번호 | ばんご　| buhn ho | bango | :heavy_check_mark: |
+| that's right | 마자요 | そうです | ma-ja-yo | sou desu | |
+| is that so? | 진짜 | そうですか　| jin-jja? | sou desu ka? | |
+| telephone | 전화 | でんわ | juhn-hwa | denwa　| :heavy_check_mark: |
+| number | 번호 | ばんご　| buhn-ho | bango | :heavy_check_mark: |
 | year | 년 | ねん　| nyun | nen | :heavy_check_mark: |
 | age | 살 | せい　| sal | sei | :heavy_check_mark: |
 
@@ -54,12 +54,12 @@
 | writing system | 글 | かな　| gul | kana | :heavy_check_mark: |
 | country | 국 | ごく | guk | goku | :heavy_check_mark: |
 | person | 인 | じん　| in | jin | :heavy_check_mark: |
-| Korea | 한국 | かんこく　| hanguk | kankoku | :heavy_check_mark: |
-| Japan | 일분 | にほん　| ilbon | nihon | :heavy_check_mark: |
-| USA | 미국 | あめりか　| miguk | amerika | |
-| China | 중국 | ちゅうごく　| jung guk | chuugoku | :heavy_check_mark: |
-| England | 영국 | いぎりす　| yung guk | igirisu | |
-| English | 영어 | えいご | yung uh | eigo | :heavy_check_mark: |
+| Korea | 한국 | かんこく　| han-guk | kankoku | :heavy_check_mark: |
+| Japan | 일분 | にほん　| il-bon | nihon | :heavy_check_mark: |
+| USA | 미국 | あめりか　| mi-guk | amerika | |
+| China | 중국 | ちゅうごく　| joong-guk | chuugoku | :heavy_check_mark: |
+| England | 영국 | いぎりす　| yuhng-guk | igirisu | |
+| English | 영어 | えいご | yuhng-uh | eigo | :heavy_check_mark: |
 
 # Majors
 
@@ -85,8 +85,8 @@
 | job/occupation | | しごと　| | shigoto | |
 | housewife | | しゅふ　| | shufu | |
 | nurse | | | | | |
-| grad student | | だいがく　いんせい | | daigaku insei | :heavy_check_mark: |
-| doctor | 의사 | いしゃ　| uisah | isha | :heavy_check_mark: |
-| lawyer | 병운사 | べんごし　| byung won sah |  bengoshi | :heavy_check_mark: |
-| office worker | 회사인 | けいしゃいん | heh sah in | keishain | :heavy_check_mark: |
-| teacher (self) | 선셍님 | せんせい | sun seng nim | sensei | :heavy_check_mark: |
+| grad student | | だいがく　いんせい | deh-hak-seng | daigaku insei | :heavy_check_mark: |
+| doctor | 의사 | いしゃ　| ui-sah | isha | :heavy_check_mark: |
+| lawyer | 병운사 | べんごし　| byung-wuhn-sah |  bengoshi | :heavy_check_mark: |
+| office worker | 회사인 | けいしゃいん | heh-sah-in | keishain | :heavy_check_mark: |
+| teacher (self) | 선셍님 | せんせい | suhn-sehng-nim | sensei | :heavy_check_mark: |
