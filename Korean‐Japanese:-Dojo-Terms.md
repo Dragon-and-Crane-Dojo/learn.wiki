@@ -1,11 +1,34 @@
-# Environment
+# Protocols
 
-* studio
-* ready
-* attention
-* bow
+|English|한국|Korean|にほん|Japanese|
+|-|-|-|-|-|
+| attention | chah-ryut |  |  | kyotsuke |
+| bow |  | kyung-neh |  | rei |
+| ready |  | joon-bi |  | jumbi |
+| meditation |  |  |  | mokuso |
+
+
+# Objects
+
+|English|한국|Korean|にほん|Japanese|
+|-|-|-|-|-|
+| studio | 다장 | doh-jang | どじょ | dojo |
+| uniform |  | doh-bohk |  | gi |
+
+# Training
+
+|English|한국|Korean|にほん|Japanese|
+|-|-|-|-|-|
+| basics |  |  |  | kihon |
+| forms | puum-seh |  |  | kata |
+| sparring | kyoh-ruu-gii |  |  | kumite |
+| stance |  |  |  | dachi |
+
 
 # People
+
+|English|한국|Korean|にほん|Japanese|
+|-|-|-|-|-|
 
 * instructor
 * senior
@@ -13,19 +36,26 @@
 
 # Courtesy
 
+|English|한국|Korean|にほん|Japanese|
+|-|-|-|-|-|
+
 * hello
 * good bye
 * please
 * thank you
 
-# Instructions
+# Commands
 
-* yes
-* no
-* begin
-* stop
-* fast
-* wait
+|English|한국|Korean|にほん|Japanese|
+|-|-|-|-|-|
+
+| yes |  | neh |  | hai |
+| no |  | ah-nii-yoh |  | iie |
+| begin |  | shii-jahk |  | hajime |
+| stop |  | gu-mahn |  | yamae |
+| fast |  | ppah-lii |  | hakayu |
+| slow |  | chuhn-chuhn-ii |  |  |
+| wait |  | gii-dah-ryuh |  | matte |
 
 # Numerals: Chinese-based
 
@@ -46,6 +76,8 @@
 
 # Numerals: Native
 
+Imagine if the use of Cherokee or Sioux numbers were used in the US for certain situations, and you'll understand 
+
 |English|한국|Korean|にほん|Japanese|
 |-|-|-|-|-|
 | 0 | 공 | gong | ひとつ | hitotsu |
@@ -64,6 +96,10 @@
 
 |English|한국|Korean|にほん|Japanese|
 |-|-|-|-|-|
+| north |  | buuk |  |  |
+| east |  | dong |  |  |
+| south |  | nahm |  |  |
+| west |  | suh |  |  |
 | left |  |  |  |  |
 | right |  |  |  |  |
 | up |  |  |  |  |
@@ -76,5 +112,34 @@
 
 # Movements
 
+|English|한국|Korean|にほん|Japanese|
+|-|-|-|-|-|
+| stand |
+| sit |
+| step |
+| punch |
+| kick |
+| jump |
+| turn |
 
 # Parts of Body
+
+|English|한국|Korean|にほん|Japanese|
+|-|-|-|-|-|
+| head |
+| neck |
+| chest |
+| stomach |
+| back |
+| shoulder |
+| hip |
+| arm |
+| leg |
+| elbow |
+| knee |
+| wrist |
+| ankle |
+| hand |
+| foot |
+| finger |
+| toe |
