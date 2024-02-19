@@ -32,7 +32,7 @@
 | student | | | | | |
 | high school | | | | | |
 | Nth year student | | | | | |
-| major | | | | | |
+| major | 전곡 | | | | |
 
 
 # Greetings
@@ -65,15 +65,16 @@
 
 | English | 한글 | ぎらがな | KR-Romanization |　JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| major | senmon | |
-| biology |  | |
+| major | 전공 | | | senmon | |
+| math | 수학 | | | | |
+| biology | 새물락 | |
 | literature | bungaku | |
 | science | kagaku | |
 | politics | seiji | |
 | international relations | | kokusai kankei |
 | engineering | | |
 | history | | rekushi |
-| economics | | keizai | |
+| economics | 경재 | keizai | |
 | anthropology | | jinruigaku |
 | Asia studies | | ajian kyou |
 
