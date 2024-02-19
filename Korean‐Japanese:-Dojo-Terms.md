@@ -2,10 +2,13 @@
 
 |English|한국|Korean|にほん|Japanese|
 |-|-|-|-|-|
-| attention | chah-ryut |  |  | kyotsuke |
+| attention | | chah-ryut |  | kyotsuke |
 | bow |  | kyung-neh |  | rei |
 | ready |  | joon-bi |  | jumbi |
 | meditation |  |  |  | mokuso |
+| battle yell |  | kii-ahp |  | kiai |
+| <N> degree of black belt |  | <N> dan |  | <N> dan |
+| <N> levels _below_ black belt |  | <N> dan |  | <N> kyu |
 
 
 # Objects
@@ -20,8 +23,8 @@
 |English|한국|Korean|にほん|Japanese|
 |-|-|-|-|-|
 | basics |  |  |  | kihon |
-| forms | puum-seh |  |  | kata |
-| sparring | kyoh-ruu-gii |  |  | kumite |
+| forms | | puum-seh |  | kata |
+| sparring | | kyoh-ruu-gii |  | kumite |
 | stance |  |  |  | dachi |
 
 
@@ -48,7 +51,6 @@
 
 |English|한국|Korean|にほん|Japanese|
 |-|-|-|-|-|
-
 | yes |  | neh |  | hai |
 | no |  | ah-nii-yoh |  | iie |
 | begin |  | shii-jahk |  | hajime |
@@ -121,6 +123,7 @@ Imagine if the use of Cherokee or Sioux numbers were used in the US for certain 
 | kick |
 | jump |
 | turn |
+| block | | | | uke (lit: 'to receive') |
 
 # Parts of Body
 
@@ -143,3 +146,8 @@ Imagine if the use of Cherokee or Sioux numbers were used in the US for certain 
 | foot |
 | finger |
 | toe |
+
+
+Sources:
+
+[The Karate Lifestyle](https://www.thekaratelifestyle.com/karate-terminology/)
