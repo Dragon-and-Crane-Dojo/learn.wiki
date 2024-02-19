@@ -151,3 +151,9 @@ Imagine if the use of Cherokee or Sioux numbers were used in the US for certain 
 Sources:
 
 [The Karate Lifestyle](https://www.thekaratelifestyle.com/karate-terminology/)
+[The Karate Lifestyle](https://www.thekaratelifestyle.com/karate-words-you-need-to-know/)
+[Karate Terminology](https://bressawskarate.com/karate-terminology/)
+[Yale University - Shotokan Karate](https://karate.sites.yale.edu/)]
+[Karate philosophy](https://www.karatephilosophy.com/a-complete-list-of-karate-terms-for-beginners/)
+[Black Belt Wiki](https://blackbeltwiki.com/karate-terminology)
+[The Karate Blog - 260 terms](https://thekarateblog.com/karate-terms/)
