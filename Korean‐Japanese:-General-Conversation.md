@@ -83,11 +83,11 @@
 
 | English | 한글 | ぎらがな | KR-Romanization |　JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| job/occupation | | しごと　| | shigoto | |
+| job/occupation |직업 | しごと　| jii-guhp | shigoto | |
 | housewife | | しゅふ　| | shufu | |
 | nurse | | | | | |
 | grad student | | だいがく　いんせい | deh-hak-seng | daigaku insei | :heavy_check_mark: |
 | doctor | 의사 | いしゃ　| ui-sah | isha | :heavy_check_mark: |
-| lawyer | 병운사 | べんごし　| byung-wuhn-sah |  bengoshi | :heavy_check_mark: |
+| lawyer | 병운사 | べんごし　| byung-oon-sah |  bengoshi | :heavy_check_mark: |
 | office worker | 회사인 | けいしゃいん | heh-sah-in | keishain | :heavy_check_mark: |
 | teacher (self) | 선셍님 | せんせい | suhn-sehng-nim | sensei | :heavy_check_mark: |
