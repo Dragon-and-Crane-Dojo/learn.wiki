@@ -35,7 +35,7 @@
 | high school | 고등학교 | こうこう | goh-dung-hak-kyoh | koukou | :heavy_check_mark: |
 | Nth year student | # 학년 | # ねんせい | # hak-nyun | # nensei | |
 | international student |  | りゅうがくせい | guk-jeh-hak-seng | ryuugakusei |  |
-| major | 전곡 | せんもん | juhn-guk | senmon | |
+| major | 전곡 | せんこう | juhn-guk | senkou | |
 | textbook |  | きょうかしょ |  | kyoukasho | |
 
 
@@ -69,7 +69,7 @@
 
 | English | 한글 | ぎらがな | KR-Romanization |　JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| major | 전공 | | | senmon | |
+| major | 전공 | せんこう | jun-gong | senkou | |
 | math | 수학 | | | | |
 | biology | 새물락 | |
 | literature | bungaku | |
