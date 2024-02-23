@@ -10,6 +10,7 @@
 | now | 인재 | いま　| injeh | ima | :heavy_check_mark: |
 | year (duration) | 년 | ねん | nyun | nen | :heavy_check_mark: |
 | N years old | 살 | さい | sal | sai | :heavy_check_mark: |
+| majority (?/20) |  | はたち |  | hatachi |  |
 
 # Family and Friends
 
