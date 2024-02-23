@@ -1,6 +1,6 @@
 
 # Time
-| English | 한글 | ぎらがな | KR-Romanization |　JP-Romaji | Similar? |
+| English | 한글 | ぎらがな | KR-Romanization |　JP-Romaji | Similarity |
 |-|-|-|-|-|-|
 | am | 오전 | ごぜん | oh juhn | gozen | :heavy_check_mark: |
 | pm | 오후 | ごご　| oh hu | gogo | :heavy_check_mark: |
@@ -33,10 +33,10 @@
 | college/university |  | だいがく | deh-hak-kyoh | daigaku | :heavy_check_mark: |
 | student | 학생 | がくせい |　hak-seng | gakusei | :heavy_check_mark: |
 | high school | 고등학교 | こうこう | goh-dung-hak-kyoh | koukou | :heavy_check_mark: |
-| Nth year student | # 학년 | # ねんせい | # hak-nyun | # nensei | |
-| international student |  | りゅうがくせい | guk-jeh-hak-seng | ryuugakusei |  |
-| major | 전공 | せんこう | juhn-gong | senkou | |
-| textbook |  | きょうかしょ |  | kyoukasho | |
+| Nth year student | # 학년 | # ねんせい | # hak-nyun | # nensei | :no_entry: |
+| international student |  | りゅうがくせい | guk-jeh-hak-seng | ryuugakusei | :no_entry: |
+| major | 전공 | せんこう | juhn-gong | senkou | :white_check_mark: |
+| textbook |  | きょうかしょ |  | kyoukasho | :no_entry: |
 
 
 # Greetings
