@@ -35,7 +35,7 @@
 | high school | 고등학교 | こうこう | goh-dung-hak-kyoh | koukou | :heavy_check_mark: |
 | Nth year student | # 학년 | # ねんせい | # hak-nyun | # nensei | |
 | international student |  | りゅうがくせい | guk-jeh-hak-seng | ryuugakusei |  |
-| major | 전곡 | せんこう | juhn-guk | senkou | |
+| major | 전공 | せんこう | juhn-gong | senkou | |
 | textbook |  | きょうかしょ |  | kyoukasho | |
 
 
