@@ -148,6 +148,27 @@ Imagine if the use of Cherokee or Sioux numbers were used in the US for certain 
 | toe |
 
 
+# Techniques
+
+## Blocks
+
+|English|한국|Korean|にほん|Japanese|
+|-|-|-|-|-|
+| High Block |  | |  |  |
+| Down Block |  | |  |  |
+| Inside Block |  | |  |  |
+| Outside Block |  | |  |  |
+| Knife Block |  | |  |  |
+
+
+## Kicks
+
+|English|한국|Korean|にほん|Japanese|
+|-|-|-|-|-|
+| Front Kick |  | ahp-chah-gi |  |  |
+
+
+
 Sources:
 
 [The Karate Lifestyle](https://www.thekaratelifestyle.com/karate-terminology/)
