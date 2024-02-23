@@ -8,6 +8,8 @@
 | minute | 분 |ふん　| bun |  fun |  :heavy_check_mark: |
 | half | 반 | はん　| ban | han | :heavy_check_mark: |
 | now | 인재 | いま　| injeh | ima | :heavy_check_mark: |
+| year (duration) | 년 | ねん | nyun | nen | :heavy_check_mark: |
+| N years old | 살 | さい | sal | sai | :heavy_check_mark: |
 
 # Family and Friends
 
@@ -26,13 +28,13 @@
 
 | English | 한글 | ぎらがな | KR-Romanization |　JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| international student | | | | | |
-| teacher | | | | | |
-| college/university | | | | | |
-| student | | | | | |
-| high school | | | | | |
-| Nth year student | | | | | |
-| major | 전곡 | | | | |
+| teacher | 선셍님 | せんせい | sun-seng-nim | sensei | :heavy_check_mark: |
+| college/university |  | だいがく | deh-hak-kyoh | daigaku | :heavy_check_mark: |
+| student | 학생 | がくせい |　hak-seng | gakusei | :heavy_check_mark: |
+| high school | 고등학교 | こうこう | goh-dung-hak-kyoh | koukou | :heavy_check_mark: |
+| Nth year student | # 학년 | # ねんせい | # hak-nyun | # nensei | |
+| international student |  | りゅうがくせい | guk-jeh-hak-seng | ryuugakusei |  |
+| major | 전곡 | せんもん | juhn-guk | senmon | |
 
 
 # Greetings
@@ -43,8 +45,8 @@
 | is that so? | 진짜 | そうですか　| jin-jja? | sou desu ka? | |
 | telephone | 전화 | でんわ | juhn-hwa | denwa　| :heavy_check_mark: |
 | number | 번호 | ばんご　| buhn-ho | bango | :heavy_check_mark: |
-| year | 년 | ねん　| nyun | nen | :heavy_check_mark: |
-| age | 살 | せい　| sal | sei | :heavy_check_mark: |
+| year (duration) | 년 | ねん　| nyun | nen | :heavy_check_mark: |
+| years old | 살 | せい　| sal | sei | :heavy_check_mark: |
 
 # Nationalities
 
