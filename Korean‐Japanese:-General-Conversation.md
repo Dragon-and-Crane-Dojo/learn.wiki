@@ -35,6 +35,7 @@
 | Nth year student | # 학년 | # ねんせい | # hak-nyun | # nensei | |
 | international student |  | りゅうがくせい | guk-jeh-hak-seng | ryuugakusei |  |
 | major | 전곡 | せんもん | juhn-guk | senmon | |
+| textbook |  | きょうかしょ |  | kyoukasho | |
 
 
 # Greetings
