@@ -33,10 +33,10 @@
 | college/university |  | だいがく | deh-hak-kyoh | daigaku | :heavy_check_mark: |
 | student | 학생 | がくせい |　hak-seng | gakusei | :heavy_check_mark: |
 | high school | 고등학교 | こうこう | goh-dung-hak-kyoh | koukou | :heavy_check_mark: |
-| Nth year student | # 학년 | # ねんせい | # hak-nyun | # nensei | :no_entry: |
-| international student |  | りゅうがくせい | guk-jeh-hak-seng | ryuugakusei | :no_entry: |
-| major | 전공 | せんこう | juhn-gong | senkou | :white_check_mark: |
-| textbook |  | きょうかしょ |  | kyoukasho | :no_entry: |
+| Nth year student | N 학년 | N ねんせい | N hak-nyun | N nensei |  |
+| international student |  | りゅうがくせい | guk-jeh-hak-seng | ryuugakusei |  |
+| major | 전공 | せんこう | juhn-gong | senkou | :check_mark: |
+| textbook |  | きょうかしょ |  | kyoukasho |  |
 
 
 # Greetings
@@ -90,7 +90,7 @@
 | job/occupation |직업 | しごと　| jii-guhp | shigoto | |
 | housewife | | しゅふ　| | shufu | |
 | nurse | | | | | |
-| grad student | | だいがく　いんせい | deh-hak-seng | daigaku insei | :heavy_check_mark: |
+| grad student | 대학원생 | だいがく　いんせい | deh-hak-won-seng | daigaku insei | :heavy_check_mark: |
 | doctor | 의사 | いしゃ　| ui-sah | isha | :heavy_check_mark: |
 | lawyer | 병운사 | べんごし　| byung-oon-sah |  bengoshi | :heavy_check_mark: |
 | office worker | 회사인 | けいしゃいん | heh-sah-in | keishain | :heavy_check_mark: |
