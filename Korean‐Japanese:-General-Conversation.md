@@ -2,12 +2,12 @@
 # Time
 | English | 한글 | ぎらがな | KR-Romanization |　JP-Romaji | Similarity |
 |-|-|-|-|-|-|
-| am | 오전 | ごぜん | oh juhn | gozen | :heavy_check_mark: |
-| pm | 오후 | ごご　| oh hu | gogo | :heavy_check_mark: |
-| o'clock | 시 | じ　| shi | ji |  :heavy_check_mark: |
-| minute | 분 |ふん　| bun |  fun |  :heavy_check_mark: |
-| half | 반 | はん　| ban | han | :heavy_check_mark: |
-| now | 인재 | いま　| injeh | ima | :heavy_check_mark: |
+| am | 오전 | ごぜん | oh-jun | gozen | :heavy_check_mark: |
+| pm | 오후 | ごご　| oh-hoo | gogo | :heavy_check_mark: |
+| o'clock | 시 | じ　| shee | ji |  :heavy_check_mark: |
+| minute | 분 |ふん　| boon |  fun |  :heavy_check_mark: |
+| half | 반 | はん　| bahn | han | :heavy_check_mark: |
+| now | 인재 | いま　| een-jeh | ima | :heavy_check_mark: |
 | year (duration) | 년 | ねん | nyun | nen | :heavy_check_mark: |
 | N years old | 살 | さい | sal | sai | :heavy_check_mark: |
 | majority (?/20) |  | はたち |  | hatachi |  |
@@ -18,11 +18,13 @@
 |-|-|-|-|-|-|
 | me | | わたし | nah | watashi | |
 | friend | | ともだち| chin-goo | tomodachi | |
-| family | | かぞく| ga-jok | kazoku | :heavy_check_mark: |
-| | | | | | |
-| | | | | | |
-| | | | | | |
-| | | | | | |
+| family | | かぞく | gah-jok | kazoku | :heavy_check_mark: |
+| father | 아버지 | おとうさん | ah-buh-jee | otousan | |
+| mother | 어머니 | おかあさん | uh-muh-nee | okaasan | |
+| elder brother | 형 / 오빠 | おにいさん | hyung / op-pah | oniisan | |
+| elder sister | 누나 / 언니 | おねえさん | noo-nah / un-nee | oneesan | :heavy_check_mark: |
+| younger brother | 동셍 | おとおと | dong-seng | otouto | |
+| younger sister | 동셍 | いもと | dong-seng | imouto | |
 
 
 # School
@@ -31,11 +33,11 @@
 |-|-|-|-|-|-|
 | teacher | 선셍님 | せんせい | sun-seng-nim | sensei | :heavy_check_mark: |
 | college/university |  | だいがく | deh-hak-kyoh | daigaku | :heavy_check_mark: |
-| student | 학생 | がくせい |　hak-seng | gakusei | :heavy_check_mark: |
+| student | 학생 | がくせい | hak-seng | gakusei | :heavy_check_mark: |
 | high school | 고등학교 | こうこう | goh-dung-hak-kyoh | koukou | :heavy_check_mark: |
 | Nth year student | N 학년 | N ねんせい | N hak-nyun | N nensei |  |
 | international student |  | りゅうがくせい | guk-jeh-hak-seng | ryuugakusei |  |
-| major | 전공 | せんこう | juhn-gong | senkou | :check_mark: |
+| major | 전공 | せんこう | juhn-gong | senkou | :heavy_check_mark: |
 | textbook |  | きょうかしょ |  | kyoukasho |  |
 
 
@@ -69,18 +71,18 @@
 
 | English | 한글 | ぎらがな | KR-Romanization |　JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| major | 전공 | せんこう | jun-gong | senkou | |
+| major | 전공 | せんこう | jun-gong | senkou | heavy_check_mark: |
 | math | 수학 | | | | |
-| biology | 새물락 | |
-| literature | bungaku | |
-| science | kagaku | |
-| politics | seiji | |
-| international relations | | kokusai kankei |
-| engineering | | |
-| history | | rekushi |
-| economics | 경재 | keizai | |
-| anthropology | | jinruigaku |
-| Asia studies | | ajian kyou |
+| biology | 새물락 | | | | |
+| literature | | | | bungaku | |
+| science | | | | kagaku | |
+| politics | | | | seiji | |
+| international relations | | | | kokusai kankei | |
+| engineering | | | | |
+| history | | | | rekushi | |
+| economics | 경재 |  |  | keizai | |
+| anthropology | | | | jinruigaku | |
+| Asia studies | | | | ajian kyou | |
 
 
 # Occupations
