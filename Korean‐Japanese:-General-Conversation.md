@@ -73,16 +73,16 @@
 |-|-|-|-|-|-|
 | major | 전공 | せんこう | jun-gong | senkou | heavy_check_mark: |
 | math | 수학 | | | | |
-| biology | 새물락 | | | | |
+| biology | 새물락 | せいぶつがく | | | |
 | literature | | | | bungaku | |
-| science | | | | kagaku | |
+| science | | かがく | | kagaku | |
 | politics | | | | seiji | |
 | international relations | | | | kokusai kankei | |
-| engineering | | | | |
-| history | | | | rekushi | |
-| economics | 경재 |  |  | keizai | |
+| engineering | | こうがく | | kougaku | |
+| history | | れくし | | rekushi | |
+| economics | 경재 | けいざい |  | keizai | |
 | anthropology | | | | jinruigaku | |
-| Asia studies | | | | ajian kyou | |
+| Asia studies | | | | ajian kenkyuu | |
 
 
 # Occupations
@@ -91,7 +91,7 @@
 |-|-|-|-|-|-|
 | job/occupation |직업 | しごと　| jii-guhp | shigoto | |
 | housewife | | しゅふ　| | shufu | |
-| nurse | | | | | |
+| nurse | 간호사 | かんごし | gan-hoh-sah | kangoshi | :heavy_check_mark: |
 | grad student | 대학원생 | だいがく　いんせい | deh-hak-won-seng | daigaku insei | :heavy_check_mark: |
 | doctor | 의사 | いしゃ　| ui-sah | isha | :heavy_check_mark: |
 | lawyer | 병운사 | べんごし　| byung-oon-sah |  bengoshi | :heavy_check_mark: |
