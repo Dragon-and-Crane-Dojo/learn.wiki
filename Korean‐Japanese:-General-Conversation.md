@@ -16,9 +16,9 @@
 
 | English | 한글 | ぎらがな | KR-Romanization |　JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| me | | わたし | nah | watashi | |
-| friend | | ともだち| chin-goo | tomodachi | |
-| family | | かぞく | gah-jok | kazoku | :heavy_check_mark: |
+| me | 나 | わたし | nah | watashi | |
+| friend | 친구 | ともだち| chin-goo | tomodachi | |
+| family | 가족 | かぞく | gah-jok | kazoku | :heavy_check_mark: |
 | father | 아버지 | おとうさん | ah-buh-jee | otousan | |
 | mother | 어머니 | おかあさん | uh-muh-nee | okaasan | |
 | elder brother | 형 / 오빠 | おにいさん | hyung / op-pah | oniisan | |
@@ -32,7 +32,7 @@
 | English | 한글 | ぎらがな | KR-Romanization |　JP-Romaji | Similar? |
 |-|-|-|-|-|-|
 | teacher | 선셍님 | せんせい | sun-seng-nim | sensei | :heavy_check_mark: |
-| college/university |  | だいがく | deh-hak-kyoh | daigaku | :heavy_check_mark: |
+| college/university | 대학교 | だいがく | deh-hak-kyoh | daigaku | :heavy_check_mark: |
 | student | 학생 | がくせい | hak-seng | gakusei | :heavy_check_mark: |
 | high school | 고등학교 | こうこう | goh-dung-hak-kyoh | koukou | :heavy_check_mark: |
 | Nth year student | N 학년 | N ねんせい | N hak-nyun | N nensei |  |
@@ -92,7 +92,7 @@
 | job/occupation |직업 | しごと　| jii-guhp | shigoto | |
 | housewife | | しゅふ　| | shufu | |
 | nurse | 간호사 | かんごし | gan-hoh-sah | kangoshi | :heavy_check_mark: |
-| grad student | 대학원생 | だいがく　いんせい | deh-hak-won-seng | daigaku insei | :heavy_check_mark: |
+| grad student | 대학원생 | だいがく いんせい | deh-hak-won-seng | daigaku insei | :heavy_check_mark: |
 | doctor | 의사 | いしゃ　| ui-sah | isha | :heavy_check_mark: |
 | lawyer | 병운사 | べんごし　| byung-oon-sah |  bengoshi | :heavy_check_mark: |
 | office worker | 회사인 | けいしゃいん | heh-sah-in | keishain | :heavy_check_mark: |
