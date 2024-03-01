@@ -97,3 +97,21 @@
 | lawyer | 병운사 | べんごし　| byung-oon-sah |  bengoshi | :heavy_check_mark: |
 | office worker | 회사인 | けいしゃいん | heh-sah-in | keishain | :heavy_check_mark: |
 | teacher (self) | 선셍님 | せんせい | suhn-sehng-nim | sensei | :heavy_check_mark: |
+
+
+# Pronouns
+
+| English | 한글 | ぎらがな | KR-Romanization |　JP-Romaji | Similar? |
+|-|-|-|-|-|-|
+| this | 이것 | これ | ee-gut | kore | |
+| that | 그것 | それ | gu-gut | sore | |
+| that there | 저것 | あれ | juh-gut | are | |
+| here | 여기 | ここ | yuh-gee | koko | |
+| there | 거기 | そこ | guh-gee | soko | |
+| over there | 저기 | あそこ | juh-gee | asoko | |
+
+# Shopping
+
+| English | 한글 | ぎらがな | KR-Romanization |　JP-Romaji | Similar? |
+|-|-|-|-|-|-|
+|  |  |  |  |  | |
