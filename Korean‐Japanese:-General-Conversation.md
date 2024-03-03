@@ -38,7 +38,7 @@
 | Nth year student | N 학년 | N ねんせい | N hak-nyun | N nensei |  |
 | international student |  | りゅうがくせい | guk-jeh-hak-seng | ryuugakusei |  |
 | major | 전공 | せんこう | juhn-gong | senkou | :heavy_check_mark: |
-| textbook |  | きょうかしょ |  | kyoukasho |  |
+| textbook | 교과서 | きょうかしょ | gyoh-gwah-suh | kyoukasho | :heavy_check_mark: |
 
 
 # Greetings
