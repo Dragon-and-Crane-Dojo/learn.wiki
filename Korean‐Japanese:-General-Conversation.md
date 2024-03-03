@@ -1,6 +1,6 @@
 
 # Time
-| English | 한글 | ぎらがな | KR-Romanization |　JP-Romaji | Similarity |
+| English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similarity |
 |-|-|-|-|-|-|
 | am | 오전 | ごぜん | oh-jun | gozen | :heavy_check_mark: |
 | pm | 오후 | ごご　| oh-hoo | gogo | :heavy_check_mark: |
@@ -14,7 +14,7 @@
 
 # Family and Friends
 
-| English | 한글 | ぎらがな | KR-Romanization |　JP-Romaji | Similar? |
+| English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
 | me | 나 | わたし | nah | watashi | |
 | friend | 친구 | ともだち| chin-goo | tomodachi | |
@@ -29,7 +29,7 @@
 
 # School
 
-| English | 한글 | ぎらがな | KR-Romanization |　JP-Romaji | Similar? |
+| English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
 | teacher | 선셍님 | せんせい | sun-seng-nim | sensei | :heavy_check_mark: |
 | college/university | 대학교 | だいがく | deh-hak-kyoh | daigaku | :heavy_check_mark: |
@@ -43,7 +43,7 @@
 
 # Greetings
 
-| English | 한글 | ぎらがな | KR-Romanization |　JP-Romaji | Similar? |
+| English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
 | that's right | 마자요 | そうです | ma-ja-yo | sou desu | |
 | is that so? | 진짜 | そうですか　| jin-jja? | sou desu ka? | |
@@ -54,7 +54,7 @@
 
 # Nationalities
 
-| English | 한글 | ぎらがな | KR-Romanization |　JP-Romaji | Similar? |
+| English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
 | language | 어 | ご　| uh | go | |
 | writing system | 글 | かな　| gul | kana | :heavy_check_mark: |
@@ -69,7 +69,7 @@
 
 # Majors
 
-| English | 한글 | ぎらがな | KR-Romanization |　JP-Romaji | Similar? |
+| English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
 | major | 전공 | せんこう | jun-gong | senkou | :heavy_check_mark: |
 | math | 수학 | | | | |
@@ -87,7 +87,7 @@
 
 # Occupations
 
-| English | 한글 | ぎらがな | KR-Romanization |　JP-Romaji | Similar? |
+| English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
 | job/occupation |직업 | しごと　| jii-guhp | shigoto | |
 | housewife | | しゅふ　| | shufu | |
@@ -101,7 +101,7 @@
 
 # Pronouns
 
-| English | 한글 | ぎらがな | KR-Romanization |　JP-Romaji | Similar? |
+| English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
 | this | 이것 | これ | ee-gut | kore | |
 | that | 그것 | それ | gu-gut | sore | |
@@ -112,6 +112,6 @@
 
 # Shopping
 
-| English | 한글 | ぎらがな | KR-Romanization |　JP-Romaji | Similar? |
+| English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
 |  |  |  |  |  | |
