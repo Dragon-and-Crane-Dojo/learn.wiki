@@ -71,7 +71,7 @@
 
 | English | 한글 | ぎらがな | KR-Romanization |　JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| major | 전공 | せんこう | jun-gong | senkou | heavy_check_mark: |
+| major | 전공 | せんこう | jun-gong | senkou | :heavy_check_mark: |
 | math | 수학 | | | | |
 | biology | 새물락 | せいぶつがく | | | |
 | literature | | | | bungaku | |
@@ -79,7 +79,7 @@
 | politics | | | | seiji | |
 | international relations | | | | kokusai kankei | |
 | engineering | | こうがく | | kougaku | |
-| history | | れくし | | rekushi | |
+| history | 역사 | れくし | yuk-sah | rekushi | :heavy_check_mark: |
 | economics | 경재 | けいざい |  | keizai | |
 | anthropology | | | | jinruigaku | |
 | Asia studies | | | | ajian kenkyuu | |
