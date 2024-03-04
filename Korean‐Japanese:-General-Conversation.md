@@ -72,6 +72,7 @@
 | English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
 | major | 전공 | せんこう | jun-gong | senkou | :heavy_check_mark: |
+| subject | 과목 |  |  |  |  |
 | math | 수학 | | | | |
 | biology | 새물락 | せいぶつがく | | | |
 | literature | | | | bungaku | |
