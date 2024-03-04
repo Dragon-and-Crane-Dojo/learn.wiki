@@ -97,7 +97,7 @@
 | grad student | 대학원생 | だいがく いんせい | deh-hak-won-seng | daigaku insei | :heavy_check_mark: |
 | doctor | 의사 | いしゃ　| ui-sah | isha | :heavy_check_mark: |
 | lawyer | 병운사 | べんごし　| byung-oon-sah |  bengoshi | :heavy_check_mark: |
-| office worker | 회사인 | けいしゃいん | heh-sah-in | keishain | :heavy_check_mark: |
+| office worker | 회사인 / 직장인 | けいしゃいん | heh-sah-in / jik-jang-in | keishain | :heavy_check_mark: |
 | teacher (self) | 선셍님 | せんせい | suhn-sehng-nim | sensei | :heavy_check_mark: |
 
 
