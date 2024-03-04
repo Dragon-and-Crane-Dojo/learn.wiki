@@ -10,6 +10,19 @@ Moreover, the training of basketball mirrors karate, with its progression starti
  - shooting ~ jump kicks
 
 
+# Stretching
+
+ * walking
+   * knee highs
+   * kick back
+   * knee to chest walk
+   * frankenstein walk
+   * knee swivel out
+ * wall stretches
+   * fwd leg swing
+   * side leg swing
+   * figure-4 wall sits
+
 # Ball Handling drills
 
 ## stationary (10 per side)
@@ -30,9 +43,18 @@ Moreover, the training of basketball mirrors karate, with its progression starti
   * back bounce pass
   * bounce between legs
 
-* repeat all dribbling drills on the move
+* walking dribbling
+ * (wide-cross, wide-cross) x (waist, knee high)
+ * (cross-cross) x (waist, knee high)
+ * in-out-cross-wide, in-out-cross-wide
+ * 45 degree zigzag:
+  * dribble-btwn, dribble-btwn
+  * dribble-behind, dribble-behind
+ * cross-btwn
+ * cross-behind, cross-behind
+ * cross-btwn-behind, cross-btwn-behind
+ * front-back x (waist, knee) x (R, L)
 
-* repeat all dribbling drills 2 handed
-  * translation symmetry
-  * mirror symmetry
-  * replace in-out &rarr; front-back
+* dribble-hop-pivot
+ * LP-fwd-low, LP-back-low
+ * LP-fwd-high, LP-back-low
