@@ -67,12 +67,13 @@
 | England | 영국 | いぎりす　| yuhng-guk | igirisu | |
 | English | 영어 | えいご | yuhng-uh | eigo | :heavy_check_mark: |
 
-# Majors
+# Areas of Study
 
 | English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
 | major | 전공 | せんこう | jun-gong | senkou | :heavy_check_mark: |
 | subject | 과목 |  |  |  |  |
+| interest | 관심이 |  |  |  |  |
 | math | 수학 | | | | |
 | biology | 새물락 | せいぶつがく | | | |
 | literature | | | | bungaku | |
