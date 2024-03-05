@@ -1,5 +1,17 @@
+# Genki Intro - Greetings
 
-# Time
+| English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
+|-|-|-|-|-|-|
+| that's right | 마자요 | そうです | ma-ja-yo | sou desu | |
+| is that so? | 진짜 | そうですか　| jin-jja? | sou desu ka? | |
+| telephone | 전화 | でんわ | juhn-hwa | denwa　| :heavy_check_mark: |
+| number | 번호 | ばんご　| buhn-ho | bango | :heavy_check_mark: |
+| year (duration) | 년 | ねん　| nyun | nen | :heavy_check_mark: |
+| years old | 살 | せい　| sal | sei | :heavy_check_mark: |
+
+# Genki Level 1
+
+## Time
 | English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similarity |
 |-|-|-|-|-|-|
 | am | 오전 | ごぜん | oh-jun | gozen | :heavy_check_mark: |
@@ -12,7 +24,7 @@
 | N years old | 살 | さい | sal | sai | :heavy_check_mark: |
 | majority (?/20) |  | はたち |  | hatachi |  |
 
-# Family and Friends
+## Family and Friends
 
 | English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
@@ -27,7 +39,7 @@
 | younger sister | 동셍 | いもと | dong-seng | imouto | |
 
 
-# School
+## School
 
 | English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
@@ -41,18 +53,7 @@
 | textbook | 교과서 | きょうかしょ | gyoh-gwah-suh | kyoukasho | :heavy_check_mark: |
 
 
-# Greetings
-
-| English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
-|-|-|-|-|-|-|
-| that's right | 마자요 | そうです | ma-ja-yo | sou desu | |
-| is that so? | 진짜 | そうですか　| jin-jja? | sou desu ka? | |
-| telephone | 전화 | でんわ | juhn-hwa | denwa　| :heavy_check_mark: |
-| number | 번호 | ばんご　| buhn-ho | bango | :heavy_check_mark: |
-| year (duration) | 년 | ねん　| nyun | nen | :heavy_check_mark: |
-| years old | 살 | せい　| sal | sei | :heavy_check_mark: |
-
-# Nationalities
+## Nationalities
 
 | English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
@@ -87,7 +88,7 @@
 | Asia studies | | | | ajian kenkyuu | |
 
 
-# Occupations
+## Occupations
 
 | English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
@@ -101,18 +102,9 @@
 | teacher (self) | 선셍님 | せんせい | suhn-sehng-nim | sensei | :heavy_check_mark: |
 
 
-# Pronouns
+# Genki Level 2
 
-| English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
-|-|-|-|-|-|-|
-| this | 이것 | これ | ee-gut | kore | |
-| that | 그것 | それ | gu-gut | sore | |
-| that there | 저것 | あれ | juh-gut | are | |
-| here | 여기 | ここ | yuh-gee | koko | |
-| there | 거기 | そこ | guh-gee | soko | |
-| over there | 저기 | あそこ | juh-gee | asoko | |
-
-# Determiner Pronouns
+## Determiner Pronouns
 
 | English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
@@ -131,9 +123,35 @@
 | who | 누구 | だれ | nuu-guu | dare | |
 
 
-
-# Shopping
+## Food
 
 | English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-|  |  |  |  |  | |
+| delicious |  | おいしい |  | oishii | |
+| fish |  | さかな |  | sakana | |
+| meat |  | にく |  | niku | |
+| vegetables |  | あさい |  | yasai | |
+| pork cutlet |  | とんかつ |  | tonkatsu | |
+| menu |  | メニユー |  | menyuu | |
+
+## Shopping
+
+| English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
+|-|-|-|-|-|-|
+| umbrella |  |  |  |  | |
+| bicycle |  |  |  |  | |
+| T-shirt |  |  |  |  | |
+| smartphone |  |  |  |  | |
+| bag |  |  |  |  | |
+| newspaper |  |  |  |  | |
+| jeans |  |  |  |  | |
+| wallet |  |  |  |  | |
+| pen |  |  |  |  | |
+| book |  |  |  |  | |
+| hat |  |  |  |  | |
+| watch |  |  |  |  | |
+| notebook |  |  |  |  | |
+
+| English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
+|-|-|-|-|-|-|
+| umbrella |  |  |  |  | |
