@@ -152,6 +152,25 @@
 | watch |  |  |  |  | |
 | notebook |  |  |  |  | |
 
+## Shopping Expressions
 | English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| umbrella |  |  |  |  | |
+| welcome! |  |  |  |  | |
+| in that case... |  |  |  |  | |
+| thank you |  |  |  |  | |
+| here you go (please) |  |  |  |  | |
+| yen |  |  |  |  | |
+| how much |  |  |  |  | |
+| expensive |  |  |  |  | |
+| please |  |  |  |  | |
+| may i have... |  |  |  |  | |
+
+## Shopping Locales
+| English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
+|-|-|-|-|-|-|
+| toilet |  |  |  |  | |
+| convenience store |  |  |  |  | |
+| bank |  |  |  |  | |
+| library |  |  |  |  | |
+| post office |  |  |  |  | |
+
