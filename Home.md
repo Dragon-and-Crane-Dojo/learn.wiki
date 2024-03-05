@@ -31,13 +31,14 @@ Welcome to the kara-schole wiki!
 * Quadrupedal Motion
 * Agility Ladder
 
-## Boxing
-
 # Cross Discipline Training
 
+* Boxing
+* Kickboxing
 * Capoeira
-* Wrestling
-* Basketball
+* [[Wrestling]]
+* [[Basketball]]
+* [[Judo]]
 
 ## Theatrics
 
