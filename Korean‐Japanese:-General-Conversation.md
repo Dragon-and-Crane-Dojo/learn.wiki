@@ -112,6 +112,26 @@
 | there | 거기 | そこ | guh-gee | soko | |
 | over there | 저기 | あそこ | juh-gee | asoko | |
 
+# Determiner Pronouns
+
+| English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
+|-|-|-|-|-|-|
+| this | 이것 | これ | ee-gut | kore | |
+| that | 그것 | それ | g'-gut | sore | |
+| that there | 저것 | あれ | juh-gut | are | |
+| which | 어뜬것 | どれ | uh-tt'n-gut | dore | |
+| this ___ | 이__ | この＿＿ | ee ___ | kono | |
+| that ___ | 그__ | その＿＿ | gu ___ | sono | |
+| that there ___ | 저건__ | あの＿＿ | juh-gun__ | ano | |
+| which ___ | 어떤__ | どの＿＿ | uh-ttun |  | |
+| here | 여기 | ここ | yuh-gee | koko | |
+| there | 거기 | そこ | guh-gee | soko | |
+| over there | 저기 | あそこ | juh-gee | asoko | |
+| where | 어디 | どこ | uh-dee | doko | |
+| who | 누구 | だれ | nuu-guu | dare | |
+
+
+
 # Shopping
 
 | English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
