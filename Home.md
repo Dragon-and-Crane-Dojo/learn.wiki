@@ -1,14 +1,18 @@
 Welcome to the kara-schole wiki!
 
-# Note to Parents
+# What is Karate?
 
-* Welcome
+* Welcome to Parents
+* Dojo Lineage
 * Testing
-
-# Basics - White Belt
-
-* Belt
+* Glossary of Terms
+* History of Japanese Martial Arts
 * Mental Preparation
+* Belt
+
+# Basics
+
+## White Belt Material
 * Punching
 * Blocking
 * Kicking
@@ -46,19 +50,14 @@ Welcome to the kara-schole wiki!
 * Headstand
 * Improv Games
 
-# General Education
-
-* reading cursive
+# STEM
 * math: summation
 
 # Culture
+* reading cursive
 * Korean Hangul (한글) Alphabet
 * Korean Games
 
-# Math
-* Summation
-
 ## Language
-
 * [[Korean‐Japanese:-Dojo-Terms]]
 * [[Korean‐Japanese:-General Conversation]]
