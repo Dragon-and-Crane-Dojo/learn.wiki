@@ -25,9 +25,11 @@
   * 1 foot front to back
 
 # Falling
-* 2 steps backfall
+* 2 steps back fall
+* side fall
 * gymnastics roll
 * shoulder roll
+* 3-person tabletop back fall
 
 # Pins
 * side arm around waist
