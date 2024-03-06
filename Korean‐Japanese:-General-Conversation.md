@@ -1,4 +1,26 @@
-# Genki Intro - Greetings
+# Genki Intro - Expressions
+
+| English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
+|-|-|-|-|-|-|
+| good morning | | おはよう |  | ohaiyou | |
+| good afternoon | | こんいちは |  | konnichiwa | |
+| good evening | | こんばんは |  | kombanwa | |
+| farewell |  | さよなら |  | sayonara | |
+| good night |  | おやすみなさい |  | oyasuminasai | |
+| thank you |  | ありがとう |  | arigatou | |
+| excuse me |  | すみまえん |  | sumimasen | |
+| no (it's nothing) |　| いいえ |  | iie | |
+| i'm going |  | いってきます |  | ittekimasu | |
+| go well |  | いってらっしゃい |  | itterasshai | |
+| i'm back |  | ただいま |  | tadaima | |
+| welcome back |  | おかえりなさい |  | okaerinasai | |
+| bon apetit |  | いただきます |  | itadakimasu | |
+| i ate well |  | ごちそうさまでした |  | gochisousamadeshita | |
+| pleased to meet you |  | 初めまして。よろしく　おねがいします |  | hajimemashite. yoroshiku onegaishimasu | |
+
+# Genki Level 1
+
+## Misc
 
 | English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
@@ -9,7 +31,6 @@
 | year (duration) | 년 | ねん　| nyun | nen | :heavy_check_mark: |
 | years old | 살 | せい　| sal | sei | :heavy_check_mark: |
 
-# Genki Level 1
 
 ## Time
 | English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similarity |
@@ -138,18 +159,18 @@
 
 | English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| umbrella |  |  |  |  | |
-| bicycle |  |  |  |  | |
-| T-shirt |  |  |  |  | |
-| smartphone |  |  |  |  | |
-| bag |  |  |  |  | |
-| newspaper |  |  |  |  | |
-| jeans |  |  |  |  | |
-| wallet |  |  |  |  | |
-| pen |  |  |  |  | |
-| book |  |  |  |  | |
-| hat |  |  |  |  | |
-| watch |  |  |  |  | |
+| umbrella | 우산 |  |  | kasan | |
+| bicycle | 자정거 |  |  | jitensha | |
+| T-shirt | 티쌰스 |  |  | Tshyatsu | |
+| smartphone |  |  |  | sumaho | |
+| bag | 가방 |  |  | kaban | |
+| newspaper | 신문 |  |  | shimbun | |
+| jeans |  |  |  | jinsuru | |
+| wallet | 지갑 |  |  |  | |
+| pen | 볼팬 |  |  | pe | |
+| book | 책 |  |  |  | |
+| hat | 모자 |  |  |  | |
+| watch | 시개 |  |  |  | |
 | notebook |  |  |  |  | |
 
 ## Shopping Expressions
