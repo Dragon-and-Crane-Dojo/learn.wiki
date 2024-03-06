@@ -1,6 +1,6 @@
 # Genki Intro - Expressions
 
-| English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
+| English | 한글 |  にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
 | good morning | | おはよう |  | ohaiyou | |
 | good afternoon | | こんいちは |  | konnichiwa | |
@@ -20,9 +20,9 @@
 
 
 
-## Numeric Contractions - JP
+## Numeric Contractions (genki p44)
 
-| Context | | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+| Context | にほんご | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 |-|-|-|-|-|-|-|-|-|-|-|-|
 | Hour | じ |  |  |  | よじ |  |  |  |  | くじ |  |
 | Minute | ふん | いっぷん |  | さんぷん | よんぷん |  | ろっぷん |  | はっぷん |  |  |
@@ -37,7 +37,7 @@
 
 ## Misc
 
-| English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
 | that's right | 마자요 | そうです | ma-ja-yo | sou desu | |
 | is that so? | 진짜 | そうですか　| jin-jja? | sou desu ka? | |
@@ -48,7 +48,7 @@
 
 
 ## Time
-| English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similarity |
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similarity |
 |-|-|-|-|-|-|
 | am | 오전 | ごぜん | oh-jun | gozen | :heavy_check_mark: |
 | pm | 오후 | ごご　| oh-hoo | gogo | :heavy_check_mark: |
@@ -62,7 +62,7 @@
 
 ## Family and Friends
 
-| English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
 | me | 나 | わたし | nah | watashi | |
 | friend | 친구 | ともだち| chin-goo | tomodachi | |
@@ -77,7 +77,7 @@
 
 ## School
 
-| English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
 | teacher | 선셍님 | せんせい | sun-seng-nim | sensei | :heavy_check_mark: |
 | college/university | 대학교 | だいがく | deh-hak-kyoh | daigaku | :heavy_check_mark: |
@@ -91,7 +91,7 @@
 
 ## Nationalities
 
-| English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
 | language | 어 | ご　| uh | go | |
 | writing system | 글 | かな　| gul | kana | :heavy_check_mark: |
@@ -106,7 +106,7 @@
 
 # Areas of Study
 
-| English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
 | major | 전공 | せんこう | jun-gong | senkou | :heavy_check_mark: |
 | subject | 과목 |  |  |  |  |
@@ -126,7 +126,7 @@
 
 ## Occupations
 
-| English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
 | job/occupation |직업 | しごと　| jii-guhp | shigoto | |
 | housewife | | しゅふ　| | shufu | |
@@ -152,7 +152,7 @@
 
 ## Determiner Pronouns
 
-| English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
 | this | 이것 | これ | ee-gut | kore | |
 | that | 그것 | それ | g'-gut | sore | |
@@ -171,7 +171,7 @@
 
 ## Food
 
-| English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
 | delicious |  | おいしい |  | oishii | |
 | fish |  | さかな |  | sakana | |
@@ -182,7 +182,7 @@
 
 ## Shopping
 
-| English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
 | umbrella | 우산 |  |  | kasan | |
 | bicycle | 자정거 |  |  | jitensha | |
@@ -199,7 +199,7 @@
 | notebook |  |  |  |  | |
 
 ## Shopping Expressions
-| English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
 | welcome! |  |  |  |  | |
 | in that case... |  |  |  |  | |
@@ -212,7 +212,7 @@
 | may i have... |  |  |  |  | |
 
 ## Shopping Locales
-| English | 한글 | ぎらがな | KR-Romanization | JP-Romaji | Similar? |
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
 | toilet |  |  |  |  | |
 | convenience store |  |  |  |  | |
