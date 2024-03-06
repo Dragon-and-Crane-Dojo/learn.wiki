@@ -2,21 +2,22 @@
 
 | English | 한글 |  にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| good morning | | おはよう |  | ohaiyou | |
-| good afternoon | | こんいちは |  | konnichiwa | |
-| good evening | | こんばんは |  | kombanwa | |
-| farewell |  | さよなら |  | sayonara | |
-| good night |  | おやすみなさい |  | oyasuminasai | |
-| thank you |  | ありがとう |  | arigatou | |
-| excuse me |  | すみまえん |  | sumimasen | |
-| no (it's nothing) |　| いいえ |  | iie | |
-| i'm going |  | いってきます |  | ittekimasu | |
-| go well |  | いってらっしゃい |  | itterasshai | |
+| good morning | 안녕하세요 | おはよう |  | ohaiyou | |
+| good afternoon | 안녕하세요 | こんいちは |  | konnichiwa | |
+| good evening | 안녕하세요 | こんばんは |  | kombanwa | |
+| farewell | 안녕하가세요 | さよなら |  | sayonara | |
+| good night | 안녕하주무시세요 | おやすみなさい |  | oyasuminasai | |
+| thank you | 가맙습니다 | ありがとう |  | arigatou | |
+| thank you (polite) | 감사합니다 | ありがとう ございます |  | arigatou gozaimasu | |
+| excuse me | 죄상합니다 | すみまえん |  | sumimasen | |
+| no (it's nothing) | 아니에요　| いいえ |  | iie | |
+| i'm going | 가요 | いってきます |  | ittekimasu | |
+| go well | 잘가 | いってらっしゃい |  | itterasshai | |
 | i'm back |  | ただいま |  | tadaima | |
 | welcome back |  | おかえりなさい |  | okaerinasai | |
-| bon apetit |  | いただきます |  | itadakimasu | |
-| i ate well |  | ごちそうさまでした |  | gochisousamadeshita | |
-| pleased to meet you |  | 初めまして。よろしく　おねがいします |  | hajimemashite. yoroshiku onegaishimasu | |
+| bon apetit | 진지잡스세요 | いただきます |  | itadakimasu | |
+| i ate well | 잘먹었읍니다 | ごちそうさまでした |  | gochisousamadeshita | |
+| pleased to meet you | 만나서 방갑습니다 | 初めまして。よろしく　おねがいします |  | hajimemashite. yoroshiku onegaishimasu | |
 
 
 
@@ -52,10 +53,10 @@
 |-|-|-|-|-|-|
 | am | 오전 | ごぜん | oh-jun | gozen | :heavy_check_mark: |
 | pm | 오후 | ごご　| oh-hoo | gogo | :heavy_check_mark: |
-| o'clock | 시 | じ　| shee | ji |  :heavy_check_mark: |
-| minute | 분 |ふん　| boon |  fun |  :heavy_check_mark: |
-| half | 반 | はん　| bahn | han | :heavy_check_mark: |
-| now | 인재 | いま　| een-jeh | ima | :heavy_check_mark: |
+| o'clock | 시 | じ | shee | ji |  :heavy_check_mark: |
+| minute | 분 |ふん | boon |  fun |  :heavy_check_mark: |
+| half | 반 | はん | bahn | han | :heavy_check_mark: |
+| now | 인재 | いま | een-jeh | ima | :heavy_check_mark: |
 | year (duration) | 년 | ねん | nyun | nen | :heavy_check_mark: |
 | N years old | 살 | さい | sal | sai | :heavy_check_mark: |
 | majority (?/20) |  | はたち |  | hatachi |  |
@@ -128,25 +129,14 @@
 
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| job/occupation |직업 | しごと　| jii-guhp | shigoto | |
-| housewife | | しゅふ　| | shufu | |
+| job/occupation |직업 | しごと | jii-guhp | shigoto | |
+| housewife | | しゅふ | | shufu | |
 | nurse | 간호사 | かんごし | gan-hoh-sah | kangoshi | :heavy_check_mark: |
 | grad student | 대학원생 | だいがく いんせい | deh-hak-won-seng | daigaku insei | :heavy_check_mark: |
-| doctor | 의사 | いしゃ　| ui-sah | isha | :heavy_check_mark: |
-| lawyer | 병운사 | べんごし　| byung-oon-sah |  bengoshi | :heavy_check_mark: |
+| doctor | 의사 | いしゃ | ui-sah | isha | :heavy_check_mark: |
+| lawyer | 병운사 | べんごし | byung-oon-sah |  bengoshi | :heavy_check_mark: |
 | office worker | 직장인 (회사) / 직장인 | けいしゃいん |  jik-jang-in (heh-sah) | keishain | :heavy_check_mark: |
 | teacher (self) | 선셍님 | せんせい | suhn-sehng-nim | sensei | :heavy_check_mark: |
-
-
-## Hours
-
-## Minutes
-
-## Year - Age
-
-## Year - Time
-
-
 
 # Genki Level 2
 
@@ -160,7 +150,7 @@
 | which | 어뜬것 | どれ | uh-tt'n-gut | dore | |
 | this ___ | 이__ | この＿＿ | ee ___ | kono | |
 | that ___ | 그__ | その＿＿ | gu ___ | sono | |
-| that there ___ | 저건__ | あの＿＿ | juh-gun__ | ano | |
+| that there ___ | 저거__ | あの＿＿ | juh-guh__ | ano | |
 | which ___ | 어떤__ | どの＿＿ | uh-ttun |  | |
 | here | 여기 | ここ | yuh-gee | koko | |
 | there | 거기 | そこ | guh-gee | soko | |
@@ -173,50 +163,50 @@
 
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| delicious |  | おいしい |  | oishii | |
-| fish |  | さかな |  | sakana | |
-| meat |  | にく |  | niku | |
-| vegetables |  | あさい |  | yasai | |
-| pork cutlet |  | とんかつ |  | tonkatsu | |
+| delicious | 맛있다 | おいしい | mah-shiit-dah | oishii | |
+| fish | 생선 | さかな |  | sakana | |
+| meat | 고기 | にく |  | niku | |
+| vegetables | 야채 | あさい | yah-cheh | yasai | :heavy_check_mark: |
+| pork cutlet |  | とんかつ |  | tonkatsu | :heavy_check_mark: |
 | menu |  | メニユー |  | menyuu | |
 
 ## Shopping
 
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| umbrella | 우산 |  |  | kasan | |
-| bicycle | 자정거 |  |  | jitensha | |
-| T-shirt | 티쌰스 |  |  | Tshyatsu | |
+| umbrella | 우산 |  | oo-san | kasa | |
+| bicycle | 자정거 (car = 자동차) |  | jah-dong-chah | jitensha | |
+| T-shirt | 티쌰스 |  |  | tiishatsu | |
 | smartphone |  |  |  | sumaho | |
-| bag | 가방 |  |  | kaban | |
-| newspaper | 신문 |  |  | shimbun | |
-| jeans |  |  |  | jinsuru | |
-| wallet | 지갑 |  |  |  | |
-| pen | 볼팬 |  |  | pe | |
-| book | 책 |  |  |  | |
-| hat | 모자 |  |  |  | |
-| watch | 시개 |  |  |  | |
-| notebook |  |  |  |  | |
+| bag | 가방 |  | gah-bang | kaban | |
+| newspaper | 신문 |  | shin-moon | shimbun | |
+| jeans |  |  |  | jiinsu | |
+| wallet | 지갑 |  | jee-gap | saifu | |
+| pen | 볼팬 |  | bol-pen | pen | |
+| book | 책 |  | chek | hon | |
+| hat | 모자 |  |  | moh-jah | boushi |
+| watch | 시개 |  | shi-geh | tokei | |
+| notebook |  |  |  | nouto | |
 
 ## Shopping Expressions
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| welcome! |  |  |  |  | |
-| in that case... |  |  |  |  | |
-| thank you |  |  |  |  | |
-| here you go (please) |  |  |  |  | |
-| yen |  |  |  |  | |
-| how much |  |  |  |  | |
-| expensive |  |  |  |  | |
-| please |  |  |  |  | |
-| may i have... |  |  |  |  | |
+| welcome! | 어서오세요 | いらっしゃいませ | uh-suh-oh-seh-yoh | irasshaimase | |
+| in that case... | 그럼 | じゃあ | gu-rum | jaa | |
+| thank you | 고마워 | どうも | goh-mah-wuh | doumo | |
+| here you go (please) |  | どうぞ |  | douzo | |
+| currency | 원 | えん | won | en | |
+| how much | 얼마 이에요 | いくらですか | ul-mah ii-eh-yoh | ikura desuka | |
+| expensive | 비싸 | たかい | bii-ssah | takai | |
+| please | 재발 |をおねがいします | jeh-bal | o onegaishimasu | |
+| may i have... | 주세요 | をください | joo-seh-yoh | o kudasai | |
 
 ## Shopping Locales
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| toilet |  |  |  |  | |
-| convenience store |  |  |  |  | |
-| bank |  |  |  |  | |
-| library |  |  |  |  | |
-| post office |  |  |  |  | |
+| toilet | 화장실 | トイレ | hwah-jang-shil | toire | |
+| convenience store |  | こんべに |  | konbini | |
+| bank | 은행 | ぎんこう | 'n-heng | ginkou | |
+| library | 도서관 | としょかん | doh-suh-gwan | toshokan | :heavy_check_mark: |
+| post office | 우체국 | ゆうびんきょく | oo-cheh-guk | yuubinkyoku | :heavy_check_mark: |
 
