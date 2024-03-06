@@ -18,6 +18,21 @@
 | i ate well |  | ごちそうさまでした |  | gochisousamadeshita | |
 | pleased to meet you |  | 初めまして。よろしく　おねがいします |  | hajimemashite. yoroshiku onegaishimasu | |
 
+
+
+## Numeric Contractions - JP
+
+| Context | | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|-|-|-|-|-|-|-|-|-|-|-|-|
+| Hour | じ |  |  |  | よじ |  |  |  |  | くじ |  |
+| Minute | ふん | いっぷん |  | さんぷん | よんぷん |  | ろっぷん |  | はっぷん |  |  |
+| Year (age) | さい | いっさい |  |  |  |  |  |  |  |  |  |
+| Year (term) | ねん |  |  |  |  |  |  |  |  |  |  |
+| 100 | ひゃく |  |  | さんびゃく |  |  | ろっぴゃく |  | はっぴゃく |  |  |
+| 1,000 | せん |  |  | さんぜん |  |  |  |  | はっせん |  |  |
+| 10,000 | まん | いちまん |  |  |  |  |  |  |  |  |  |
+
+
 # Genki Level 1
 
 ## Misc
@@ -121,6 +136,16 @@
 | lawyer | 병운사 | べんごし　| byung-oon-sah |  bengoshi | :heavy_check_mark: |
 | office worker | 직장인 (회사) / 직장인 | けいしゃいん |  jik-jang-in (heh-sah) | keishain | :heavy_check_mark: |
 | teacher (self) | 선셍님 | せんせい | suhn-sehng-nim | sensei | :heavy_check_mark: |
+
+
+## Hours
+
+## Minutes
+
+## Year - Age
+
+## Year - Time
+
 
 
 # Genki Level 2
