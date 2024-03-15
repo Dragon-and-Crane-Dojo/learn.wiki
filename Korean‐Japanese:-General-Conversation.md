@@ -53,13 +53,13 @@
 |-|-|-|-|-|-|
 | am | 오전 | ごぜん | oh-jun | gozen | :heavy_check_mark: |
 | pm | 오후 | ごご　| oh-hoo | gogo | :heavy_check_mark: |
-| o'clock | 시 | じ | shee | ji |  :heavy_check_mark: |
-| minute | 분 |ふん | boon |  fun |  :heavy_check_mark: |
+| o'clock | 시 | じ | shee | ji | :heavy_check_mark: |
+| minute | 분 |ふん | boon |  fun | :heavy_check_mark: |
 | half | 반 | はん | bahn | han | :heavy_check_mark: |
 | now | 인재 | いま | een-jeh | ima | :heavy_check_mark: |
 | year (duration) | 년 | ねん | nyun | nen | :heavy_check_mark: |
 | N years old | 살 | さい | sal | sai | :heavy_check_mark: |
-| majority (?/20) |  | はたち |  | hatachi |  |
+| coming of age (20) | 화랑(?) | はたち | hwah-rang | hatachi | ? |
 
 ## Family and Friends
 
