@@ -175,16 +175,17 @@
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
 | umbrella | 우산 |  | oo-san | kasa | |
-| bicycle | 자정거 (car = 자동차) |  | jah-dong-chah | jitensha | |
+| bicycle | 자정거 (car = 자동차) |  | jah-dong-chah | jitensha | :heavy_check_mark: |
 | T-shirt | 티쌰스 |  |  | tiishatsu | |
 | smartphone |  |  |  | sumaho | |
-| bag | 가방 |  | gah-bang | kaban | |
-| newspaper | 신문 |  | shin-moon | shimbun | |
+| bag | 가방 |  | gah-bang | kaban | :heavy_check_mark: |
+| newspaper | 신문 |  | shin-moon | shimbun | :heavy_check_mark: |
 | jeans |  |  |  | jiinsu | |
 | wallet | 지갑 |  | jee-gap | saifu | |
+| shoes | 구두 | クツ | goo-doo | kutsu | :heavy_check_mark: |
 | pen | 볼팬 |  | bol-pen | pen | |
 | book | 책 |  | chek | hon | |
-| hat | 모자 |  |  | moh-jah | boushi |
+| hat | 모자 |  |  moh-jah | boushi | |
 | watch | 시개 |  | shi-geh | tokei | |
 | notebook |  |  |  | nouto | |
 
@@ -194,8 +195,8 @@
 | welcome! | 어서오세요 | いらっしゃいませ | uh-suh-oh-seh-yoh | irasshaimase | |
 | in that case... | 그럼 | じゃあ | gu-rum | jaa | |
 | thank you | 고마워 | どうも | goh-mah-wuh | doumo | |
-| here you go (please) |  | どうぞ |  | douzo | |
-| currency | 원 | えん | won | en | |
+| here you go / enjoy | 드세요(?) | どうぞ | du-seh-yoh | douzo | ? |
+| Yuan derivative | 원 | えん | won | en | :heavy_check_mark: |
 | how much | 얼마 이에요 | いくらですか | ul-mah ii-eh-yoh | ikura desuka | |
 | expensive | 비싸 | たかい | bii-ssah | takai | |
 | please | 재발 |をおねがいします | jeh-bal | o onegaishimasu | |
