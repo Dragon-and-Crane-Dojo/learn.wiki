@@ -80,8 +80,8 @@
 * [Baz Battles]()
 * [Oversimplified]()
 
-## Misc
+## Entertainment
 
-* [Master Ken - Enter the Dojo (MA satire)]()
-* [AcroNogaS]()
+* [Master Ken - Enter the Dojo]()
+* [Martial Club]()
 
