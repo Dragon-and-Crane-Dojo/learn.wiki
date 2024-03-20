@@ -45,6 +45,7 @@ Karate Learning Wiki Home
 * [[Wrestling]]
 * [[Basketball]]
 * [[Judo]]
+* [[Acro Yoga]]
 
 # Kara Schole: Through Karate, Beyond Karate
 
