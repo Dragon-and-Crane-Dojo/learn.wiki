@@ -113,16 +113,16 @@
 | subject | 과목 |  |  |  |  |
 | interest | 관심이 |  |  |  |  |
 | math | 수학 | | | | |
-| biology | 새물락 | せいぶつがく | | | |
-| literature | | | | bungaku | |
+| biology | 새물락 | せいぶつがく | | seibutsugaku | |
+| literature | | ぶんがく | | bungaku | |
 | science | | かがく | | kagaku | |
-| politics | | | | seiji | |
-| international relations | | | | kokusai kankei | |
+| politics | | せいじ | | seiji | |
+| international relations | | こくさい かんけい | | kokusai kankei | |
 | engineering | | こうがく | | kougaku | |
 | history | 역사 | れくし | yuk-sah | rekushi | :heavy_check_mark: |
 | economics | 경재 | けいざい |  | keizai | |
 | anthropology | | | | jinruigaku | |
-| Asia studies | | | | ajian kenkyuu | |
+| Asia studies | | あじあ　けんきゅう　| | ajian kenkyuu | |
 
 
 ## Occupations
@@ -211,3 +211,74 @@
 | library | 도서관 | としょかん | doh-suh-gwan | toshokan | :heavy_check_mark: |
 | post office | 우체국 | ゆうびんきょく | oo-cheh-guk | yuubinkyoku | :heavy_check_mark: |
 
+# Genki Level 3
+
+## Entertainment and Sports
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
+|-|-|-|-|-|-|
+|  |  |  |  |  | |
+|  |  |  |  |  | |
+|  |  |  |  |  | |
+|  |  |  |  |  | |
+|  |  |  |  |  | |
+|  |  |  |  |  | |
+
+## Food and Drink
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
+|-|-|-|-|-|-|
+|  |  |  |  |  | |
+|  |  |  |  |  | |
+
+## Places
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
+|-|-|-|-|-|-|
+|  |  |  |  |  | |
+|  |  |  |  |  | |
+
+## Time
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
+|-|-|-|-|-|-|
+|  |  |  |  |  | |
+|  |  |  |  |  | |
+
+
+## U-verbs
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
+|-|-|-|-|-|-|
+|  |  |  |  |  | |
+|  |  |  |  |  | |
+
+## RU-verbs
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
+|-|-|-|-|-|-|
+|  |  |  |  |  | |
+|  |  |  |  |  | |
+
+
+## Irregular Verbs
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
+|-|-|-|-|-|-|
+|  |  |  |  |  | |
+|  |  |  |  |  | |
+
+
+
+## Adjectives
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
+|-|-|-|-|-|-|
+|  |  |  |  |  | |
+|  |  |  |  |  | |
+
+
+## Adverbs
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
+|-|-|-|-|-|-|
+|  |  |  |  |  | |
+|  |  |  |  |  | |
+
+
+## Expressions
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
+|-|-|-|-|-|-|
+|  |  |  |  |  | |
+|  |  |  |  |  | |
