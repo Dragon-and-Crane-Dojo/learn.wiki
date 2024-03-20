@@ -1,7 +1,10 @@
-Welcome to the kara-schole wiki!
+Karate Learning Wiki Home
 
-# What is Karate?
+[[Third Party Resources]]
 
+# Core Karate
+
+## Orientation
 * Welcome to Parents
 * Dojo Lineage
 * Testing
@@ -10,7 +13,7 @@ Welcome to the kara-schole wiki!
 * Mental Preparation
 * Belt
 
-# Basics
+## Basics
 
 ## White Belt Material
 * Punching
@@ -35,8 +38,7 @@ Welcome to the kara-schole wiki!
 * Quadrupedal Motion
 * Agility Ladder
 
-# Cross Discipline Training
-
+## Cross Discipline Training
 * Boxing
 * Kickboxing
 * Capoeira
@@ -44,20 +46,22 @@ Welcome to the kara-schole wiki!
 * [[Basketball]]
 * [[Judo]]
 
-## Theatrics
+# Kara Schole: Through Karate, Beyond Karate
 
+## Theatrics
 * Lion Dance
 * Headstand
 * Improv Games
 
-# STEM
+## STEM
 * math: summation
 
-# Culture
+## Culture
 * reading cursive
 * Korean Hangul (한글) Alphabet
 * Korean Games
 
 ## Language
-* [[Korean‐Japanese:-Dojo-Terms]]
-* [[Korean‐Japanese:-General Conversation]]
+* [[Korean‐Japanese: Dojo Terms]]
+* [[Korean‐Japanese: General Conversation]]
+* [[English Language Idiosyncrasy]]
