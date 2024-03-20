@@ -216,69 +216,99 @@
 ## Entertainment and Sports
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-|  |  |  |  |  | |
-|  |  |  |  |  | |
-|  |  |  |  |  | |
-|  |  |  |  |  | |
-|  |  |  |  |  | |
-|  |  |  |  |  | |
+| movie |  |  |  |  | |
+| music |  |  |  |  | |
+| magazine |  |  |  |  | |
+| sports |  |  |  |  | |
+| date |  |  |  |  | |
+| tv |  |  |  |  | |
 
 ## Food and Drink
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-|  |  |  |  |  | |
-|  |  |  |  |  | |
+| ice cream |  |  |  |  | |
+| hamburger |  |  |  |  | |
+| alcohol |  |  |  |  | |
+| green tea |  |  |  |  | |
+| coffee |  |  |  |  | |
+| water |  |  |  |  | |
+| breakfast |  |  |  |  | |
+| lunch |  |  |  |  | |
+| dinner |  |  |  |  | |
 
 ## Places
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-|  |  |  |  |  | |
-|  |  |  |  |  | |
+| home |  |  |  |  | |
+| home |  |  |  |  | |
+| school |  |  |  |  | |
+| cafe |  |  |  |  | |
 
 ## Time
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-|  |  |  |  |  | |
-|  |  |  |  |  | |
-
+| today |  |  |  |  | |
+| tomorrow |  |  |  |  | |
+| morning |  |  |  |  | |
+| tonight |  |  |  |  | |
+| every day |  |  |  |  | |
+| every night |  |  |  |  | |
+| weekend |  |  |  |  | |
+| sat |  |  |  |  | |
+| sun |  |  |  |  | |
+| when |  |  |  |  | |
+| at about... |  |  |  |  | |
 
 ## U-verbs
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-|  |  |  |  |  | |
-|  |  |  |  |  | |
+| to go |  |  |  |  | |
+| to return |  |  |  |  | |
+| to listen |  |  |  |  | |
+| to drink |  |  |  |  | |
+| to speak |  |  |  |  | |
+| to read |  |  |  |  | |
 
 ## RU-verbs
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-|  |  |  |  |  | |
-|  |  |  |  |  | |
+| to get up |  |  |  |  | |
+| to eat |  |  |  |  | |
+| to sleep |  |  |  |  | |
+| to see |  |  |  |  | |
 
 
 ## Irregular Verbs
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-|  |  |  |  |  | |
-|  |  |  |  |  | |
-
+| to come |  |  |  |  | |
+| to do |  |  |  |  | |
+| to study |  |  |  |  | |
 
 
 ## Adjectives
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-|  |  |  |  |  | |
-|  |  |  |  |  | |
+| good |  |  |  |  | |
+| early |  |  |  |  | |
 
 
 ## Adverbs
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-|  |  |  |  |  | |
-|  |  |  |  |  | |
+| not much |  |  |  |  | |
+| not at all |  |  |  |  | |
+| usually |  |  |  |  | |
+| a little |  |  |  |  | |
+| sometimes |  |  |  |  | |
+| often, much |  |  |  |  | |
 
 
 ## Expressions
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-|  |  |  |  |  | |
+| that's right / lemme see |  |  |  |  | |
+| but |  |  |  |  | |
+| how about...? / how is...? |  |  |  |  | |
+| yes |  |  |  |  | |
 |  |  |  |  |  | |
