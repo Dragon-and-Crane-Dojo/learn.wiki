@@ -66,3 +66,5 @@ Karate Learning Wiki Home
 * [[Korean‐Japanese: Dojo Terms]]
 * [[Korean‐Japanese: General Conversation]]
 * [[English Language Idiosyncrasy]]
+
+## Intern Pages
