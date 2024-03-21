@@ -1,10 +1,20 @@
-Karate Learning Wiki Home
+## Welcome to the Dragon and Crane Dojo Wiki
+
+Wikis are for informal, internal documentation between collaborators (in this case, Chung-sensei and assistant instructors and interns).
+
+They are easy to edit quickly so they can stay up to date with information that changes frequently.
+
+In exchange, they sacrifice aesthetics (ie wikis are ugly).
+
+Therefore they are NOT intended to be customer facing.
+
+
+
+## Core Karate
 
 [[Third Party Resources]]
 
-# Core Karate
-
-## Orientation
+### Orientation
 * Welcome to Parents
 * Dojo Lineage
 * Testing
@@ -13,16 +23,16 @@ Karate Learning Wiki Home
 * Mental Preparation
 * Belt
 
-## Basics
+### Basics
 
-## White Belt Material
+### White Belt Material
 * Punching
 * Blocking
 * Kicking
 * Falling
 * Judo Sweep
 
-## Aikido
+### Aikido
 
 * Supine Wrist Lock
 * Superior Shoulder Lock
@@ -30,7 +40,9 @@ Karate Learning Wiki Home
 * Medial Wrist Lock
 * Inferior Shoulder Lock
 
-## Conditioning
+## Beyond Karate
+
+### Conditioning
 
 * Stretching
 * Cat and Crane
@@ -38,7 +50,7 @@ Karate Learning Wiki Home
 * Quadrupedal Motion
 * Agility Ladder
 
-## Cross Discipline Training
+### Cross Discipline Training
 * Boxing
 * Kickboxing
 * Capoeira
@@ -47,22 +59,22 @@ Karate Learning Wiki Home
 * [[Judo]]
 * [[Acro Yoga]]
 
-# Kara Schole: Through Karate, Beyond Karate
-
-## Theatrics
+### Theatrics
 * Lion Dance
 * Headstand
 * Improv Games
 
-## STEM
+## Kara Schole: Academics Through Karate
+
+### STEM
 * math: summation
 
-## Culture
+### Culture
 * reading cursive
 * Korean Hangul (한글) Alphabet
 * Korean Games
 
-## Language
+### Language
 * [[Korean‐Japanese: Dojo Terms]]
 * [[Korean‐Japanese: General Conversation]]
 * [[English Language Idiosyncrasy]]
