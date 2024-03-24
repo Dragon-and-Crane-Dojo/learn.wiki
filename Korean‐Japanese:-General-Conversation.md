@@ -216,48 +216,49 @@
 ## Entertainment and Sports
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| movie |  |  |  |  | |
-| music |  |  |  |  | |
-| magazine |  |  |  |  | |
+| movie |  | えいが |  | eigo | |
+| music |  | おんがく |  |  | |
+| magazine |  | ざっし |  | zasshi | |
 | sports |  |  |  |  | |
-| date |  |  |  |  | |
-| tv |  |  |  |  | |
+| date |  | デート |  |  | |
+| tennis |  | テニス |  |  | |
+| tv |  | テレビ |  |  | |
 
 ## Food and Drink
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| ice cream |  |  |  |  | |
-| hamburger |  |  |  |  | |
-| alcohol |  |  |  |  | |
-| green tea |  |  |  |  | |
-| coffee |  |  |  |  | |
-| water |  |  |  |  | |
-| breakfast |  |  |  |  | |
-| lunch |  |  |  |  | |
-| dinner |  |  |  |  | |
+| ice cream |  | アイスクリム |  |  | |
+| hamburger |  | ハンバーガー |  |  | |
+| alcohol |  | おさけ |  |  | |
+| green tea |  | おちゃ |  |  | |
+| coffee |  | コーヒー |  |  | |
+| water |  | みず |  |  | |
+| breakfast |  | あさごはん |  |  | |
+| lunch |  | ひるごはん |  |  | |
+| dinner |  | こんごはん |  |  | |
 
 ## Places
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| home |  |  |  |  | |
-| home |  |  |  |  | |
-| school |  |  |  |  | |
-| cafe |  |  |  |  | |
+| home |  | いえ |  |  | |
+| home |  | うち |  |  | |
+| school |  | がっこう |  |  | |
+| cafe |  | カフェ |  |  | |
 
 ## Time
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| today |  |  |  |  | |
-| tomorrow |  |  |  |  | |
-| morning |  |  |  |  | |
-| tonight |  |  |  |  | |
-| every day |  |  |  |  | |
-| every night |  |  |  |  | |
-| weekend |  |  |  |  | |
-| sat |  |  |  |  | |
-| sun |  |  |  |  | |
-| when |  |  |  |  | |
-| at about... |  |  |  |  | |
+| today |  | きょう |  |  | |
+| tomorrow |  | あした |  |  | |
+| morning |  | あさ |  |  | |
+| tonight |  | こんはん |  |  | |
+| every day |  | まいにち |  |  | |
+| every night |  | まいばん |  |  | |
+| weekend |  | しゅうまつ |  |  | |
+| sat |  | どようび |  |  | |
+| sun |  | にちようび |  |  | |
+| when |  | いつ |  |  | |
+| at about... |  | 〜ごろ |  |  | |
 
 ## U-verbs
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
