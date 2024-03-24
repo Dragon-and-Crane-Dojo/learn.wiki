@@ -263,55 +263,55 @@
 ## U-verbs
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| to go |  |  |  |  | |
-| to return |  |  |  |  | |
-| to listen |  |  |  |  | |
-| to drink |  |  |  |  | |
-| to speak |  |  |  |  | |
-| to read |  |  |  |  | |
+| to go |  | いく |  |  | |
+| to return |  | かえる |  |  | |
+| to listen |  | きく |  |  | |
+| to drink |  | のむ |  |  | |
+| to speak |  | はなす |  |  | |
+| to read |  | よむ |  |  | |
 
 ## RU-verbs
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| to get up |  |  |  |  | |
-| to eat |  |  |  |  | |
-| to sleep |  |  |  |  | |
-| to see |  |  |  |  | |
+| to get up |  | おきる |  |  | |
+| to eat |  | たべる |  |  | |
+| to sleep | ねる |  |  |  | |
+| to see |  | みる |  |  | |
 
 
 ## Irregular Verbs
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| to come |  |  |  |  | |
-| to do |  |  |  |  | |
-| to study |  |  |  |  | |
+| to come |  | くる |  |  | |
+| to do |  | する |  |  | |
+| to study |  | べんきょうする |  |  | |
 
 
 ## Adjectives
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| good |  |  |  |  | |
-| early |  |  |  |  | |
+| good |  | いい |  |  | |
+| early |  | はやい |  |  | |
 
 
 ## Adverbs
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| not much |  |  |  |  | |
-| not at all |  |  |  |  | |
-| usually |  |  |  |  | |
-| a little |  |  |  |  | |
-| sometimes |  |  |  |  | |
-| often, much |  |  |  |  | |
+| not much |  | あまり |  |  | |
+| not at all |  | ぜんぜん |  |  | |
+| usually |  | たいでい |  |  | |
+| a little |  | ちょっと |  |  | |
+| sometimes |  | ときどき |  |  | |
+| often, much |  | よく |  |  | |
 
 
 ## Expressions
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| that's right / lemme see |  |  |  |  | |
-| but |  |  |  |  | |
-| how about...? / how is...? |  |  |  |  | |
-| yes |  |  |  |  | |
+| that's right / lemme see |  | そうですね |  |  | |
+| but |  | でも |  |  | |
+| how about...? / how is...? |  | どうですか |  |  | |
+| yes |  | いい |  |  | |
 |  |  |  |  |  | |
 
 
