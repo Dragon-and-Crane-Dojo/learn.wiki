@@ -312,3 +312,13 @@
 | how about...? / how is...? |  |  |  |  | |
 | yes |  |  |  |  | |
 |  |  |  |  |  | |
+
+
+## Grammar/Constructions
+
+* concept: subjective this/that &rarr; ii/gu/juh - kore/sore/are
+* に plays role of 에
+  * no "at" for today/yesterday/tomorrow &rarr; "１じ **に**　いきます" vs きょ　いきます
+
+
+## No
