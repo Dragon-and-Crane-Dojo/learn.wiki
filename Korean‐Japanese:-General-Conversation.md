@@ -216,10 +216,10 @@
 ## Entertainment and Sports
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| movie |  | えいが |  | eigo | |
-| music |  | おんがく |  |  | |
-| magazine |  | ざっし |  | zasshi | |
-| sports |  |  |  |  | |
+| movie | 영화 | えいが |  | eigo | |
+| music | 음악 | おんがく |  |  | :heavy_check_mark: |
+| magazine | 잠지 | ざっし |  | zasshi | |
+| sports |  | スポーツ |  |  | |
 | date |  | デート |  |  | |
 | tennis |  | テニス |  |  | |
 | tv |  | テレビ |  |  | |
@@ -229,54 +229,54 @@
 |-|-|-|-|-|-|
 | ice cream |  | アイスクリム |  |  | |
 | hamburger |  | ハンバーガー |  |  | |
-| alcohol |  | おさけ |  |  | |
-| green tea |  | おちゃ |  |  | |
+| alcohol | 술 | おさけ |  |  | |
+| green tea | 녹차 | おちゃ |  |  | |
 | coffee |  | コーヒー |  |  | |
-| water |  | みず |  |  | |
-| breakfast |  | あさごはん |  |  | |
-| lunch |  | ひるごはん |  |  | |
-| dinner |  | こんごはん |  |  | |
+| water | 물 | みず |  |  | |
+| breakfast | 아침 | あさごはん |  |  | |
+| lunch | 점심 | ひるごはん |  |  | |
+| dinner | 저녁 | こんごはん |  |  | |
 
 ## Places
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
 | home |  | いえ |  |  | |
-| home |  | うち |  |  | |
-| school |  | がっこう |  |  | |
+| home | 집 | うち |  |  | :heavy_check_mark: |
+| school | 학교 | がっこう |  |  | :heavy_check_mark: |
 | cafe |  | カフェ |  |  | |
 
 ## Time
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| today |  | きょう |  |  | |
-| tomorrow |  | あした |  |  | |
-| morning |  | あさ |  |  | |
-| tonight |  | こんはん |  |  | |
-| every day |  | まいにち |  |  | |
+| today | 오늘 | きょう |  |  | |
+| tomorrow | 내일 | あした |  |  | |
+| morning | 아침 | あさ |  |  | :heavy_check_mark: |
+| tonight | 밤 | こんはん |  |  | :heavy_check_mark: |
+| every day | 매일 | まいにち |  |  | :heavy_check_mark: |
 | every night |  | まいばん |  |  | |
-| weekend |  | しゅうまつ |  |  | |
-| sat |  | どようび |  |  | |
-| sun |  | にちようび |  |  | |
-| when |  | いつ |  |  | |
+| weekend | 주말 | しゅうまつ |  |  | :heavy_check_mark: |
+| sat | 토요일 | どようび |  |  | :heavy_check_mark: |
+| sun | 일요일 | にちようび |  |  | :heavy_check_mark: |
+| when | 언재 | いつ |  |  | :heavy_check_mark: |
 | at about... |  | 〜ごろ |  |  | |
 
 ## U-verbs
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| to go |  | いく |  |  | |
-| to return |  | かえる |  |  | |
-| to listen |  | きく |  |  | |
-| to drink |  | のむ |  |  | |
-| to speak |  | はなす |  |  | |
-| to read |  | よむ |  |  | |
+| to go | 가다 | いく |  |  | |
+| to return | 덜아가다 | かえる |  |  | |
+| to listen | 듣다 | きく |  |  | |
+| to drink | 마시다 | のむ |  |  | |
+| to speak | 말하다 | はなす |  |  | |
+| to read | 읽다 | よむ |  |  | |
 
 ## RU-verbs
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| to get up |  | おきる |  |  | |
-| to eat |  | たべる |  |  | |
-| to sleep | ねる |  |  |  | |
-| to see |  | みる |  |  | |
+| to get up | 이러나다 | おきる |  |  | |
+| to eat | 먹다 | たべる |  |  | |
+| to sleep | 자다 | ねる |  |  | |
+| to see | 보다 | みる |  |  | |
 
 
 ## Irregular Verbs
@@ -301,8 +301,8 @@
 | not at all |  | ぜんぜん |  |  | |
 | usually |  | たいでい |  |  | |
 | a little |  | ちょっと |  |  | |
-| sometimes |  | ときどき |  |  | |
-| often, much |  | よく |  |  | |
+| sometimes | 때때로 | ときどき |  |  | |
+| often, much | 자주  | よく |  |  | |
 
 
 ## Expressions
