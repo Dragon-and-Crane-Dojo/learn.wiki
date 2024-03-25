@@ -1,4 +1,6 @@
-# Line Ups
+# Brackets
+
+from [PrintYourBrackets.com](https://www.printyourbrackets.com/single-elimination-tournament-brackets.html)
 
 ## Principles
 * always begin by sorting competitors from tallest to shortest (A, B, C, etc)
