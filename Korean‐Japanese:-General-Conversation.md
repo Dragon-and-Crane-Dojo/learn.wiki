@@ -315,11 +315,17 @@
 |  |  |  |  |  | |
 
 
-## Grammar/Constructions
+# Grammar/Constructions
 
-* concept: subjective this/that &rarr; ii/gu/juh - kore/sore/are
+## concept: subjective this/that &rarr; ii/gu/juh - kore/sore/are
 * に plays role of 에
   * no "at" for today/yesterday/tomorrow &rarr; "１じ **に**　いきます" vs きょ　いきます
 
+## Negation
 
-## No
+
+## Suggestion - offer negative
+
+"I don't suppose..."
+たべませんか?
+안배고파요?
