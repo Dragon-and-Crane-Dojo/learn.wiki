@@ -294,15 +294,19 @@
 | early |  | はやい |  |  | |
 
 
-## Adverbs
+## Adverbs - Frequency Words
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
 | not much |  | あまり |  |  | |
 | not at all |  | ぜんぜん |  |  | |
-| usually |  | たいでい |  |  | |
 | a little |  | ちょっと |  |  | |
 | sometimes | 때때로 | ときどき |  |  | |
 | often, much | 자주  | よく |  |  | |
+
+## Adverb
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
+|-|-|-|-|-|-|
+| usually |  | たいでい |  |  | |
 
 
 ## Expressions
