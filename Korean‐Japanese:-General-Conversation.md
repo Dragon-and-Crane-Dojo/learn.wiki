@@ -216,9 +216,9 @@
 ## Entertainment and Sports
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| movie | 영화 | えいが |  | eigo | |
+| movie | 영화 | えいが |  | eiga | :heavy_check_mark: |
 | music | 음악 | おんがく |  |  | :heavy_check_mark: |
-| magazine | 잠지 | ざっし |  | zasshi | |
+| magazine | 잠지 | ざっし |  | zasshi | :heavy_check_mark: |
 | sports |  | スポーツ |  |  | |
 | date |  | デート |  |  | |
 | tennis |  | テニス |  |  | |
@@ -230,61 +230,60 @@
 | ice cream |  | アイスクリム |  |  | |
 | hamburger |  | ハンバーガー |  |  | |
 | alcohol | 술 | おさけ |  |  | |
-| green tea | 녹차 | おちゃ |  |  | |
+| green tea | 녹차 | おちゃ |  |  | :heavy_check_mark: |
 | coffee |  | コーヒー |  |  | |
 | water | 물 | みず |  |  | |
-| breakfast | 아침 | あさごはん |  |  | |
-| lunch | 점심 | ひるごはん |  |  | |
-| dinner | 저녁 | こんごはん |  |  | |
+| breakfast | 아침 | あさごはん | ah-chim | asagohan | |
+| lunch | 점심 | ひるごはん | jum-shim | hirugohan | |
+| dinner | 저녁 | こんごはん | juh-nyuk | bangohan | |
 
 ## Places
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| home |  | いえ |  |  | |
-| home | 집 | うち |  |  | :heavy_check_mark: |
-| school | 학교 | がっこう |  |  | :heavy_check_mark: |
+| home |  | いえ |  | ie | |
+| home | 집 | うち | jib | uchi | :heavy_check_mark: |
+| school | 학교 | がっこう | hak-gyoh | gakkou | :heavy_check_mark: |
 | cafe |  | カフェ |  |  | |
 
 ## Time
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| today | 오늘 | きょう |  |  | |
-| tomorrow | 내일 | あした |  |  | |
-| morning | 아침 | あさ |  |  | :heavy_check_mark: |
-| tonight | 밤 | こんはん |  |  | :heavy_check_mark: |
-| every day | 매일 | まいにち |  |  | :heavy_check_mark: |
-| every night |  | まいばん |  |  | |
-| weekend | 주말 | しゅうまつ |  |  | :heavy_check_mark: |
-| sat | 토요일 | どようび |  |  | :heavy_check_mark: |
-| sun | 일요일 | にちようび |  |  | :heavy_check_mark: |
-| when | 언재 | いつ |  |  | :heavy_check_mark: |
-| at about... |  | 〜ごろ |  |  | |
+| today | 오늘 | きょう | oh-nul | kyou | |
+| tomorrow | 내일 | あした | neh-il | ashita | |
+| morning | 아침 | あさ | ah-chim | asa | :heavy_check_mark: |
+| tonight | 밤 | こんはん | bahm | komban | :heavy_check_mark: |
+| every day | 매일 | まいにち | meh-il | mainichi | :heavy_check_mark: |
+| every night |  | まいばん |  | maiban | |
+| weekend | 주말 | しゅうまつ | joo-mal | shuumatsu | :heavy_check_mark: |
+| sat | 토요일 | どようび | toh-yoh-il | doyoubi | :heavy_check_mark: |
+| sun | 일요일 | にちようび | il-yoh-il | nichoubi | :heavy_check_mark: |
+| when | 언재 | いつ | un-jeh | itsu | :heavy_check_mark: |
+| at about... | 쯤 | 〜ごろ |  | goro | |
 
 ## U-verbs
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| to go | 가다 | いく |  |  | |
-| to return | 덜아가다 | かえる |  |  | |
-| to listen | 듣다 | きく |  |  | |
-| to drink | 마시다 | のむ |  |  | |
-| to speak | 말하다 | はなす |  |  | |
-| to read | 읽다 | よむ |  |  | |
+| to go | 가다 | いく | gah-dah | iku | :heavy_check_mark: |
+| to return | 돌아가다 | かえる | dol-ah-gah-dah | kaeru | |
+| to listen | 듣다 | きく | dut-dah | kiku | |
+| to drink | 마시다 | のむ | mah-si-dah | nomu | |
+| to speak | 말하다 | はなす | mal-hah-dah | hanashi | |
+| to read | 읽다 | よむ | ilg-dah | yomi | |
 
 ## RU-verbs
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| to get up | 이러나다 | おきる |  |  | |
-| to eat | 먹다 | たべる |  |  | |
-| to sleep | 자다 | ねる |  |  | |
-| to see | 보다 | みる |  |  | |
+| to get up | 이러나다 | おきる | i-ruh-nah-dah | okiru | :heavy_check_mark: |
+| to eat | 먹다 | たべる | muk-dah | taberu | |
+| to sleep | 자다 | ねる | jah-dah | neru | |
+| to see | 보다 | みる | boh-dah | miru | |
 
 
 ## Irregular Verbs
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| to come |  | くる |  |  | |
-| to do |  | する |  |  | |
-| to study |  | べんきょうする |  |  | |
+| to come | 오다 | くる | oh-dah | kuru | |
+| to do | 하다 | する | hah-dah | suru | |
 
 
 ## Adjectives
@@ -297,16 +296,16 @@
 ## Adverbs - Frequency Words
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| not much |  | あまり |  |  | |
-| not at all |  | ぜんぜん |  |  | |
-| a little |  | ちょっと |  |  | |
-| sometimes | 때때로 | ときどき |  |  | |
-| often, much | 자주  | よく |  |  | |
+| not much | 별로 | あまり | byul-lo | amari |  |
+| not at all | 없음 | ぜんぜん | up-s'm | zenzen | |
+| a little | 쪼금 | ちょっと |  | chotto | :heavy_check_mark: |
+| sometimes | 때때로 | ときどき |  | tokidoki | |
+| often, much | 자주  | よく |  | yoku | |
 
 ## Adverb
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| usually |  | たいでい |  |  | |
+| usually | 보통 | たいでい | botong | taitei | |
 
 
 ## Expressions
@@ -321,15 +320,36 @@
 
 # Grammar/Constructions
 
-## concept: subjective this/that &rarr; ii/gu/juh - kore/sore/are
-* に plays role of 에
-  * no "at" for today/yesterday/tomorrow &rarr; "１じ **に**　いきます" vs きょ　いきます
+## concept: determiners and pronouns relative distance
 
-## Negation
+| EN | KR | JP |
+|-|-|-|
+| this | 이것 | これ |
+| that | 그것 | それ |
+| that (over there) | 저것 | あれ |
+| this ___ | 이__ | この |
+| that ___ | 그__ | その |
+| that (over there) ___ | 저__ | あの |
+| here ___ | 여기 | ここ |
+| there ___ | 거기 | そこ |
+| over there ___ | 저기 | あそこ |
+
+
+## time and location particle: に and 에 "at"
+
+| at | 에 | に |
+|-|-|-|
+| I go at 1 | 한시에 가요 | いちじに　いきます |
+
+**EXCEPTION**: no particle for today/yesterday/tomorrow
+
+| at | 에 | に |
+|-|-|-|
+| I go tomorrow | 내일 가요 | あした　いきます |
 
 
 ## Suggestion - offer negative
 
-"I don't suppose..."
-たべませんか?
-안배고파요?
+| suggestion | 안...? | ...ませんか？ |
+|-|-|-|
+| I don't suppose you are hungry? | 안 배고파요? | たべませんか? |
