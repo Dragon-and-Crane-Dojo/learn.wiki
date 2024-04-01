@@ -318,9 +318,9 @@
 |  |  |  |  |  | |
 
 
-# Grammar/Constructions
+# Grammar/Constructions and English Analogues
 
-## concept: determiners and pronouns relative distance
+## concept: relative distance for determiners and pronouns
 
 | EN | KR | JP |
 |-|-|-|
@@ -353,3 +353,18 @@
 | suggestion | 안...? | ...ませんか？ |
 |-|-|-|
 | I don't suppose you are hungry? | 안 배고파요? | たべませんか? |
+
+## 2 Counting Systems?
+
+| Native EN | Latin EN | Greek EN | Native KR | Chinese KR | Native JP | Chinese JP |
+|-|-|-|-|-|-|
+| one | uni | mono | 하나 | 일 | ひとつ | いち |
+| two | bi | di | 둘 | 이 | ふたつ | に |
+| three | tri | tri | 셋 | 삼 | みつ | しん |
+| four | quad | tetra | 넷 | 사 | よつ | し |
+| five | quint | penta | 다섯 | 오 |  | ご |
+| six | sex | hexa | 여섯 | 육 |  | ろく |
+| seven | sept | hepta | 읽옵 | 칠 |  | しち |
+| eight | oct | octa | 여듧 | 팔 |  | はち |
+| nine | nov | nona | 아홉 | 구 |  | きゅ |
+| ten | dec | deca | 열 | 십 |  | じゅう |
