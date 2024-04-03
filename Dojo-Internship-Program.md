@@ -3,8 +3,6 @@
 
 # Listing
 
-## Overview
-
 Dragon and Crane Dojo is on the lookout for summer interns age 16 and up! Per [California state law](https://cal.lawsoup.org/legal-guides/intern/), the prime beneficiary of an internship is not the organization, but the intern. The dojo has a diverse backlog of projects that provide an opportunity to develop professional skills, beef up your resume, and gain hands on experience with tools and processes in a rapidly evolving, customer-facing, technology-supported, small business environment.
 
 The projects will integrate your existing knowledge of karate and augment it with knowledge about the arts traditions, evolution, and pedagogy, even as you make meaningful contributions to the dojo’s business systems along the way.
@@ -77,9 +75,11 @@ The ideal candidate for this role has desire to gain experience in visual arts a
 
 ***
 
-## Role Analysis
+# Role Analysis Exercise
 
 Have intern/candidate do a deep dive into each of these roles, what they mean, what skills they utilize and strengthen, and how they relate to their career goals.
+
+## Procedure
 
 * in a notebook, draw up a 4-column table with the role name at top of each column
 * in each column, write out all the key words each on a separate line, whether processes ("onboard new students"), tools ("learning management system"), or anything else that jumps out
@@ -90,7 +90,7 @@ Have intern/candidate do a deep dive into each of these roles, what they mean, w
   * "what is an example either in my life or in movies/TV I've seen this (or something like it)?"
 * start small: 1-3 items in each column and take a look at it together
 
-Purpose:
+## Value
 
 1. parsing job listings is a really important skill, since seemingly small details can have a large impact on whether your expectations are aligned with the actual job duties
 1. general reading comprehension exercise - work-speak can seem abstract or opaque, but is a particularly important form of text
