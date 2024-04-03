@@ -73,3 +73,26 @@ Consider that, in an age of “content” that is forgotten as quickly as it is 
 This role may be incorporated into other projects, especially the Curriculum Developer.
 
 The ideal candidate for this role has desire to gain experience in visual arts and design, enjoys teaching, and enjoys paring down verbiage to a bare minimum.
+
+
+***
+
+## Role Analysis
+
+Have intern/candidate do a deep dive into each of these roles, what they mean, what skills they utilize and strengthen, and how they relate to their career goals.
+
+* in a notebook, draw up a 4-column table with the role name at top of each column
+* in each column, write out all the key words each on a separate line, whether processes ("onboard new students"), tools ("learning management system"), or anything else that jumps out
+* for each of those bullet items, ask the following questions:
+  * "how well do I understand what this is/means?"
+  * "if I had to do this tomorrow, how clear of a sense of how to go about it do I have?"
+  * "in what way/situation would this skill be useful/necessary in my future career?"
+  * "what is an example either in my life or in movies/TV I've seen this (or something like it)?"
+* start small: 1-3 items in each column and take a look at it together
+
+Purpose:
+
+1. parsing job listings is a really important skill, since seemingly small details can have a large impact on whether your expectations are aligned with the actual job duties
+1. general reading comprehension exercise - work-speak can seem abstract or opaque, but is a particularly important form of text
+1. professional development. these are the kinds of terms you will see on job listings on sites such as Glassdoor.com
+1. info processing/option selection skills. drawing up the grid helps deal with information overload, esp when presented with multiple options that need side-by-side comparison. useful any time you're selecting among multiple options simultaneously, esp big purchases or investments, vendors, housing selection, etc
