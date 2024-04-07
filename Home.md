@@ -89,6 +89,12 @@ Therefore they are NOT intended to be customer facing.
   * eye contact &rarr; focus or intent
   * posture &rarr; confidence or defensiveness
 * deep dive / mining an experience
+* caching
+  * memorizing form for ready access
+  * memorizing speeches and scripts
+* negative space
+  * kick vs. recoil
+  * drawing chair vs. gaps
 
 ### Language
 * [[Korean‐Japanese: Dojo Terms]]
