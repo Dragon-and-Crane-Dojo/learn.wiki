@@ -96,17 +96,22 @@ Therefore they are NOT intended to be customer facing.
   * robo lion dance
   * dojo AV
 * personal web page
-  * stack: github pages, jekyll, react
+  * JAMstack: github pages
+  * SSG: jekyll (vs hugo)
+  * dynamic framework: react
+* docs
   * [Jekyll](https://jekyllrb.com/)
   * [Github Pages/Jekyll docs](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll)
   * [Github Support](https://support.github.com/)
+* tutorials
   * [medium - Alli Zadrozny - Using Webpack and React with Jekyll](https://medium.com/@allizadrozny/using-webpack-and-react-with-jekyll-cfe137f8a2cc)
   * [blandersoft.com - Blair Anderson - How I use React in Jekyll](https://www.blandersoft.com/short/create-react-jekyll/)
   * [un-static.com - Adding a contact forms to a Github Pages site](https://un-static.com/how-to/add-github-pages-contact-form/)
   * [thedavecaroll.com - How I Blog](https://thedavecarroll.com/blog/how-i-blog/)
   * [reddit/r/Jekyll - Getting started in Jekyll and GitHub pages](https://www.reddit.com/r/Jekyll/comments/cer4m8/getting_started_in_jekyll_and_github_pages/)
   * [medium - Protecting Your Website Forms With Serverless CAPTCHA](https://medium.com/codait/protecting-your-website-forms-with-serverless-captcha-27e3ed2794a0)
-
+  * [aleksandrhovhannisyan.com - Getting Started with Jekyll and GitHub Pages](https://www.aleksandrhovhannisyan.com/blog/getting-started-with-jekyll-and-github-pages/)
+  * [azukacchi.github.io - Setting Up Github Pages site with Jekyll Tutorial for Absolute Beginner](https://github.com/azukacchi/azukacchi.github.io)
 
 
 ### Culture
