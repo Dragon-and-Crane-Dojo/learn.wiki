@@ -97,8 +97,8 @@ Therefore they are NOT intended to be customer facing.
   * dojo AV
 * personal web page
   * stack: github pages, jekyll, react
+  * [Github Pages/Jekyll docs](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll)
   * [Github Support](https://support.github.com/)
-  * [freecodecamp.org - Michael Yuan - How to Publish a no-code website in 10 minutes](https://www.freecodecamp.org/news/publish-a-no-code-website-in-10-minutes/)
   * [medium - Alli Zadrozny - Using Webpack and React with Jekyll](https://medium.com/@allizadrozny/using-webpack-and-react-with-jekyll-cfe137f8a2cc)
   * [blandersoft.com - Blair Anderson - How I use React in Jekyll](https://www.blandersoft.com/short/create-react-jekyll/)
   * [un-static.com - Adding a contact forms to a Github Pages site](https://un-static.com/how-to/add-github-pages-contact-form/)
