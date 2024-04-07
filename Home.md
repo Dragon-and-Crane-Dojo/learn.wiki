@@ -97,6 +97,7 @@ Therefore they are NOT intended to be customer facing.
   * dojo AV
 * personal web page
   * stack: github pages, jekyll, react
+  * [Jekyll](https://jekyllrb.com/)
   * [Github Pages/Jekyll docs](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll)
   * [Github Support](https://support.github.com/)
   * [medium - Alli Zadrozny - Using Webpack and React with Jekyll](https://medium.com/@allizadrozny/using-webpack-and-react-with-jekyll-cfe137f8a2cc)
