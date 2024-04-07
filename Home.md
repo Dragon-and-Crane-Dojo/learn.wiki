@@ -74,6 +74,16 @@ Therefore they are NOT intended to be customer facing.
 * Korean Hangul (한글) Alphabet
 * Korean Games
 
+### Meta Cognition: Awareness of Patterns of Thought and Behavior
+* chunking: forms, vocab lists
+* input hypothesis "+1" learning
+* defensive practices:
+  * sparring: awareness, hands up, light footwork
+  * driving: distance, speed, signal, monitor mirrors
+  * business: get everything in writing
+  * internet/social media: assume will hit newspaper 1 year from now
+* circular thinking: the world does NOT revolve around you
+
 ### Language
 * [[Korean‐Japanese: Dojo Terms]]
 * [[Korean‐Japanese: General Conversation]]
