@@ -97,9 +97,15 @@ Therefore they are NOT intended to be customer facing.
   * dojo AV
 * personal web page
   * stack: github pages, jekyll, react
+  * [Github Support](https://support.github.com/)
   * [freecodecamp.org - Michael Yuan - How to Publish a no-code website in 10 minutes](https://www.freecodecamp.org/news/publish-a-no-code-website-in-10-minutes/)
-  * [medium.com - Alli Zadrozny - Using Webpack and React with Jekyll](https://medium.com/@allizadrozny/using-webpack-and-react-with-jekyll-cfe137f8a2cc)
+  * [medium - Alli Zadrozny - Using Webpack and React with Jekyll](https://medium.com/@allizadrozny/using-webpack-and-react-with-jekyll-cfe137f8a2cc)
   * [blandersoft.com - Blair Anderson - How I use React in Jekyll](https://www.blandersoft.com/short/create-react-jekyll/)
+  * [un-static.com - Adding a contact forms to a Github Pages site](https://un-static.com/how-to/add-github-pages-contact-form/)
+  * [thedavecaroll.com - How I Blog](https://thedavecarroll.com/blog/how-i-blog/)
+  * [reddit/r/Jekyll - Getting started in Jekyll and GitHub pages](https://www.reddit.com/r/Jekyll/comments/cer4m8/getting_started_in_jekyll_and_github_pages/)
+  * [medium - Protecting Your Website Forms With Serverless CAPTCHA](https://medium.com/codait/protecting-your-website-forms-with-serverless-captcha-27e3ed2794a0)
+
 
 
 ### Culture
