@@ -83,7 +83,11 @@ Therefore they are NOT intended to be customer facing.
   * business: get everything in writing
   * internet/social media: assume will hit newspaper 1 year from now
 * circular thinking: the world does NOT revolve around you
-* thin slicing: footwork, hand position, eye contact, posture
+* body language clues &rarr; thin slicing:
+  * footwork &rarr; weight shifts
+  * hand position &rarr; defense vs. offense orientation
+  * eye contact &rarr; focus or intent
+  * posture &rarr; confidence or defensiveness
 * deep dive / mining an experience
 
 ### Language
