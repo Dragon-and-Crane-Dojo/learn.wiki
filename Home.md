@@ -83,6 +83,8 @@ Therefore they are NOT intended to be customer facing.
   * business: get everything in writing
   * internet/social media: assume will hit newspaper 1 year from now
 * circular thinking: the world does NOT revolve around you
+* thin slicing: footwork, hand position, eye contact, posture
+* deep dive / mining an experience
 
 ### Language
 * [[Korean‐Japanese: Dojo Terms]]
