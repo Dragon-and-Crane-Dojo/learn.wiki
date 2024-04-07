@@ -91,6 +91,16 @@ Therefore they are NOT intended to be customer facing.
 
 ### STEM
 * math: summation
+* chemistry: 3D periodic table
+* maker projects
+  * robo lion dance
+  * dojo AV
+* personal web page
+  * stack: github pages, jekyll, react
+  * [freecodecamp.org - Michael Yuan - How to Publish a no-code website in 10 minutes](https://www.freecodecamp.org/news/publish-a-no-code-website-in-10-minutes/)
+  * [medium.com - Alli Zadrozny - Using Webpack and React with Jekyll](https://medium.com/@allizadrozny/using-webpack-and-react-with-jekyll-cfe137f8a2cc)
+  * [blandersoft.com - Blair Anderson - How I use React in Jekyll](https://www.blandersoft.com/short/create-react-jekyll/)
+
 
 ### Culture
 * reading cursive
