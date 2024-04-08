@@ -67,10 +67,10 @@ Therefore they are NOT intended to be customer facing.
 
 ## Meta Cognition: Patterns of Thought and Behavior
 * chunking: forms &rarr; vocab lists
-* analogy: (A~B or I~J :: X~Y)
-   * karate~martial arts :: piano~music
-   * meditation~mind :: breathing~body
-   * breathing~mind :: meditation~emotions (adding dimension)
+* analogy: A\~B or (I\~J :: X\~Y)
+   * karate\~martial arts :: piano\~music
+   * meditation\~mind :: breathing\~body
+   * breathing\~mind :: meditation\~emotions (adding dimension)
 * defensive practices:
   * sparring: awareness, guard, mobility - protect weak spots - pain vs injury
   * driving: distance, speed, signal, monitor mirrors - arriving late vs collision
