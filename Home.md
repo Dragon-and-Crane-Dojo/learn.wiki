@@ -68,6 +68,15 @@ Therefore they are NOT intended to be customer facing.
 ## Meta Cognition: Patterns of Thought and Behavior
 * chunking: forms &rarr; vocab lists
 * analogy: A\~B or (I\~J :: X\~Y)
+   * form\~karate :: vocab list\~language
+   * belt system
+     * white belt\~baby
+     * yellow\~preschool
+     * int\~middle school
+     * adv\~high school
+     * red\~university
+     * black\~postdoc
+     * sensei\~parent/uncle
    * karate\~martial arts :: piano\~music
    * meditation\~mind :: breathing\~body
    * breathing\~mind :: meditation\~emotions (adding dimension)
