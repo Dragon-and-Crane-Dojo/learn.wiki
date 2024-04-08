@@ -86,6 +86,19 @@ Therefore they are NOT intended to be customer facing.
 * negative space
   * kick vs. recoil
   * drawing chair vs. gaps
+* agency and opportunity
+  * "opportunism" sometimes dirty word, but not necessarily
+  * asking &rarr; internship (Joshua)
+  * creating: no clear line between asking
+  * help tying chest protector
+  * sparring partner &rarr; social dance
+  * SMART goals
+  * caveats
+    * answer might be No
+    * Yes might not be desirable &rarr; bittersweet
+    * asking might cause No &rarr; dramatic irony
+    * raise hand &rarr; time and manner of request
+
 
 ## Kara Schole: Academics Through Karate
 
