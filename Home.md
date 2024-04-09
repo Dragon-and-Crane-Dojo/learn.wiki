@@ -87,7 +87,13 @@ Therefore they are NOT intended to be customer facing.
   * driving: distance, speed, signal, monitor mirrors - arriving late vs collision
   * business: paper trail; lost revenue vs. reputational damage
   * internet/social media: debate vs. scandal - visualize hitting newspaper 1 year from now
-* circular thinking: the world does NOT revolve around you
+* golden rule
+  * talking during class &rarr; respect for classmates
+  * constructive feedback
+  * chest protectors &rarr; asking for assistance
+* peer review: related to golden rule
+* polar coordinates: world is not a grid
+  * variant: you are NOT the center!
 * input hypothesis "+1" learning
 * inhibitor: form of control, leadership skill (showing example punch)
 * body language clues &rarr; thin slicing:
