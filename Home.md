@@ -87,6 +87,7 @@ Therefore they are NOT intended to be customer facing.
   * internet/social media: debate vs. scandal - visualize hitting newspaper 1 year from now
 * circular thinking: the world does NOT revolve around you
 * input hypothesis "+1" learning
+* inhibitor: form of control, leadership skill (showing example punch)
 * body language clues &rarr; thin slicing:
   * footwork &rarr; weight shifts
   * hand position &rarr; defense vs. offense orientation
