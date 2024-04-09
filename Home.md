@@ -67,6 +67,7 @@ Therefore they are NOT intended to be customer facing.
 
 ## Meta Cognition: Patterns of Thought and Behavior
 * chunking: forms &rarr; vocab lists
+  * with numbers: "factoring"
 * analogy: A\~B or (I\~J :: X\~Y)
    * form\~karate :: vocab list\~language
    * belt system
