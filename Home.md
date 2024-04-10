@@ -124,6 +124,25 @@ Therefore they are NOT intended to be customer facing.
 
 ## Kara Schole: Academics Through Karate
 
+### Scalability
+* kills 2 birds
+* body/dojo as lab
+* easier to convince people of need
+* higher tolerance for repetition baked into process
+* deepen learning due to positive affect and association
+
+### Community College for Graduates: conceptualize as entertainment
+* affordability for professionals
+  * $46/credit over 16 week semester
+  * 3 credit course ~ $10/week
+  * forego 1 streaming service + 1 meal/drinks outing per month
+* less pressure, spread across time
+* social networking
+* serve as mentor / role model to younger students
+* you learn better than you did as a kid
+
+### Community College as Vehicle
+
 ### STEM
 * math: summation
 * chemistry: 3D periodic table
@@ -134,7 +153,8 @@ Therefore they are NOT intended to be customer facing.
   * JAMstack: github pages
   * SSG: jekyll (vs hugo)
   * dynamic framework: react
-* docs
+
+### docs
   * [Jekyll](https://jekyllrb.com/)
   * [Github Pages/Jekyll docs](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll)
   * [Github Support](https://support.github.com/)
