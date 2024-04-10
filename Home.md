@@ -141,7 +141,16 @@ Therefore they are NOT intended to be customer facing.
 * serve as mentor / role model to younger students
 * you learn better than you did as a kid
 
-### Community College as Vehicle
+### Public Speaking
+* TM fundamentals: personalization, content, eye contact, body language, voice, timing, gauging audience
+* voice training
+* showing example &rarr; control: inhibitor
+* articulation of voice and body
+* stillness during fighting stance &rarr; negative space
+* gestures: control when not showing examples
+* back fall: irreducible complexity
+* engagement: asking questions/call for examples
+* perspective: pointing to left and right hand
 
 ### STEM
 * math: summation
