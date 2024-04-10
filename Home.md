@@ -82,6 +82,9 @@ Therefore they are NOT intended to be customer facing.
    * meditation\~mind :: breathing\~body
    * breathing\~mind :: meditation\~emotions (adding dimension)
 * empiricism: testing 2 versions of kicks side by side
+* social protocols
+  * reserve apologies for when it matters
+  * asking for things: minimize intrusiveness of both request and content
 * defensive practices:
   * sparring: awareness, guard, mobility - protect weak spots - pain vs injury
   * driving: distance, speed, signal, monitor mirrors - arriving late vs collision
