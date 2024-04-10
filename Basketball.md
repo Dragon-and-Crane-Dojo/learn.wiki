@@ -18,6 +18,8 @@ Moreover, the training of basketball mirrors karate, with its progression starti
    * knee to chest walk
    * frankenstein walk
    * knee swivel out
+   * side to side
+   * power skips
  * wall stretches
    * fwd leg swing
    * side leg swing
@@ -58,3 +60,11 @@ Moreover, the training of basketball mirrors karate, with its progression starti
 * dribble-hop-pivot
  * LP-fwd-low, LP-back-low
  * LP-fwd-high, LP-back-low
+
+# Teamwork
+* 3 man weave (widen each lap)
+
+# Shooting
+* shoot-rebound-pass x 5 shots x 5 spots
+* game: first team to 10 points (5 spots, 1- or 2-pointers)
+
