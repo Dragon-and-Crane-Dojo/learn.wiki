@@ -318,6 +318,110 @@
 |  |  |  |  |  | |
 
 
+# Genki Level 4
+
+## Activities
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
+|-|-|-|-|-|-|
+| game |  |  |  |  | |
+| gig work |  |  |  |  | |
+| shopping |  |  |  |  | |
+| class |  |  |  |  | |
+
+## People and Things
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
+|-|-|-|-|-|-|
+| dog |  |  |  |  | |
+| cat |  |  |  |  | |
+| person |  |  |  |  | |
+| child |  |  |  |  | |
+| you |  |  |  |  | |
+| chair |  |  |  |  | |
+| desk |  |  |  |  | |
+| photo |  |  |  |  | |
+| flower |  |  |  |  | |
+| paper |  |  |  |  | |
+| rice |  |  |  |  | |
+| bread |  |  |  |  | |
+
+## Places
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
+|-|-|-|-|-|-|
+| buddhist temple |  |  |  |  | |
+| park |  |  |  |  | |
+| supermarket |  |  |  |  | |
+| bus stop |  |  |  |  | |
+| hospital |  |  |  |  | |
+| hotel |  |  |  |  | |
+| bookstore |  |  |  |  | |
+| town/city |  |  |  |  | |
+| restaurant |  |  |  |  | |
+
+## Time
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
+|-|-|-|-|-|-|
+| yesterday |  |  |  |  | |
+| hours |  |  |  |  | |
+| one hour |  |  |  |  | |
+| last week |  |  |  |  | |
+| when... at time of... |  |  |  |  | |
+
+## Days of Week
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
+|-|-|-|-|-|-|
+| mon |  |  |  |  | |
+| tues |  |  |  |  | |
+| wed |  |  |  |  | |
+| thurs |  |  |  |  | |
+| fri |  |  |  |  | |
+
+## U-verbs
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
+|-|-|-|-|-|-|
+| to meet/see person |  |  |  |  | |
+| there is (inanimate) |  |  |  |  | |
+| to buy |  |  |  |  | |
+| to write |  |  |  |  | |
+| to take |  |  |  |  | |
+| to wait |  |  |  |  | |
+| to understand |  |  |  |  | |
+
+## Ru-verbs
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
+|-|-|-|-|-|-|
+| there is (living) |  |  |  |  | |
+
+## Adverbs and Expressions
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
+|-|-|-|-|-|-|
+| about |  |  |  |  | |
+| I'm sorry |  |  |  |  | |
+| and then |  |  |  |  | |
+| so, therefore |  |  |  |  | |
+| many, a lot |  |  |  |  | |
+| together with (person) |  |  |  |  | |
+| why |  |  |  |  | |
+| alone |  |  |  |  | |
+| Hello? |  |  |  |  | |
+
+
+## Location Words
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
+|-|-|-|-|-|-|
+| above |  |  |  |  | |
+| below |  |  |  |  | |
+| front |  |  |  |  | |
+| back |  |  |  |  | |
+| left |  |  |  |  | |
+| right |  |  |  |  | |
+| inside |  |  |  |  | |
+| next to |  |  |  |  | |
+| nearby |  |  |  |  | |
+| between |  |  |  |  | |
+
+
+----
+
 # Grammar/Constructions and English Analogues
 
 ## concept: relative distance for determiners and pronouns
@@ -357,7 +461,7 @@
 ## 2 Counting Systems?
 
 | Native EN | Latin EN | Greek EN | Native KR | Chinese KR | Native JP | Chinese JP |
-|-|-|-|-|-|-|
+|-|-|-|-|-|-|-|
 | one | uni | mono | 하나 | 일 | ひとつ | いち |
 | two | bi | di | 둘 | 이 | ふたつ | に |
 | three | tri | tri | 셋 | 삼 | みつ | しん |
