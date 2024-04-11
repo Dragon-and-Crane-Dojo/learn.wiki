@@ -324,67 +324,67 @@
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
 | game |  | ゲーム |  | geimu | |
-| gig work |  | アルバイト |  | arubaito | |
+| gig work | 아르바이 | アルバイト | ah-ru-bah-i | arubaito | :heavy_check_mark: |
 | shopping |  | かいもの |  | kaimono | |
-| class |  | クラス |  | kurasu | |
+| class | 수업 | クラス | soo-up | kurasu | |
 
 ## People and Things
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| dog |  | いぬ |  | inu | |
-| cat |  | ねこ |  | neko | |
-| person |  | ひと |  | hito | |
-| child |  | こどま |  | kodoma | |
-| you |  | あなた |  | anata | |
-| chair |  | いす |  | isu | |
-| desk |  | つくえ |  | tsukue | |
-| photo |  | しゃしん |  | shashin | |
-| flower |  | はな |  | hana | |
-| paper |  | レポート |  | repouto | |
-| rice |  | ごはん |  | gohan | |
-| bread |  | パン |  | pan | |
+| dog | 강아지 | いぬ | gang-ah-ji | inu | |
+| cat | 고양이 | ねこ | goh-yang-i | neko | |
+| person | 사람 | ひと | sah-ram | hito | |
+| child | 어린 | こどま | uh-rin | kodoma | |
+| you | 너 | あなた | nuh | anata | |
+| chair | 의자 | いす | ui-jah | isu | :heavy_check_mark: |
+| desk | 책상 | つくえ | chek-sang | tsukue | |
+| photo | 사진 | しゃしん | sah-jin | shashin | :heavy_check_mark: |
+| flower | 꼿 | はな | kkot | hana | |
+| report | 보고스 | レポート | boh-goh-suh | repouto | |
+| rice | 밥 | ごはん | bap | gohan | |
+| bread | 빵 | パン | ppang | pan | |
 
 ## Places
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
 | buddhist temple |  | おてら |  | odera | |
-| park |  | こうえん |  | kouen | |
-| supermarket |  | スーパー |  | suupaa | |
+| park | 공원 | こうえん | gong-wun | kouen | :heavy_check_mark: |
+| supermarket | 마트 | スーパー |  | suupaa | |
 | bus stop |  | バスてい |  | basutei | |
-| hospital |  | びょういん |  | byouin | |
+| hospital | 병원 | びょういん | byung-wun | byouin | :heavy_check_mark: |
 | hotel |  | ホテル |  | hoteru | |
-| bookstore |  | ほんや |  | honya | |
-| town/city |  | まち |  | machi | |
-| restaurant |  | レストラン |  | resutoran | |
+| bookstore | 서점 | ほんや | suh-jum | honya | |
+| town/city | 도시 | まち |  | machi | :heavy_check_mark: |
+| restaurant | 식당 | レストラン |  | resutoran | |
 
 ## Time
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| yesterday |  | きのう |  | kinou | |
-| hours |  | じかん |  | jikan | |
-| one hour |  | いちじかん |  | ichijikan | |
-| last week |  | せんしゅう |  | senshuu | |
+| yesterday | 어재 | きのう | uh-jeh | kinou | |
+| hours | 시간 | じかん | si-gan | jikan | :heavy_check_mark: |
+| one hour | 한시간 | いちじかん |  | ichijikan | |
+| last week | 지난주 | せんしゅう | ji-nan-joo | senshuu | |
 | when... at time of... |  | とき |  | toki | |
 
 ## Days of Week
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| mon |  | げつようび |  | getsuyoubi | |
-| tues |  | かようび |  | kayoubi | |
-| wed |  | すいようび |  | suiyoubi | |
-| thurs |  | もくようび |  | mokuyoubi | |
-| fri |  | きにょうび |  | kinyoubi | |
+| mon | 월 | げつ | wul | getsuyoubi | |
+| tues | 화 | か | hwa | kayoubi | :heavy_check_mark: |
+| wed | 수 | すい | soo | suiyoubi | :heavy_check_mark: |
+| thurs | 목 | もく | mok | mokuyoubi | :heavy_check_mark: |
+| fri | 금 | きん | g'm | kinyoubi | :heavy_check_mark: |
 
 ## U-verbs
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| to meet/see person |  | あう |  | au | |
-| there is (inanimate) |  | ある |  | aru | |
-| to buy |  | かう |  | kau | |
-| to write |  | かく |  | kaku | |
+| to meet/see person | 만나다 | あう |  | au | |
+| there is (inanimate) | 이다 | ある |  | aru | |
+| to buy | 사다 | かう |  | kau | |
+| to write | 쓰다 | かく |  | kaku | |
 | to take |  | とる |  | toru | |
-| to wait |  | もつ |  | motsu | |
-| to understand |  | わかる |  | wakaru | |
+| to wait | 기다리다 | もつ |  | motsu | |
+| to understand | 이해하다 | わかる |  | wakaru | |
 
 ## Ru-verbs
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
@@ -394,30 +394,30 @@
 ## Adverbs and Expressions
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| about |  | ぐらい |  | gurai | |
-| I'm sorry |  | ごめんあさい |  | gomenasai | |
-| and then |  | それから |  | sorekara | |
-| so, therefore |  | だから |  | dakara | |
-| many, a lot |  | たくさん |  | takusan | |
-| together with (person) |  | と |  | to | |
-| why |  | どうして |  | doushite | |
-| alone |  | ひとりで |  | hitoride | |
-| Hello? |  | もしもし |  | moshimoshi | |
+| about | 쯤 | ぐらい |  | gurai | |
+| I'm sorry | 미안해요 | ごめんあさい |  | gomenasai | |
+| and then | 그다음애 | それから |  | sorekara | |
+| so, therefore | 그래서 | だから |  | dakara | |
+| many, a lot | 많이 | たくさん |  | takusan | |
+| together with (person) | 도 | と |  | to | :heavy_check_mark: |
+| why | 왜 | どうして |  | doushite | |
+| alone | 혼자 | ひとりで |  | hitoride | |
+| Hello? | 여버새요 | もしもし |  | moshimoshi | |
 
 
 ## Location Words
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| above |  | うえ |  |  | |
-| below |  | した |  |  | |
-| front |  | まえ |  |  | |
-| back |  | うちで |  |  | |
-| right |  | みぎ |  |  | |
-| left |  | ひだり |  |  | |
-| inside |  | なか |  |  | |
-| next to |  | となり |  |  | |
-| nearby |  | ちかく |  |  | |
-| between |  | あいで |  |  | |
+| above | 위 | うえ | wii | ue | :heavy_check_mark: |
+| below | 밋 | した | mit | shita | |
+| front | 앞 | まえ | ahp | mae | |
+| back | 뒤 | うちで | dwi | uchide | |
+| right | 왠 | みぎ | wehn | migi | |
+| left | 오른 | ひだり | oh-r'n | hidari | |
+| inside | 안 | なか | ahn | naka | |
+| next to | 옆 | となり | yuhp | tonari | |
+| nearby | 가까워 | ちかく | ga-kka-wuh | chikaku | |
+| between | 중 | あいで | joong | aide | |
 
 
 ----
