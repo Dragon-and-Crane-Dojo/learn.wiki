@@ -324,100 +324,100 @@
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
 | game |  | ゲーム |  | geimu | |
-| gig work |  | アルバイト |  |  | |
-| shopping |  | かいもの |  |  | |
-| class |  | クラス |  |  | |
+| gig work |  | アルバイト |  | arubaito | |
+| shopping |  | かいもの |  | kaimono | |
+| class |  | クラス |  | kurasu | |
 
 ## People and Things
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| dog |  | いぬ |  |  | |
-| cat |  | ねこ |  |  | |
-| person |  | ひと |  |  | |
-| child |  | こどま |  |  | |
-| you |  | あなた |  |  | |
-| chair |  | いす |  |  | |
-| desk |  | つくえ |  |  | |
-| photo |  | しゃしん |  |  | |
-| flower |  | はな |  |  | |
-| paper |  | レポート |  |  | |
-| rice |  | ごはん |  |  | |
-| bread |  | パン |  |  | |
+| dog |  | いぬ |  | inu | |
+| cat |  | ねこ |  | neko | |
+| person |  | ひと |  | hito | |
+| child |  | こどま |  | kodoma | |
+| you |  | あなた |  | anata | |
+| chair |  | いす |  | isu | |
+| desk |  | つくえ |  | tsukue | |
+| photo |  | しゃしん |  | shashin | |
+| flower |  | はな |  | hana | |
+| paper |  | レポート |  | repouto | |
+| rice |  | ごはん |  | gohan | |
+| bread |  | パン |  | pan | |
 
 ## Places
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| buddhist temple |  | おてら |  |  | |
-| park |  | こうえん |  |  | |
-| supermarket |  | スーパー |  |  | |
-| bus stop |  | バスてい |  |  | |
-| hospital |  | びょういん |  |  | |
-| hotel |  | ホテル |  |  | |
-| bookstore |  | ほんや |  |  | |
-| town/city |  | まち |  |  | |
-| restaurant |  | レストラン |  |  | |
+| buddhist temple |  | おてら |  | odera | |
+| park |  | こうえん |  | kouen | |
+| supermarket |  | スーパー |  | suupaa | |
+| bus stop |  | バスてい |  | basutei | |
+| hospital |  | びょういん |  | byouin | |
+| hotel |  | ホテル |  | hoteru | |
+| bookstore |  | ほんや |  | honya | |
+| town/city |  | まち |  | machi | |
+| restaurant |  | レストラン |  | resutoran | |
 
 ## Time
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| yesterday |  | きのう |  |  | |
-| hours |  | じかん |  |  | |
-| one hour |  | いちじかん |  |  | |
-| last week |  | せんしゅう |  |  | |
-| when... at time of... |  | とき |  |  | |
+| yesterday |  | きのう |  | kinou | |
+| hours |  | じかん |  | jikan | |
+| one hour |  | いちじかん |  | ichijikan | |
+| last week |  | せんしゅう |  | senshuu | |
+| when... at time of... |  | とき |  | toki | |
 
 ## Days of Week
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| mon |  | げつようび |  |  | |
-| tues |  | かようび |  |  | |
-| wed |  | すいようび |  |  | |
-| thurs |  | もくようび |  |  | |
-| fri |  | きにょうび |  |  | |
+| mon |  | げつようび |  | getsuyoubi | |
+| tues |  | かようび |  | kayoubi | |
+| wed |  | すいようび |  | suiyoubi | |
+| thurs |  | もくようび |  | mokuyoubi | |
+| fri |  | きにょうび |  | kinyoubi | |
 
 ## U-verbs
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| to meet/see person |  |  |  |  | |
-| there is (inanimate) |  |  |  |  | |
-| to buy |  |  |  |  | |
-| to write |  |  |  |  | |
-| to take |  |  |  |  | |
-| to wait |  |  |  |  | |
-| to understand |  |  |  |  | |
+| to meet/see person |  | あう |  | au | |
+| there is (inanimate) |  | ある |  | aru | |
+| to buy |  | かう |  | kau | |
+| to write |  | かく |  | kaku | |
+| to take |  | とる |  | toru | |
+| to wait |  | もつ |  | motsu | |
+| to understand |  | わかる |  | wakaru | |
 
 ## Ru-verbs
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| there is (living) |  |  |  |  | |
+| there is (living) |  | いる |  | iru | |
 
 ## Adverbs and Expressions
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| about |  |  |  |  | |
-| I'm sorry |  |  |  |  | |
-| and then |  |  |  |  | |
-| so, therefore |  |  |  |  | |
-| many, a lot |  |  |  |  | |
-| together with (person) |  |  |  |  | |
-| why |  |  |  |  | |
-| alone |  |  |  |  | |
-| Hello? |  |  |  |  | |
+| about |  | ぐらい |  | gurai | |
+| I'm sorry |  | ごめんあさい |  | gomenasai | |
+| and then |  | それから |  | sorekara | |
+| so, therefore |  | だから |  | dakara | |
+| many, a lot |  | たくさん |  | takusan | |
+| together with (person) |  | と |  | to | |
+| why |  | どうして |  | doushite | |
+| alone |  | ひとりで |  | hitoride | |
+| Hello? |  | もしもし |  | moshimoshi | |
 
 
 ## Location Words
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| above |  |  |  |  | |
-| below |  |  |  |  | |
-| front |  |  |  |  | |
-| back |  |  |  |  | |
-| left |  |  |  |  | |
-| right |  |  |  |  | |
-| inside |  |  |  |  | |
-| next to |  |  |  |  | |
-| nearby |  |  |  |  | |
-| between |  |  |  |  | |
+| above |  | うえ |  |  | |
+| below |  | した |  |  | |
+| front |  | まえ |  |  | |
+| back |  | うちで |  |  | |
+| right |  | みぎ |  |  | |
+| left |  | ひだり |  |  | |
+| inside |  | なか |  |  | |
+| next to |  | となり |  |  | |
+| nearby |  | ちかく |  |  | |
+| between |  | あいで |  |  | |
 
 
 ----
