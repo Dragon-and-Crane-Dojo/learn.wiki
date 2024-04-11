@@ -323,57 +323,57 @@
 ## Activities
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| game |  |  |  |  | |
-| gig work |  |  |  |  | |
-| shopping |  |  |  |  | |
-| class |  |  |  |  | |
+| game |  | ゲーム |  | geimu | |
+| gig work |  | アルバイト |  |  | |
+| shopping |  | かいもの |  |  | |
+| class |  | クラス |  |  | |
 
 ## People and Things
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| dog |  |  |  |  | |
-| cat |  |  |  |  | |
-| person |  |  |  |  | |
-| child |  |  |  |  | |
-| you |  |  |  |  | |
-| chair |  |  |  |  | |
-| desk |  |  |  |  | |
-| photo |  |  |  |  | |
-| flower |  |  |  |  | |
-| paper |  |  |  |  | |
-| rice |  |  |  |  | |
-| bread |  |  |  |  | |
+| dog |  | いぬ |  |  | |
+| cat |  | ねこ |  |  | |
+| person |  | ひと |  |  | |
+| child |  | こどま |  |  | |
+| you |  | あなた |  |  | |
+| chair |  | いす |  |  | |
+| desk |  | つくえ |  |  | |
+| photo |  | しゃしん |  |  | |
+| flower |  | はな |  |  | |
+| paper |  | レポート |  |  | |
+| rice |  | ごはん |  |  | |
+| bread |  | パン |  |  | |
 
 ## Places
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| buddhist temple |  |  |  |  | |
-| park |  |  |  |  | |
-| supermarket |  |  |  |  | |
-| bus stop |  |  |  |  | |
-| hospital |  |  |  |  | |
-| hotel |  |  |  |  | |
-| bookstore |  |  |  |  | |
-| town/city |  |  |  |  | |
-| restaurant |  |  |  |  | |
+| buddhist temple |  | おてら |  |  | |
+| park |  | こうえん |  |  | |
+| supermarket |  | スーパー |  |  | |
+| bus stop |  | バスてい |  |  | |
+| hospital |  | びょういん |  |  | |
+| hotel |  | ホテル |  |  | |
+| bookstore |  | ほんや |  |  | |
+| town/city |  | まち |  |  | |
+| restaurant |  | レストラン |  |  | |
 
 ## Time
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| yesterday |  |  |  |  | |
-| hours |  |  |  |  | |
-| one hour |  |  |  |  | |
-| last week |  |  |  |  | |
-| when... at time of... |  |  |  |  | |
+| yesterday |  | きのう |  |  | |
+| hours |  | じかん |  |  | |
+| one hour |  | いちじかん |  |  | |
+| last week |  | せんしゅう |  |  | |
+| when... at time of... |  | とき |  |  | |
 
 ## Days of Week
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| mon |  |  |  |  | |
-| tues |  |  |  |  | |
-| wed |  |  |  |  | |
-| thurs |  |  |  |  | |
-| fri |  |  |  |  | |
+| mon |  | げつようび |  |  | |
+| tues |  | かようび |  |  | |
+| wed |  | すいようび |  |  | |
+| thurs |  | もくようび |  |  | |
+| fri |  | きにょうび |  |  | |
 
 ## U-verbs
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
