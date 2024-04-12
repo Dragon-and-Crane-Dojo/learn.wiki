@@ -191,4 +191,15 @@ Therefore they are NOT intended to be customer facing.
 * [[Korean‐Japanese: General Conversation]]
 * [[English Language Idiosyncrasy]]
 
-## Intern Pages
+
+---
+
+# Business Administration
+
+## Projects
+* [Internship Program](https://dragonandcranedojo.com/dojo-internship-program/)
+
+## Content Creation
+* branding:
+  * color hex: #ad1e24
+  * font name: Gold Bold
