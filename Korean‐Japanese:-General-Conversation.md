@@ -1,3 +1,10 @@
+# Resources
+
+- [RealKana.com - romanize per syllable](https://www.realkana.com/study)
+- [JLPT Cards - romanize per word with def ]https://jlptcards.com/)
+
+----
+
 # Genki Intro - Expressions
 
 | English | 한글 |  にほんご | KR-Romanization | JP-Romaji | Similar? |
