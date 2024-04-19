@@ -1,7 +1,7 @@
 # Resources
 
 - [RealKana.com - romanize per syllable](https://www.realkana.com/study)
-- [JLPT Cards - romanize per word with def ]https://jlptcards.com/)
+- [JLPT Cards - romanize per word with def](https://jlptcards.com/)
 
 ----
 
