@@ -354,7 +354,7 @@
 ## Places
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| buddhist temple |  | おてら |  | odera | |
+| buddhist temple |  | おてら |  | otera | |
 | park | 공원 | こうえん | gong-wun | kouen | :heavy_check_mark: |
 | supermarket | 마트 | スーパー |  | suupaa | |
 | bus stop |  | バスてい |  | basutei | |
