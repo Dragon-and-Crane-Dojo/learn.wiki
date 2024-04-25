@@ -20,4 +20,11 @@
 - Seen
 - Listen
 
+# Tips
+
+- content by natives for natives
+- make listening effortless => separate device always playing
+- refresh content on 1 week cycle
+- strip gaps to condense listening
+
 # Content
