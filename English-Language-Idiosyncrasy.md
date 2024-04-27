@@ -26,4 +26,14 @@
 * negation of a negative
   * "You're not going to the party tonight?"
     * EN: &rarr; "Yes I am going"
-    * 
+
+* connected speech from [Matt vs Japan](https://www.youtube.com/watch?v=_LIz-Wbt4us&t=737s)
+  * vowel pair &rarr intrusion
+    * he + asked = he-yasked
+    * do + it = do-wit
+  * consonant pair &rarr; elision:
+    * next + door = nex-door
+    * most + common = mos-common 
+  * assimilation
+    * don't + you = donchu
+    * want + to = wanna
