@@ -395,7 +395,7 @@
 | to buy | 사다 | かう |  | kau | |
 | to write | 쓰다 | かく |  | kaku | |
 | to take |  | とる |  | toru | |
-| to wait | 기다리다 | もつ |  | motsu | |
+| to wait | 기다리다 | まつ |  | matsu | |
 | to understand | 이해하다 | わかる |  | wakaru | |
 
 ## Ru-verbs
