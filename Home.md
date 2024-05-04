@@ -196,6 +196,16 @@ Therefore they are NOT intended to be customer facing.
 
 # Business Administration
 
+## C-Suite
+
+## Finances
+* [Suze Orman](https://www.youtube.com/@SuzeOrman)
+  * budgeting: projection vs. actual &rarr; reconciliation
+  * current wants vs. future needs
+  * fixed vs. variable costs
+  * operating costs vs. investments
+
+
 ## Projects
 * [Internship Program](https://dragonandcranedojo.com/dojo-internship-program/)
 
