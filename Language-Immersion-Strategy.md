@@ -32,9 +32,10 @@
 ## Exercise YT Channels
 
 deep engagement, low speed, salient vocab
-- [Samery Moras Espanol](https://www.youtube.com/@samerymorastaekwondoespano6475)
-- [Yoga Nicole en Espanol](https://www.youtube.com/@MoveWithNicoleEnEspanol)
+- [Samery Moras ES](https://www.youtube.com/@samerymorastaekwondoespano6475)
+- [Yoga Nicole ES](https://www.youtube.com/@MoveWithNicoleEnEspanol)
 
 ## Gaming YT Channels
 high entertainment, high volume, high speed, coloquialisms
-- [DemonSwaPTV - RTS](https://www.youtube.com/@DemonSwaPTV)
+- [DemonSwaPTV - ES](https://www.youtube.com/@DemonSwaPTV)
+- [IntoThe - KR](https://www.youtube.com/@intothe)
