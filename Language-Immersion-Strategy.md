@@ -52,6 +52,10 @@
 
 # Content
 
+## Recommendation Lists
+- [YT Kids Shows for Learning JP](https://speechling.com/blog/the-best-kids-shows-on-youtube-to-help-you-learn-japanese/)
+- [Series for Learning JP](https://speechling.com/blog/top-10-best-japanese-anime-series-for-learning-japanese/)
+
 ## Exercise YT Channels
 
 deep engagement, low speed, salient vocab
