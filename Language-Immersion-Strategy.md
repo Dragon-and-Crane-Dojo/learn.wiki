@@ -1,3 +1,26 @@
+# Resources
+
+- [RealKana.com - romanize per syllable](https://www.realkana.com/study)
+- [JLPT Cards - romanize per word with def](https://jlptcards.com/)
+- [Matt vs. Japan](https://www.youtube.com/@mattvsjapan/videos)
+  - [MvJ on MPV player](https://www.youtube.com/watch?v=bbg6ztWecbU)
+  - [MvJ on passive immersion and content mgmt](https://www.youtube.com/watch?v=SSWabajK1Sc)
+  - [MvJ on subs to condensed audio](https://www.youtube.com/watch?v=QOLTeO-uCYU)
+
+## KR Vocab Lists
+- [TOPIK Top 250 by Category](https://www.topikguide.com/1000-most-common-korean-words-must-know-korean-vocabulary/)
+- TOPIK top 6000
+  - [Part 1](https://www.topikguide.com/6000-most-common-korean-words-1/)
+  - [Part 2](https://www.topikguide.com/6000-most-common-korean-words-2)
+  - [Part 3](https://www.topikguide.com/6000-most-common-korean-words-3)
+  - [Part 4](https://www.topikguide.com/6000-most-common-korean-words-4)
+  - [Part 5](https://www.topikguide.com/6000-most-common-korean-words-5)
+  - [Part 6](https://www.topikguide.com/6000-most-common-korean-words-6)
+- [Travel With Languages Top 10000](https://travelwithlanguages.com/blog/most-common-korean-words.html)
+- [1000mostcommonwords.com](https://1000mostcommonwords.com/1000-most-common-korean-words/)
+
+
+
 # Tutorial
 
 - [Matt vs. Japan](https://www.youtube.com/playlist?list=PLT9cfjU1ykbNsGoT5BXNpXVT2fNbYPHXm)
