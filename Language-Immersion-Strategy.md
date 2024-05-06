@@ -54,7 +54,23 @@
 - refresh content on 1 week cycle
 - strip gaps to condense listening
 
-# JP Kanji
+# Japanese
+
+## Basics
+
+- [Hiragana - JapanesePod101](https://www.youtube.com/watch?v=6p9Il_j0zjc)
+- [Katakana - JapanesePod101](https://www.youtube.com/watch?v=s6DKRgtVLGA)
+- Particles
+- [A Guide to Japanese Grammar - Tae Kim](https://guidetojapanese.org/)
+  1. Learn Hiragana and Katakana (the Japanese "alphabet").
+  1. Learn vocabulary (with Kanji) and grammar with help from the either the [Complete Guide](https://guidetojapanese.org/learn/complete) or the [Grammar Guide](https://guidetojapanese.org/learn/grammar).
+  1. Practice listening, speaking, reading, and writing with material that is interesting to you.
+  1. Learn how to use various tools such as online dictionaries.
+  1. Repeat steps 2 and 3 with progressively more advanced topics.
+- [Tatsumoto Ren - Ankidrone Starter Pack](https://tatsumoto-ren.github.io/blog/basic-vocabulary.html#anki-deck)
+
+
+## Kanji
 
 - 2136 Joyo Kanji
 - [Remember the Kanji](https://www.amazon.com/Remembering-Kanji-Complete-Japanese-Characters/dp/0824835921/)
@@ -62,6 +78,8 @@
   - [RTK Koohii](https://kanji.koohii.com/)
 - [KanjiGrid - track progress](https://minosvasilias.github.io/kanjigrid/)
 - [Kanji Vocab Recognizable Chart](https://docs.google.com/spreadsheets/d/17E1s9JTdr1_aiH96Fg5j-wPrql-qbyA5cB191UWeT3M/edit#gid=42617129)
+- [KanjiDamage](http://www.kanjidamage.com/)
+
 
 # Content
 
