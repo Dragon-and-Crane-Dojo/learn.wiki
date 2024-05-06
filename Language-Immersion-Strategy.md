@@ -52,9 +52,19 @@
 
 # Content
 
-## Recommendation Lists
-- [YT Kids Shows for Learning JP](https://speechling.com/blog/the-best-kids-shows-on-youtube-to-help-you-learn-japanese/)
-- [Series for Learning JP](https://speechling.com/blog/top-10-best-japanese-anime-series-for-learning-japanese/)
+## Kids Shows
+[YT Kids Shows for Learning JP](https://speechling.com/blog/the-best-kids-shows-on-youtube-to-help-you-learn-japanese/)
+1. [ちびまる子ちゃん](https://www.youtube.com/@ChibiMarukoChannel/playlists)
+1. [Japanese Classical Stories](https://www.youtube.com/playlist)
+1. [はなかっぱ](https://www.youtube.com/@hanakappa_official/playlists)
+1. [しまじろう](https://www.youtube.com/@SHIMAJIROCH/playlists)
+1. [あたしンち](https://www.youtube.com/@Atashinchi/playlists)
+1. [チーズスイートホーム](https://www.youtube.com/playlist?list=PLaeMCqqaWsM6thJor7ajHwOaW9TyK_xXf)
+1. [サザエさん](https://www.youtube.com/playlist?list=PLHSbAz1hu9sQGYs8_Vwd3LhTbIZ1AC-VG)
+1. [クレヨンしんちゃん](https://www.youtube.com/@kureshin_official/videos)
+
+
+[Series for Learning JP](https://speechling.com/blog/top-10-best-japanese-anime-series-for-learning-japanese/)
 
 ## Exercise YT Channels
 
