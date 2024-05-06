@@ -21,14 +21,18 @@
 
 
 
-# Tutorial
+# Advice
+
+- [AJATT-Tools / Tatsumoto](https://tatsumoto-ren.github.io/blog/index.html)
+  - [Learning Kanji](https://tatsumoto-ren.github.io/blog/learning-kanji.html)
+  - [KanjiTransition Anki deck](https://tatsumoto-ren.github.io/blog/jp1k-anki-deck.html)
 
 - [Matt vs. Japan](https://www.youtube.com/playlist?list=PLT9cfjU1ykbNsGoT5BXNpXVT2fNbYPHXm)
   - [MvJ on MPV player](https://www.youtube.com/watch?v=bbg6ztWecbU)
   - [MvJ on passive immersion and content mgmt](https://www.youtube.com/watch?v=SSWabajK1Sc)
   - [MvJ on subs to condensed audio](https://www.youtube.com/watch?v=QOLTeO-uCYU)
 
-# Tools
+# Software
 
 - Anki
 - MPV Player
@@ -49,6 +53,15 @@
 - make listening effortless => separate device always playing
 - refresh content on 1 week cycle
 - strip gaps to condense listening
+
+# JP Kanji
+
+- 2136 Joyo Kanji
+- [Remember the Kanji](https://www.amazon.com/Remembering-Kanji-Complete-Japanese-Characters/dp/0824835921/)
+  - [reddit review/critique](https://www.reddit.com/r/LearnJapanese/comments/av4c3g/my_review_of_remembering_the_kanji_by_james_heisig/)
+  - [RTK Koohii](https://kanji.koohii.com/)
+- [KanjiGrid - track progress](https://minosvasilias.github.io/kanjigrid/)
+- [Kanji Vocab Recognizable Chart](https://docs.google.com/spreadsheets/d/17E1s9JTdr1_aiH96Fg5j-wPrql-qbyA5cB191UWeT3M/edit#gid=42617129)
 
 # Content
 
