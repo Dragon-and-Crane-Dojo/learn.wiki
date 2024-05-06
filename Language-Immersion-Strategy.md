@@ -76,6 +76,7 @@
 - [Remember the Kanji](https://www.amazon.com/Remembering-Kanji-Complete-Japanese-Characters/dp/0824835921/)
   - [reddit review/critique](https://www.reddit.com/r/LearnJapanese/comments/av4c3g/my_review_of_remembering_the_kanji_by_james_heisig/)
   - [RTK Koohii](https://kanji.koohii.com/)
+- [JP1K / KanjiTransition (776)](https://tatsumoto-ren.github.io/blog/jp1k-anki-deck.html)
 - [KanjiGrid - track progress](https://minosvasilias.github.io/kanjigrid/)
 - [Kanji Vocab Recognizable Chart](https://docs.google.com/spreadsheets/d/17E1s9JTdr1_aiH96Fg5j-wPrql-qbyA5cB191UWeT3M/edit#gid=42617129)
 - [KanjiDamage](http://www.kanjidamage.com/)
