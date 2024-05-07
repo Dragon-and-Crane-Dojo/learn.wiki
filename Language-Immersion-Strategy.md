@@ -86,7 +86,8 @@
 
 ## KR Kids Shows
 1. [Hello Jadoo TV](https://www.youtube.com/@hellojadooya/playlists)
-
+1. [Netflix - Korea No. 1](https://www.netflix.com/watch/81612768)
+1. [Netflix - The Haunted House](https://www.netflix.com/watch/81028941)
 
 ## JP Kids Shows
 [YT Kids Shows for Learning JP](https://speechling.com/blog/the-best-kids-shows-on-youtube-to-help-you-learn-japanese/)
