@@ -84,7 +84,11 @@
 
 # Content
 
-## Kids Shows
+## KR Kids Shows
+1. [Hello Jadoo TV](https://www.youtube.com/@hellojadooya/playlists)
+
+
+## JP Kids Shows
 [YT Kids Shows for Learning JP](https://speechling.com/blog/the-best-kids-shows-on-youtube-to-help-you-learn-japanese/)
 1. [ちびまる子ちゃん](https://www.youtube.com/@ChibiMarukoChannel/playlists)
 1. [Japanese Classical Stories](https://www.youtube.com/playlist)
