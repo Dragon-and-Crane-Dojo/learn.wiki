@@ -37,7 +37,7 @@
 | Date n1-n10 にち |  |  |  | じゅうよっか |  |  | じゅうしちにち |  | じゅうくにち | はつか |
 
 
-# Genki Level 1
+# Genki Lesson 1
 
 ## Misc
 
@@ -141,7 +141,7 @@
 | office worker | 직장인 (회사) / 직장인 | けいしゃいん |  jik-jang-in (heh-sah) | keishain | :heavy_check_mark: |
 | teacher (self) | 선셍님 | せんせい | suhn-sehng-nim | sensei | :heavy_check_mark: |
 
-# Genki Level 2
+# Genki Lesson 2
 
 ## Determiner Pronouns
 
@@ -214,7 +214,7 @@
 | library | 도서관 | としょかん | doh-suh-gwan | toshokan | :heavy_check_mark: |
 | post office | 우체국 | ゆうびんきょく | oo-cheh-guk | yuubinkyoku | :heavy_check_mark: |
 
-# Genki Level 3
+# Genki Lesson 3
 
 ## Entertainment and Sports
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
@@ -321,7 +321,7 @@
 |  |  |  |  |  | |
 
 
-# Genki Level 4
+# Genki Lesson 4
 
 ## Activities
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
@@ -445,6 +445,90 @@
 | this year |  | ことし |  |  |  |
 | Y+1 |  | らいねん |  |  |  |
 | Y+2 |  | さらいねん |  |  |  |
+
+
+# Genki Lesson 5
+
+## Nouns
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
+|-|-|-|-|-|-|
+| food |  |  |  |  | |
+| drink |  |  |  |  | |
+| fruit |  |  |  |  | |
+| holiday |  |  |  |  | |
+| travel |  |  |  |  | |
+| sea |  |  |  |  | |
+| surfing |  |  |  |  | |
+| souvenir |  |  |  |  | |
+| bus |  |  |  |  | |
+| weather |  |  |  |  | |
+| homework |  |  |  |  | |
+| test |  |  |  |  | |
+| birthday |  |  |  |  | |
+| room |  |  |  |  | |
+| I (male) |  |  |  |  | |
+| size L |  |  |  |  | |
+
+## い-Adjectives
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
+|-|-|-|-|-|-|
+| new |  |  |  |  | |
+| old (thing) |  |  |  |  | |
+| sweltering |  |  |  |  | |
+| chilly |  |  |  |  | |
+| hot |  |  |  |  | |
+| busy (schedule) |  |  |  |  | |
+| large |  |  |  |  | |
+| small |  |  |  |  | |
+| interesting |  |  |  |  | |
+| boring |  |  |  |  | |
+| easy/kind |  |  |  |  | |
+| difficult |  |  |  |  | |
+| good looking |  |  |  |  | |
+| frightening |  |  |  |  | |
+| fun |  |  |  |  | |
+| expensive |  |  |  |  | |
+| inexpensive |  |  |  |  | |
+
+## な-Adjectives
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
+|-|-|-|-|-|-|
+| like |  |  |  |  | |
+| dislike |  |  |  |  | |
+| love |  |  |  |  | |
+| hate |  |  |  |  | |
+| beautiful |  |  |  |  | |
+| healthy |  |  |  |  | |
+| quiet |  |  |  |  | |
+| lively |  |  |  |  | |
+| idle |  |  |  |  | |
+
+
+## U-verbs
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
+|-|-|-|-|-|-|
+| to swim |  |  |  |  | |
+| to ask |  |  |  |  | |
+| to ride |  |  |  |  | |
+| to perform |  |  |  |  | |
+
+## Ru-verbs
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
+|-|-|-|-|-|-|
+| to go out |  |  |  |  | |
+
+## Adverbs
+| English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
+|-|-|-|-|-|-|
+| together |  |  |  |  | |
+| extremely |  |  |  |  | |
+| it's ok |  |  |  |  | |
+| very |  |  |  |  | |
+| what kind of... |  |  |  |  | |
+| counter flat objects |  |  |  |  | |
+
+
+
 
 
 ----
