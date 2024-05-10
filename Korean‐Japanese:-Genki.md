@@ -452,80 +452,79 @@
 ## Nouns
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| food |  |  |  |  | |
-| drink |  |  |  |  | |
-| fruit |  |  |  |  | |
-| holiday |  |  |  |  | |
-| travel |  |  |  |  | |
-| sea |  |  |  |  | |
-| surfing |  |  |  |  | |
-| souvenir |  |  |  |  | |
-| bus |  |  |  |  | |
-| weather |  |  |  |  | |
-| homework |  |  |  |  | |
-| test |  |  |  |  | |
-| birthday |  |  |  |  | |
-| room |  |  |  |  | |
-| I (male) |  |  |  |  | |
-| size L |  |  |  |  | |
+| food |  | たべもの |  | tabemono | |
+| drink |  | のみもの |  | nomimono | |
+| fruit |  | くだもの | gwah-il | kudamono | |
+| holiday |  | やすみ |  | yasumi | |
+| travel |  | りょこう |  | ryokou | |
+| sea |  | うみ |  | umi | |
+| surfing |  | サーフィン |  | saafing | |
+| souvenir |  | おみやげ |  | omiyage | |
+| bus |  | バス |  | basu | |
+| weather |  | でんき |  | denki | |
+| homework |  | しゅくだい |  | shukudai | |
+| test |  | テスト |  | tesuto | |
+| birthday |  | たんじょうび |  | tanjoubi | |
+| room |  | へや |  | heya | |
+| I (male) |  | ぼく |  | boku | |
+| size L |  | エルサイズ |  | erusaizu | |
 
 ## い-Adjectives
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| new |  |  |  |  | |
-| old (thing) |  |  |  |  | |
-| sweltering |  |  |  |  | |
-| chilly |  |  |  |  | |
-| hot |  |  |  |  | |
-| busy (schedule) |  |  |  |  | |
-| large |  |  |  |  | |
-| small |  |  |  |  | |
-| interesting |  |  |  |  | |
-| boring |  |  |  |  | |
-| easy/kind |  |  |  |  | |
-| difficult |  |  |  |  | |
-| good looking |  |  |  |  | |
-| frightening |  |  |  |  | |
-| fun |  |  |  |  | |
-| expensive |  |  |  |  | |
-| inexpensive |  |  |  |  | |
+| new |  |  |  | atarashii | |
+| old (thing) |  |  |  | furui | |
+| hot |  |  |  | atsui | |
+| chilly |  |  |  | samui | |
+| busy (schedule) |  |  |  | isogashii | |
+| large |  |  |  | ookii | |
+| small |  |  |  | chiisai | |
+| interesting |  |  |  | omoshiroi | |
+| boring |  |  |  | tsumaranai | |
+| easy/kind |  |  |  | yasashii | |
+| difficult |  |  |  | muzukashii | |
+| good looking |  |  |  | kakkoii | |
+| frightening |  |  |  | kowai | |
+| fun |  |  |  | tanoshii | |
+| expensive |  |  |  | takai | |
+| inexpensive |  |  |  | yasui | |
 
 ## な-Adjectives
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| like |  |  |  |  | |
-| dislike |  |  |  |  | |
-| love |  |  |  |  | |
-| hate |  |  |  |  | |
-| beautiful |  |  |  |  | |
-| healthy |  |  |  |  | |
-| quiet |  |  |  |  | |
-| lively |  |  |  |  | |
-| idle |  |  |  |  | |
+| like |  |  |  | suki | |
+| dislike |  |  |  | kirai | |
+| love |  |  |  | daisuki | |
+| hate |  |  |  | daikirai | |
+| beautiful |  |  |  | kirei | |
+| healthy |  |  |  | genki | |
+| quiet |  |  |  | shizuka | |
+| lively |  |  |  | nigiyaka | |
+| idle |  |  |  | hima | |
 
 
 ## U-verbs
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| to swim |  |  |  |  | |
-| to ask |  |  |  |  | |
-| to ride |  |  |  |  | |
-| to perform |  |  |  |  | |
+| to swim |  |  |  | oyogu | |
+| to ask |  |  |  | kiku | |
+| to ride |  |  |  | noru | |
+| to perform |  |  |  | yaru | |
 
 ## Ru-verbs
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| to go out |  |  |  |  | |
+| to go out |  |  |  | dekakeru | |
 
 ## Adverbs
 | English | 한글 | にほんご | KR-Romanization | JP-Romaji | Similar? |
 |-|-|-|-|-|-|
-| together |  |  |  |  | |
-| extremely |  |  |  |  | |
-| it's ok |  |  |  |  | |
-| very |  |  |  |  | |
-| what kind of... |  |  |  |  | |
-| counter flat objects |  |  |  |  | |
+| together |  |  |  | isshoni | |
+| extremely |  |  |  | sugoku | |
+| it's ok |  |  |  | daijoubu | |
+| very |  |  |  | totemo | |
+| what kind of... |  |  |  | donna | |
+| counter flat objects |  |  |  | mai | |
 
 
 
