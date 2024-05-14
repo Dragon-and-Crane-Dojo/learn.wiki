@@ -19,6 +19,11 @@
 - [Travel With Languages Top 10000](https://travelwithlanguages.com/blog/most-common-korean-words.html)
 - [1000mostcommonwords.com](https://1000mostcommonwords.com/1000-most-common-korean-words/)
 
+## KR Grammar
+
+[Korean Wiki Project - Irregular Verbs](https://www.koreanwikiproject.com/wiki/Category:Irregular_verbs)
+
+note: 습니다 has fewer irregularities so popular with 2nd gen speakers
 
 
 # Advice
