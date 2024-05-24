@@ -16,17 +16,18 @@
     - keyboard
     - mouse
     - monitor
-  - optional
+
+### Optional
     - printer
     - webcam
     - monitor 2
     - bluetooth
 
-## OS bootstrap
+## OS Bootstrap
   - install [Firefox](https://firefox.com) browser
   - configure mouse speed
 
-## web bootstrap
+## Web Installs
 - [Bitwarden](https://bitwarden.com/)) password manager
   - website
   - desktop app
@@ -34,20 +35,48 @@
 - [Firefox](https://firefox.com) browser account
 - [Google Drive](https://drive.google.com) file sync
 - [ProtonVPN](https://protonvpn.com) internet security
+- [Adobe Suite](https://adobe.com) design tools (login with LACC email) incl fonts
+  - Gold Bold
+  - Raleway
+- ~[Real VNC](https://realvnc.com) remote access solution~
+- [Tight VNC](https://tightvnc.com) remote access solution (FOSS)
 
-## pinned tabs
-- Google Suite
-  - Mail
-  - Calendar
-  - Drive
-  - Chat
-  - Keep
+## Ergonomics
+- night mode
+- desktop backgrounds
+- delete Desktop shortcuts
+- delete Taskbar shortcuts
+- delete/unhide Taskbar overflow icons
+
+***
+
+# Desktop 1: Dojo Operations
+
+## Browser
+- Google
+  - [Mail](https://mail.google.com)
+  - [Calendar](https://calendar.google.com)
+  - [Chat](https://chat.google.com)
+  - [Maps](https://maps.google.com)
+  - [Keep](https://keep.google.com)
 - [Github](https://github.com) this wiki
+- [BlueHost](https://my.bluehost.com) domain host
 - [MAonRails/Gymdesk](https://gymdesk.com) dojo mgmt software
 - [Trello](https://trello.com) project mgmt board
 
-## desktop apps
-- adobe suite
+# Desktop 2: Brochure Design
+
+## Adobe Suite
+- Illustrator
+- InDesign
+
+## Browser
+
+# Desktop 3: Language Study
+
+## Anki
+
+## Browser
 
 
 ***
