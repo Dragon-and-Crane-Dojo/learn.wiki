@@ -1,3 +1,58 @@
+# New Computer Setup
+
+## Form Factor
+  - Raspberry Pi Zero
+  - Raspberry Pi N (currently 5)
+  - Mini PC
+  - Chromebook
+  - Laptop
+
+## Assembly
+  - CPU
+  - cooling
+  - RAM
+  - power
+  - peripherals
+    - keyboard
+    - mouse
+    - monitor
+  - optional
+    - printer
+    - webcam
+    - monitor 2
+    - bluetooth
+
+## OS bootstrap
+  - install [Firefox](https://firefox.com) browser
+  - configure mouse speed
+
+## web bootstrap
+- [Bitwarden](https://bitwarden.com/)) password manager
+  - website
+  - desktop app
+  - browser extension
+- [Firefox](https://firefox.com) browser account
+- [Google Drive](https://drive.google.com) file sync
+- [ProtonVPN](https://protonvpn.com) internet security
+
+## pinned tabs
+- Google Suite
+  - Mail
+  - Calendar
+  - Drive
+  - Chat
+  - Keep
+- [Github](https://github.com) this wiki
+- [MAonRails/Gymdesk](https://gymdesk.com) dojo mgmt software
+- [Trello](https://trello.com) project mgmt board
+
+## desktop apps
+- adobe suite
+
+
+***
+
+
 # Algorithmic Coding Problems
 
 ## Repositories
