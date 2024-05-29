@@ -50,6 +50,32 @@
 
 ***
 
+# External Network Access
+
+## Setup
+1. Static ISP: [Frontier - not provided](https://frontier.com/)
+    1. would allow skipping next 3 steps
+1. Register Dynamic DNS: [Cisco OpenDNS](https://www.opendns.com)
+   1. [VPNTracker Blog - overview](https://blog.vpntracker.com/what-is-dynamic-dns-and-why-do-i-need-it/)
+   1. [TechRadar - best providers](https://www.techradar.com/news/best-dns-server)
+1. Local Mesh Network &rarr; DDNS: [Eero](https://support.eero.com/hc/en-us)
+   1. [How to configure Eero router to OpenDNS servers - OpenDNS](https://support.opendns.com/hc/en-us/community/posts/360060176752)
+   1. support: 1-877-659-2347 [support@eero.com](mailto:support@eero.com)
+   1. diagnostic cmds
+```
+nslookup -type=txt debug.opendns.com.
+nslookup whoami.akamai.net.
+```
+1. Redirect Name Server &rarr; DDNS: [BlueHost due to lack of DDNS support](https://www.bluehost.com/help/article/custom-nameservers)
+   1. navigation: Domains > Custom Nameservers
+   1. defaults: ns1.Bluehost.com, ns2.Bluehost.com
+1. DNS &rarr; DDNS cname (could skip to here and use static IP if ISP provided)
+1. VNC Service: [TightVNC](https://www.tightvnc.com)
+
+
+
+***
+
 # Desktop 1: Dojo Operations
 
 ## Browser
