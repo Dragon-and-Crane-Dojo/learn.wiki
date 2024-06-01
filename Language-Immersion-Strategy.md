@@ -1,3 +1,37 @@
+# Traditional Learning / Output
+
+## Boris Schekhtman - _How to Improve Your Foreign Language Immediately: Foreign Language Communication Tools_
+
+- Tool 1: Show Your Stuff
+
+
+- Tool 2: Build Your Islands
+
+- Tool 3: Shift Gears
+  - basic escape examples/tactics: "What kind of trees do you have in your yard?"
+    - ex 1: brute force
+      - minimal response: "Oh, all kinds. I don't remember. tbh this doesn't really interest me."
+      - diversionary question: "Do you live in an apartment or house?"
+    - ex 2: clumsy steps
+      - address topic minimally: "What kinds? Oh all kinds. I honestly don't remember. Tbh I'm not really interested"
+      - transition away from topic: "I prefer spending my time indoors reading books."
+      - establish new topic: "I have a lot of books in my house."
+      - develop: "I'm quite proud of my library. I have many classical authors."
+      - redirect back to speaker: "Do you collect books?"
+   - ex 3: "and you?" trick
+      - F: "Different kinds. And what kind do you like?"
+      - N: "fruit trees"
+      - F: "what kinds of fruits?"
+      - N: "Maple"
+      - F: "Oh, I have a maple"
+      - optionally end with tacking on previous transition towards books
+
+- Tool 4: Simplify, Simplify
+- Tool 5: Break Away
+- Tool 6: Embellish It
+- Tool 7: Say What?
+
+
 # Resources
 
 - [RealKana.com - romanize per syllable](https://www.realkana.com/study)
