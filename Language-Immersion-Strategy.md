@@ -45,6 +45,7 @@
   - [Japanese Phonetics and Spelling](https://www.youtube.com/playlist?list=PLpi3vAtDNqR0Dpj2WNnoGFRJgnZCETzSG)
 
 ## KR Vocab Lists
+- [LangIntro - Body Parts](https://www.fluentu.com/blog/korean/body-parts-in-korean/)
 - [TOPIK Top 250 by Category](https://www.topikguide.com/1000-most-common-korean-words-must-know-korean-vocabulary/)
 - TOPIK top 6000
   - [Part 1](https://www.topikguide.com/6000-most-common-korean-words-1/)
