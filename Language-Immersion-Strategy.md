@@ -44,6 +44,26 @@
   - [Korean Phonetics and Spelling](https://www.youtube.com/playlist?list=PLpi3vAtDNqR3ALqBLS7UBA0sltfUl0V6d)
   - [Japanese Phonetics and Spelling](https://www.youtube.com/playlist?list=PLpi3vAtDNqR0Dpj2WNnoGFRJgnZCETzSG)
 
+## KR Resource Listings
+- [FluentU - Top 29 KR Sites](https://www.fluentu.com/blog/korean/learn-korean-websites/)
+  - [Dom & Hyo (B/I) - comics](http://domandhyo.com/)
+  - [Book2 (B/I) - vocab by 100 topics](https://www.goethe-verlag.com/learn-korean-online.html)
+  - [Genki Korean (B) - Games](https://www.genkienglish.net/speakkorean/)
+  - [FluentU (B/I/A) - curated video w subs](https://www.fluentu.com/en/korean/)
+  - [Learn Korean Language (B/I/A) - history, culture, TKD](https://www.learnkoreanlanguage.com/)
+  - [Learn-Korean.net (B/I/A) - kpop](https://www.learn-korean.net/)
+  - [italki (B/I/A) - tutors](https://www.italki.com/en/teachers/korean)
+  - [Reddit /r/Korean (B/I/A) - discussion](https://www.reddit.com/r/Korean/)
+  - [TTMIK (I/A) - podcast w pdfs](http://www.talktomeinkorean.com/)
+  - [How to Study Korean (B/I/A) - written focus, detailed grammar](http://www.howtostudykorean.com/)
+  - [GLOSS Korean (A) - real content, newspaper and tv](https://gloss.dliflc.edu/)
+  - [Naver (A) - native blogs + webtoons (use w GLOSS)](https://www.naver.com/)
+  - [Daum (A) - native blogs (use w GLOSS)](https://www.daum.net/)
+
+- [Reddit Ultimate Beginners Resource Thread](https://www.reddit.com/r/Korean/comments/rq3th/the_ultimate_beginners_resource_thread/)
+- [Reddit Ultimate Intermediate Resource Thread](https://www.reddit.com/r/Korean/comments/3rqfwo/the_ultimate_intermediate_learners_resource_thread/)
+
+
 ## KR Vocab Lists
 - [LangIntro - Body Parts](https://www.fluentu.com/blog/korean/body-parts-in-korean/)
 - [TOPIK Top 250 by Category](https://www.topikguide.com/1000-most-common-korean-words-must-know-korean-vocabulary/)
