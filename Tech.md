@@ -24,8 +24,11 @@
     - bluetooth
 
 ## OS Bootstrap
-  - install [Firefox](https://firefox.com) browser
-  - configure mouse speed
+- mouse
+- keyboard
+- WiFi
+- install [Firefox](https://firefox.com) browser
+- configure mouse speed
 
 ## Web Installs
 - [Bitwarden](https://bitwarden.com/)) password manager
