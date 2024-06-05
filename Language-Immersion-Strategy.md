@@ -201,9 +201,10 @@ note: 습니다 has fewer irregularities so popular with 2nd gen speakers
 
 # Advice
 
-- [AJATT-Tools / Tatsumoto](https://tatsumoto-ren.github.io/blog/index.html)
+- [AJATT / Tatsumoto](https://tatsumoto-ren.github.io/blog/index.html)
   - [Learning Kanji](https://tatsumoto-ren.github.io/blog/learning-kanji.html)
   - [KanjiTransition Anki deck](https://tatsumoto-ren.github.io/blog/jp1k-anki-deck.html)
+  - [Toolset](https://tatsumoto-ren.github.io/blog/our-immersion-learning-toolset.html)
 
 - [Matt vs. Japan](https://www.youtube.com/playlist?list=PLT9cfjU1ykbNsGoT5BXNpXVT2fNbYPHXm)
   - [MvJ on MPV player](https://www.youtube.com/watch?v=bbg6ztWecbU)
