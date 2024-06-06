@@ -28,9 +28,8 @@
 - keyboard
 - WiFi
 - install [Firefox](https://firefox.com) browser
-- configure mouse speed
 
-## Web Installs
+## Desktop Apps Installs
 - [Bitwarden](https://bitwarden.com/)) password manager
   - website
   - desktop app
@@ -43,6 +42,8 @@
   - Raleway
 - ~[Real VNC](https://realvnc.com) remote access solution~
 - [Tight VNC](https://tightvnc.com) remote access solution (FOSS)
+- [Github Desktop](https://desktop.github.com/)
+- [Visual Studio Code IDE](https://code.visualstudio.com/)
 
 ## Ergonomics
 - night mode
@@ -50,6 +51,7 @@
 - delete Desktop shortcuts
 - delete Taskbar shortcuts
 - delete/unhide Taskbar overflow icons
+- configure mouse speed/scroll direction
 
 ***
 
