@@ -53,6 +53,13 @@
 - delete/unhide Taskbar overflow icons
 - configure mouse speed/scroll direction
 
+## Windows Language Keyboard Shortcuts
+- toggle language: Win + Space
+  - KR (A/ㄱ): 
+  - JP (ひら): Ctrl + ~
+  - JP (カタ): Alt + caps
+  - JP (prev):　Alt + ~
+
 ***
 
 # External Network Access
