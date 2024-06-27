@@ -159,6 +159,23 @@
   - [Korean Phonetics and Spelling](https://www.youtube.com/playlist?list=PLpi3vAtDNqR3ALqBLS7UBA0sltfUl0V6d)
   - [Japanese Phonetics and Spelling](https://www.youtube.com/playlist?list=PLpi3vAtDNqR0Dpj2WNnoGFRJgnZCETzSG)
 
+## KR Study Strategy
+[reddit/r/Korean -  Is the Korean Grammar in Use series worth it?](https://www.reddit.com/r/Korean/comments/cqd0bj/comment/hyascqs/)
+
+I think this process is still the best way for learning Korean:
+
+1. Fluent Forever Korean Pronunciation Trainer (Hangul and pronunciation), then TTMIK levels 1-3 and Korean Verbs Guide (most basic vocab/grammar).
+1. Darakwon's "2000 Essential Words: Beginner" (single word cards).
+1. Darakwon's "KGIU: Beginner" (sentence cards).
+1. Darakwon's "Korean Pronunciation Guide" (first half)
+1. Do TOPIK I (level 2) practice tests to get very basic reading/listening experience. At this point you should start doing conversation exchanges.
+1. Darakwon's "2000 Essential Words: Intermediate (single word cards)
+1. Darakwon's "KGIU: Intermediate (sentence cards)
+1. Darakwon's "Korean Pronunciation Guide" (second half)
+1. Do TTMIK's "My Weekly Korean Vocabulary" (listen and transcribe every sentence, and then read through the translations to learn collocations).
+After that point, your formal study is done
+
+
 ## KR Resource Listings
 - [FluentU - Top 29 KR Sites](https://www.fluentu.com/blog/korean/learn-korean-websites/)
   - [Dom & Hyo (B/I) - comics](http://domandhyo.com/)
