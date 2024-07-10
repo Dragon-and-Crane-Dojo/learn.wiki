@@ -46,6 +46,15 @@ The project will use industry standard tools and practices:
 
 The ideal candidate is self-directed, understands that “throwaway work” is not wasted effort, humble enough to seek outside help when stuck on a problem, and conscientious enough to do so only after first making an honest attempt at reading the documentation.
 
+*EDIT*: subprojects
+
+- build raspberry pi
+- accelerometer/motion sensor &rarr; speed detector
+- coding problems strategy
+- create website plugin eg 2D carousel
+- create Adobe plugin eg canvas/layer naming
+- tools: Trello, Github, StackOverflow, Hackerrank
+
 ## Curriculum Developer
 
 At its highest form, karate is not only a physical activity but an intellectual one. The ability to convey knowledge and concepts beyond self-defense through movement is foundational to the dojo’s very existence.
