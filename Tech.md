@@ -152,6 +152,9 @@ nslookup whoami.akamai.net.
   1. watch for confusion of structure vs. content
   1. watch for # of elements
   1. finally add looping
+1. syntax
+  1. use google and stackoverflow copiously
+  1. copy existing code and plug in your own variable
 1. what is the trivial input scenario (N=0)?
 1. what 2nd order info do you need to get from input to output?
   1. solve
