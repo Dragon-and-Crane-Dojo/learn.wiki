@@ -136,8 +136,22 @@ nslookup whoami.akamai.net.
 1. deep pass: understand the general situation
 1. what is the final result being asked for?
   1. Write the return statement (mystery author: start with the ending)
+  1. separate out declaration of value from return statement
+  1. what is initial value
 1. what information has been provided?
-  1. declare variables
+1. what comes between
+  1. throw in lots of tmp vars
+  1. throw in lots of prints
+  1. watch out for confusingly named tmp variables
+  1. never overwrite inputs
+  1. if something comes out weird, work backwards from results
+  1. throw in a lot 
+1. data structures and looping
+  1. solve iteratively
+  1. start with static sized solution (no looping)
+  1. watch for confusion of structure vs. content
+  1. watch for # of elements
+  1. finally add looping
 1. what is the trivial input scenario (N=0)?
 1. what 2nd order info do you need to get from input to output?
   1. solve
