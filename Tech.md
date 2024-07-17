@@ -130,38 +130,45 @@ nslookup whoami.akamai.net.
 - [Top Coder](https://www.topcoder.com/challenges/)
 
 
-## Strategy:
+## Coding Problem Strategy:
 1. read the specs (rtfm)
-1. be ready to reread the specs whenever you get stuck
-1. deep pass: understand the general situation
-1. what is the final result being asked for?
-  1. Write the return statement (mystery author: start with the ending)
-  1. separate out declaration of value from return statement
-  1. what is initial value
-1. what information has been provided?
-1. what comes between
-  1. throw in lots of tmp vars
-  1. throw in lots of prints
-  1. watch out for confusingly named tmp variables
-  1. never overwrite inputs
-  1. if something comes out weird, work backwards from results
-  1. throw in a lot 
-1. data structures and looping
-  1. solve iteratively
-  1. start with static sized solution (no looping)
-  1. watch for confusion of structure vs. content
-  1. watch for # of elements
-  1. finally add looping
+    1. first pass: skim
+    1. deep pass: understand the general situation
+    1. be ready to go back to specific areas whenever you get stuck
+1. what is the OUTPUT being asked for?
+    1. Write the return statement at the end (mystery author: start with the ending)
+    1. Declare the variable at the beginning 
+    1. Ensure it has a reasonable initial value
+1. what are the INPUTs
+    1. what are the data types of each?
+    1. which inputs are structures, and what are their sizes?
+
+1. what VARS are needed between IN and OUT
+    1. now is good time for deep read of specs
+    1. throw in lots of tmp vars
+    1. throw in lots of prints
+    1. watch out for confusingly named tmp variables
+    1. never overwrite inputs
+    1. if something comes out weird, work backwards from results
+
+1. working iteratively
+    1. 1st iteration: solve for easiest version of problem (list size 0 or 1)
+    1. 2nd iteration: solve for known number of inputs
+    1. final iteration: loop through dynamically
+        1. be ready to reread the specs whenever you get stuck
+        1. watch for confusion of structure vs. content
+        1. watch for # of elements
+
 1. syntax
-  1. use google and stackoverflow copiously
-  1. copy existing code and plug in your own variable
-1. what is the trivial input scenario (N=0)?
-1. what 2nd order info do you need to get from input to output?
-  1. solve
-1. What is 1 step more complex than that?
-1. what is your loop counter?
-1. what is your terminating condition?
-  1. solve
-1. test your code for N=1
-1. test your code for N=10
-1. test your code for N=1,000
+    1. use google and stackoverflow copiously
+    1. copy reference code and then plug in your own variable
+    1. looping: what is your loop counter?
+    1. looping: what is your terminating condition?
+
+1. testing
+    1. test for 0
+    1. test for 1
+    1. test for 10
+    1. test for 1,000,000
+    1. test for -1
+    1. test for 0.1
