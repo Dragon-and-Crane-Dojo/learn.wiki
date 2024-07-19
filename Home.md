@@ -123,7 +123,11 @@ Therefore they are NOT intended to be customer facing.
     * Yes might not be desirable &rarr; bittersweet
     * asking might cause No &rarr; dramatic irony
     * raise hand &rarr; time and manner of request
-
+* information overload
+  * chunking
+  * start from the end
+  * survey
+  * depth- AND breadth-first
 
 ## Kara Schole: Academics Through Karate
 
