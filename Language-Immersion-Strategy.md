@@ -160,6 +160,7 @@
   - [Japanese Phonetics and Spelling](https://www.youtube.com/playlist?list=PLpi3vAtDNqR0Dpj2WNnoGFRJgnZCETzSG)
 
 ## KR Study Strategy
+
 [reddit/r/Korean -  Is the Korean Grammar in Use series worth it?](https://www.reddit.com/r/Korean/comments/cqd0bj/comment/hyascqs/)
 
 I think this process is still the best way for learning Korean:
@@ -177,6 +178,7 @@ After that point, your formal study is done
 
 
 ## KR Resource Listings
+- [Retro Learns Korean - Anki Decks](https://retrolearnskorean.blogspot.com/2020/08/anki-decks-for-korean-learners.html)
 - [FluentU - Top 29 KR Sites](https://www.fluentu.com/blog/korean/learn-korean-websites/)
   - [Dom & Hyo (B/I) - comics](http://domandhyo.com/)
   - [Book2 (B/I) - vocab by 100 topics](https://www.goethe-verlag.com/learn-korean-online.html)
