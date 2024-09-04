@@ -9,8 +9,8 @@
 1. variables and assignment
 1. strings
 1. errors:
-  1. compile (syntax)
-  1. runtime (semantics)
+    1. compile (syntax)
+    1. runtime (semantics)
 1. strings: single and multi-line
 
 ## 2. Control Flow
@@ -28,13 +28,13 @@
 1. mixed types
 1. init empty list `[]` vs with content
 1. common functions:
-  1. `.append([])`
-  1. `.remove(elt)`
-  1. count()
-  1. len()
-  1. sort()
-  1. insert()
-  1. pop()
+    1. `.append([])`
+    1. `.remove(elt)`
+    1. count()
+    1. len()
+    1. sort()
+    1. insert()
+    1. pop()
 1. 2-list operators: `a + []`, `a += []`
 1. array-style indexing: zero-index, left `[i]`, right `[-i]`, slice `[start:end]`
 1. modifying element by index
@@ -69,28 +69,28 @@
 
 1. `'single quotes'` vs. `"double quotes"`
 1. is a list
-  1. index `[i]`
-  1. slices `[i:j]`
-  1. concat `+`
-  1. append `+=`
-  1. `len()`, etc
+    1. index `[i]`
+    1. slices `[i:j]`
+    1. concat `+`
+    1. append `+=`
+    1. `len()`, etc
 1. immutable → copy
 1. escape: `\"`, `\'`
 1. iterate → `in` --> char or string
 1. String Methods:
-  1. casing: `.upper()`, `.lower()`, `.title()`
-  1. boundaries: `.split()` vs `delim.join()` →
-  1. delimiters: `delim=' '`, `\n`, `\t`, `\"`, `\\`
-  1. `.strip()`, `.replace()`
-  1. `.find()`
-  1. `.format()`: position, keywords
+    1. casing: `.upper()`, `.lower()`, `.title()`
+    1. boundaries: `.split()` vs `delim.join()` →
+    1. delimiters: `delim=' '`, `\n`, `\t`, `\"`, `\\`
+    1. `.strip()`, `.replace()`
+    1. `.find()`
+    1. `.format()`: position, keywords
 
 ## 7. Modules
 
 1. examples:
-  1. `datetime.datetime.now()`
-  1. `random.choice()`, `random.randint()`,
-  1. decimal.Decimal
+    1. `datetime.datetime.now()`
+    1. `random.choice()`, `random.randint()`,
+    1. decimal.Decimal
 1. namespaces: from super import mod as alias
 1. `*` → namespace pollution
 1. filename → module name
