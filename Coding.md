@@ -2,127 +2,132 @@
 
 ## 1. Hello World
 
-- print
-- comments: single and multi-line
-- arithmethic ops: `+`, `-`, `*`, `/`
-- less obvious ops: `%`, `**`, `+=`
-- variables and assignment
-- strings
-- errors:
-  - compile (syntax)
-  - runtime (semantics)
-- strings: single and multi-line
+1. print
+1. comments: single and multi-line
+1. arithmethic ops: `+`, `-`, `*`, `/`
+1. less obvious ops: `%`, `**`, `+=`
+1. variables and assignment
+1. strings
+1. errors:
+  1. compile (syntax)
+  1. runtime (semantics)
+1. strings: single and multi-line
 
 ## 2. Control Flow
 
-- conditional flow diagram
-- `==`, `!=`, `True`, `False`
-- flow: `if`
-- more ops: `>`, `>=`, `<`, `<=`
-- `and`, `or`, `not`
-- `else`, `elif`
-- errors: syntax, name, type, logical
+1. conditional flow diagram
+1. `==`, `!=`, `True`, `False`
+1. flow: `if`
+1. more ops: `>`, `>=`, `<`, `<=`
+1. `and`, `or`, `not`
+1. `else`, `elif`
+1. errors: syntax, name, type, logical
 
 ## 3. Lists
 
-- mixed types
-- init empty list `[]` vs with content
-- common functions:
-  - `.append([])`
-  - `.remove(elt)`
-  - count()
-  - len()
-  - sort()
-  - insert()
-  - pop()
-- 2-list operators: `a + []`, `a += []`
-- array-style indexing: zero-index, left `[i]`, right `[-i]`, slice `[start:end]`
-- modifying element by index
-- 2D lists
-- tuples: immutable
-- `in` list: element or list
+1. mixed types
+1. init empty list `[]` vs with content
+1. common functions:
+  1. `.append([])`
+  1. `.remove(elt)`
+  1. count()
+  1. len()
+  1. sort()
+  1. insert()
+  1. pop()
+1. 2-list operators: `a + []`, `a += []`
+1. array-style indexing: zero-index, left `[i]`, right `[-i]`, slice `[start:end]`
+1. modifying element by index
+1. 2D lists
+1. tuples: immutable
+1. `in` list: element or list
 
 ## 4. Loops
 
-- `for`, `range()`
-- `while`
-- infinite loop
-- `break`
-- `continue`
-- nested loops
-- list comprehensions: `[f(x) for x in my_list if cond(x)]`
+1. `for`, `range()`
+1. `while`
+1. infinite loop
+1. `break`
+1. `continue`
+1. nested loops
+1. list comprehensions: `[f(x) for x in my_list if cond(x)]`
 
 ## 5. Functions
 
-- `def` vs invocation
-- order relative to calls
-- parameter vs argument
-- return values
-- multiple params, return values
-- arg types: positional, keyword, default
-- built-in functions (not necessarily global) eg `help()`, `min()`, `max()`, `round()`
-- variable scope
-- lambda functions: anonymous, simple
-- `map(func, iterable)` → iterator
+1. `def` vs invocation
+1. order relative to calls
+1. parameter vs argument
+1. return values
+1. multiple params, return values
+1. arg types: positional, keyword, default
+1. built-in functions (not necessarily global) eg `help()`, `min()`, `max()`, `round()`
+1. variable scope
+1. lambda functions: anonymous, simple
+1. `map(func, iterable)` → iterator
 
 ## 6. Strings
 
-- `'single quotes'` vs. `"double quotes"`
-- is a list → index `[i]`, slices `[i:j]`, concat `+`, append `+=`, `len()`, etc
-- immutable → copy
-- escape: `\"`, `\'`
-- iterate → `in` --> char or string
-- String Methods:
-- casing: .upper(), .lower(), .title()
-- boundaries: .split() vs delim.join() →
-- delimiters: delim=' ', \n, \t, \", \\
-- .strip(), .replace()
-- .find()
-- .format(): position, keywords
+1. `'single quotes'` vs. `"double quotes"`
+1. is a list
+  1. index `[i]`
+  1. slices `[i:j]`
+  1. concat `+`
+  1. append `+=`
+  1. `len()`, etc
+1. immutable → copy
+1. escape: `\"`, `\'`
+1. iterate → `in` --> char or string
+1. String Methods:
+  1. casing: `.upper()`, `.lower()`, `.title()`
+  1. boundaries: `.split()` vs `delim.join()` →
+  1. delimiters: `delim=' '`, `\n`, `\t`, `\"`, `\\`
+  1. `.strip()`, `.replace()`
+  1. `.find()`
+  1. `.format()`: position, keywords
 
 ## 7. Modules
 
-examples:
-datetime.datetime.now()
-random.choice(), random.randint(),
-decimal.Decimal
-namespaces: from super import mod as alias
-* → namespace pollution
-filename → module name
+1. examples:
+  1. `datetime.datetime.now()`
+  1. `random.choice()`, `random.randint()`,
+  1. decimal.Decimal
+1. namespaces: from super import mod as alias
+1. `*` → namespace pollution
+1. filename → module name
 
 ## 8. Dictionaries
 
-create dictionary { ... } (empty/whole)
-single-entry dict[k] add/update
-bulk merge with update()
-comprehension: {k:v for k, v in dict}
-key must be immutable → string, int, or float
-data: .keys() → dict_keys; .values() → dict_values; .items() → dict_items
-errors: index out of bounds, off-by-one
-aka associative array or map (in other languages)
+1. aka associative array or map (in other languages)
+1. create dictionary { ... } (empty/whole)
+1. single-entry dict[k] add/update
+1. bulk merge with update()
+1. comprehension: {k:v for k, v in dict}
+1. key must be immutable → string, int, or float
+1. data: .keys() → dict_keys; .values() → dict_values; .items() → dict_items
+1. errors: index out of bounds, off-by-one
 
 ## 9. Files
 
-- opening file: open, with, file handles
-- read: read() vs readlines() vs readline()
-- write: open mode w vs a; \n in each write()
-- cvs.DictReader(delim=',')
-- headers
-- JSON layout: import json → json.load()
-- JSON write: json.dump(dict, file)
+1. opening file: open, with, file handles
+1. read: read() vs readlines() vs readline()
+1. write: open mode w vs a; \n in each write()
+1. cvs.DictReader(delim=',')
+1. headers
+1. JSON layout: import json → json.load()
+1. JSON write: json.dump(dict, file)
 
 ## 10. Classes → OOP (defer?)
 
-- Types: type('2.5'), type('blah'), type([]), type({})
-- Class → instantiation Class()→ type(instance_of_class)
-- dir() → class members: variables and function/methods → self
-- constructors: __init__()
-- attribute functions: hasattr(), getattr(), dir()
-- scope management
-- all types are objects
-- String: __repr__() → print()
-- __main__ starting point for current file context
-- object referencing and storing one another
+1. Types: type('2.5'), type('blah'), type([]), type({})
+1. Class → instantiation Class()→ type(instance_of_class)
+1. dir() → class members: variables and function/methods → self
+1. constructors: __init__()
+1. attribute functions: hasattr(), getattr(), dir()
+1. scope management
+1. all types are objects
+1. String: __repr__() → print()
+1. __main__ starting point for current file context
+1. object referencing and storing one another
 
 
 
