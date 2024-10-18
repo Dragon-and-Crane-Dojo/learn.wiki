@@ -1,3 +1,5 @@
+[MarshallYin - Genki 1 - All Vocab with Kanji](https://marshallyin.com/genki-1-vocabulary/)
+
 # Genki Intro - Expressions
 
 | English | 한글 |  にほんご | KR-Romanization | JP-Romaji | Similar? |
