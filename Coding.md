@@ -199,8 +199,13 @@
 ***
 
 # Text-to-Speech Snippet
+cli
+```
+pip install requests
+pip install playsounds
+```
 
-
+horse.py
 ```
 import os
 import time
@@ -242,3 +247,4 @@ playsound.playsound(filename)
 
 # audio playback: https://clouddevs.com/python/libraries-for-audio-processing/
 print('punch kiai!')
+```
